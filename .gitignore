@@ -6,6 +6,8 @@
 .pub/
 build/
 coverage/
+.idea/
+*.iml
 ios/Flutter/.last_build_id
 linux/flutter/ephemeral/
 macos/Flutter/GeneratedPluginRegistrant.swift

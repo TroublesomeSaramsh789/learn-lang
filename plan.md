@@ -204,16 +204,16 @@ Draft de.json: full alphabet, starter vocabulary, and phrases. The JSON now has 
 Phase 1 — Project skeleton
 
 flutter create, add flutter_tts, assets/languages/ wired in pubspec.yaml, index.json + de.json loading through a small LanguageRepository class.
-App source, dependency declarations, bundled assets, typed parsing, and repository are implemented. Generate platform wrapper files with `flutter create` when the Flutter SDK is available.
+App source, dependency declarations, bundled assets, typed parsing, and repository are implemented. Web platform files are generated; other platform wrappers can be added with `flutter create` when needed.
 Done when: platform files are generated and a debug build loads the language name; asset loading and parsing have clear error handling and remain isolated from presentation code.
 Phase 2 — Static prototype (ugly is fine)
 
 Home screen → language screen → three tabs rendering lists from JSON. No styling.
-Implemented: home language picker and three tabs render bundled German JSON with shared models and reusable UI components. Build verification remains pending because the Flutter SDK is not installed in the current environment.
+Implemented and launched in Chrome: the home language picker and three tabs render bundled German JSON with shared models and reusable UI components.
 Phase 3 — Audio
 
 Tap-to-speak on letters, words, phrases. Voice availability check at startup. Fallback to hint text when no de-DE voice exists. Test on Chrome, then on one real Android and one real iPhone (silent-mode check).
-Implemented: tap-to-speak, voice/language availability probing, visible playback state, and error messaging behind a focused speech service. Platform audio checks and native-device fallback verification remain outstanding.
+Implemented: tap-to-speak, voice/language availability probing, visible playback state, and error messaging behind a focused speech service. The web build launches; audible playback and native-device fallback still need platform checks.
 Phase 4 — Polish
 
 Card design, letter grid, register badges, speaker icons and playing states, responsive layout for desktop windows, app icon and name.
@@ -257,7 +257,7 @@ Search across entries → favorites → a light "guess the meaning" quiz → a s
 
     Arrange native-speaker review of the full German content before release.
 
-    With the Flutter SDK installed, generate platform files, run flutter pub get, and launch the app in Chrome.
+    Generate remaining platform files as needed, run flutter pub get, and launch on target devices.
 
     Check pronunciation and layout on Chrome, Android, iPhone (including silent mode), Windows, and macOS as available.
 
