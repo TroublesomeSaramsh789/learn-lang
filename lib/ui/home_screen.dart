@@ -3,6 +3,11 @@ import 'package:flutter/material.dart';
 import '../data/language_repository.dart';
 import '../models/language_data.dart';
 
+typedef OpenLanguageCallback = Future<void> Function(
+  BuildContext context,
+  LanguageSummary language,
+);
+
 class HomeScreen extends StatefulWidget {
   const HomeScreen({
     required this.repository,
@@ -11,7 +16,7 @@ class HomeScreen extends StatefulWidget {
   });
 
   final LanguageRepository repository;
-  final ValueChanged<LanguageSummary> onOpenLanguage;
+  final OpenLanguageCallback onOpenLanguage;
 
   @override
   State<HomeScreen> createState() => _HomeScreenState();
@@ -74,7 +79,7 @@ class _HomeScreenState extends State<HomeScreen> {
                         padding: const EdgeInsets.only(bottom: 12),
                         child: _LanguageCard(
                           language: language,
-                          onTap: () => widget.onOpenLanguage(language),
+                          onTap: () => widget.onOpenLanguage(context, language),
                         ),
                       ),
                     if (languages.isEmpty)

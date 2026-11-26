@@ -53,7 +53,7 @@ class _LanguageBasicsAppState extends State<LanguageBasicsApp> {
       ),
       home: HomeScreen(
         repository: _repository,
-        onOpenLanguage: (summary) => _openLanguage(context, summary),
+        onOpenLanguage: _openLanguage,
       ),
     );
   }
