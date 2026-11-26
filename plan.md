@@ -200,28 +200,28 @@ Plan for a CI service (Codemagic or GitHub Actions with Flutter) when you're rea
 8. Build order & milestones
 Phase 0 — Content spec (the ground truth)
 
-Write de.json by hand: full alphabet, one category (~30 words), ~10 phrases. Get it native-speaker verified.
-Done when: the JSON is valid and reviewed. This file is the spec for everything else.
+Draft de.json: full alphabet, starter vocabulary, and phrases. The JSON now has 30 alphabet entries, 192 words, and 54 phrases; structural validation passes. Native-speaker verification remains a release gate, so Phase 0 is not complete until that review happens.
 Phase 1 — Project skeleton
 
 flutter create, add flutter_tts, assets/languages/ wired in pubspec.yaml, index.json + de.json loading through a small LanguageRepository class.
-Done when: a debug screen prints the loaded language name; asset loading and parsing have clear error handling and remain isolated from presentation code.
+App source, dependency declarations, bundled assets, typed parsing, and repository are implemented. Generate platform wrapper files with `flutter create` when the Flutter SDK is available.
+Done when: platform files are generated and a debug build loads the language name; asset loading and parsing have clear error handling and remain isolated from presentation code.
 Phase 2 — Static prototype (ugly is fine)
 
 Home screen → language screen → three tabs rendering lists from JSON. No styling.
-Done when: all three tabs show real German content pulled from JSON, with shared data and presentation behavior kept out of duplicated tab-specific logic.
+Implemented: home language picker and three tabs render bundled German JSON with shared models and reusable UI components. Build verification remains pending because the Flutter SDK is not installed in the current environment.
 Phase 3 — Audio
 
 Tap-to-speak on letters, words, phrases. Voice availability check at startup. Fallback to hint text when no de-DE voice exists. Test on Chrome, then on one real Android and one real iPhone (silent-mode check).
-Done when: every speakable item produces sound on at least two platforms, and degrades gracefully on a voice-less system; speech and voice handling stay behind a focused service with user-visible error handling.
+Implemented: tap-to-speak, voice/language availability probing, visible playback state, and error messaging behind a focused speech service. Platform audio checks and native-device fallback verification remain outstanding.
 Phase 4 — Polish
 
 Card design, letter grid, register badges, speaker icons and playing states, responsive layout for desktop windows, app icon and name.
-Done when: it looks intentional on both a phone-sized and a desktop-sized window.
+Implemented: card layout, alphabet grid, register badges, speaker controls and width-constrained desktop-friendly layout. Visual review on phone and desktop sizes remains outstanding.
 Phase 5 — Fill content
 
 Expand to the full ~150–200 words and ~40–60 phrases. Native-speaker verification pass on the whole set.
-Done when: all content is verified and no category is a stub.
+Implemented: 192 words and 54 phrases across the planned starter categories. Native-speaker verification remains outstanding; content is not release-ready until verified.
 Phase 6 — Ship
 
     Web: deploy the Flutter web build to Netlify/Vercel/Cloudflare Pages (free).
@@ -255,12 +255,10 @@ Search across entries → favorites → a light "guess the meaning" quiz → a s
 
 10. Immediate next actions
 
-    Write de.json for the alphabet, the greetings category (~30 words), and ~10 phrases. Validate it.
+    Arrange native-speaker review of the full German content before release.
 
-    Line up a native speaker for review.
+    With the Flutter SDK installed, generate platform files, run flutter pub get, and launch the app in Chrome.
 
-    flutter create the project, add flutter_tts, load the JSON, render the alphabet tab.
-
-    Run on Chrome, tap a letter, hear German. That single working loop validates the entire stack.
+    Check pronunciation and layout on Chrome, Android, iPhone (including silent mode), Windows, and macOS as available.
 
 If you want, I can draft that first de.json — full alphabet table plus the greetings and slang categories — in the exact format above, so Phase 0 is done before you write a line of Dart.

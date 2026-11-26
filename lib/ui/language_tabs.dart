@@ -7,7 +7,7 @@ class AlphabetTab extends StatelessWidget {
   const AlphabetTab({required this.language, required this.onSpeak, super.key});
 
   final LanguageData language;
-  final ValueChanged<String> onSpeak;
+  final Future<void> Function(String) onSpeak;
 
   @override
   Widget build(BuildContext context) {
@@ -131,7 +131,7 @@ class WordsTab extends StatelessWidget {
   const WordsTab({required this.language, required this.onSpeak, super.key});
 
   final LanguageData language;
-  final ValueChanged<String> onSpeak;
+  final Future<void> Function(String) onSpeak;
 
   @override
   Widget build(BuildContext context) {
@@ -188,7 +188,10 @@ class WordsTab extends StatelessWidget {
                         ],
                       ),
                     ),
-                    SpeakButton(label: 'Hear ${word.german}', onPressed: () => onSpeak(word.german)),
+                    SpeakButton(
+                      label: 'Hear ${word.german}',
+                      onPressed: () => onSpeak(word.german),
+                    ),
                   ],
                 ),
               ),
@@ -203,7 +206,7 @@ class PhrasesTab extends StatelessWidget {
   const PhrasesTab({required this.language, required this.onSpeak, super.key});
 
   final LanguageData language;
-  final ValueChanged<String> onSpeak;
+  final Future<void> Function(String) onSpeak;
 
   @override
   Widget build(BuildContext context) {

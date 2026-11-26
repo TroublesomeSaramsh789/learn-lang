@@ -3,7 +3,7 @@ import 'package:flutter/material.dart';
 import '../data/language_repository.dart';
 import '../models/language_data.dart';
 
-class HomeScreen extends StatelessWidget {
+class HomeScreen extends StatefulWidget {
   const HomeScreen({
     required this.repository,
     required this.onOpenLanguage,
@@ -14,11 +14,18 @@ class HomeScreen extends StatelessWidget {
   final ValueChanged<LanguageSummary> onOpenLanguage;
 
   @override
+  State<HomeScreen> createState() => _HomeScreenState();
+}
+
+class _HomeScreenState extends State<HomeScreen> {
+  late final Future<List<LanguageSummary>> _languages = widget.repository.loadLanguages();
+
+  @override
   Widget build(BuildContext context) {
     return Scaffold(
       body: SafeArea(
         child: FutureBuilder<List<LanguageSummary>>(
-          future: repository.loadLanguages(),
+          future: _languages,
           builder: (context, snapshot) {
             if (snapshot.hasError) {
               return _LoadMessage(
@@ -67,7 +74,7 @@ class HomeScreen extends StatelessWidget {
                         padding: const EdgeInsets.only(bottom: 12),
                         child: _LanguageCard(
                           language: language,
-                          onTap: () => onOpenLanguage(language),
+                          onTap: () => widget.onOpenLanguage(language),
                         ),
                       ),
                     if (languages.isEmpty)

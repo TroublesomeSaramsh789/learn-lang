@@ -5,10 +5,11 @@ JSON for content and the device's system voice for pronunciation.
 
 ## Run locally
 
-Install the Flutter SDK and an Android, iOS, desktop, or Chrome toolchain, then
-run:
+Install the Flutter SDK and an Android, iOS, desktop, or Chrome toolchain. This
+checkout contains the app source; generate the platform wrapper files, then run:
 
 ```sh
+flutter create --platforms=web,android,ios,windows,macos .
 flutter pub get
 flutter run -d chrome
 ```

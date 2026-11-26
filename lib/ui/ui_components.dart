@@ -55,18 +55,42 @@ class RegisterBadge extends StatelessWidget {
   }
 }
 
-class SpeakButton extends StatelessWidget {
+class SpeakButton extends StatefulWidget {
   const SpeakButton({required this.onPressed, this.label = 'Play pronunciation', super.key});
 
-  final VoidCallback onPressed;
+  final Future<void> Function() onPressed;
   final String label;
+
+  @override
+  State<SpeakButton> createState() => _SpeakButtonState();
+}
+
+class _SpeakButtonState extends State<SpeakButton> {
+  bool _isPlaying = false;
+
+  Future<void> _play() async {
+    setState(() => _isPlaying = true);
+    try {
+      await widget.onPressed();
+    } finally {
+      if (mounted) setState(() => _isPlaying = false);
+    }
+  }
 
   @override
   Widget build(BuildContext context) {
     return IconButton.filledTonal(
-      tooltip: label,
-      onPressed: onPressed,
-      icon: const Icon(Icons.volume_up_rounded),
+      tooltip: _isPlaying ? 'Playing pronunciation' : widget.label,
+      onPressed: _isPlaying ? () {} : _play,
+      icon: Icon(_isPlaying ? Icons.graphic_eq_rounded : Icons.volume_up_rounded),
+      style: IconButton.styleFrom(
+        backgroundColor: _isPlaying
+            ? Theme.of(context).colorScheme.primary
+            : Theme.of(context).colorScheme.secondaryContainer,
+        foregroundColor: _isPlaying
+            ? Theme.of(context).colorScheme.onPrimary
+            : Theme.of(context).colorScheme.onSecondaryContainer,
+      ),
     );
   }
 }

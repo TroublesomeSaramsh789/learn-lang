@@ -1,3 +1,4 @@
+import 'package:flutter/foundation.dart';
 import 'package:flutter/material.dart';
 
 import '../models/language_data.dart';
@@ -18,6 +19,8 @@ class LanguageScreen extends StatefulWidget {
 class _LanguageScreenState extends State<LanguageScreen> {
   bool? _hasVoice;
   bool _speechFailed = false;
+
+  bool get _isIOS => !kIsWeb && defaultTargetPlatform == TargetPlatform.iOS;
 
   @override
   void initState() {
@@ -69,14 +72,18 @@ class _LanguageScreenState extends State<LanguageScreen> {
             constraints: const BoxConstraints(maxWidth: 920),
             child: Column(
               children: [
-                if (_hasVoice == false || _speechFailed)
+                if (_hasVoice == false || _speechFailed || _isIOS)
                   Padding(
                     padding: const EdgeInsets.fromLTRB(16, 12, 16, 0),
                     child: InlineNotice(
                       icon: Icons.record_voice_over_outlined,
                       message: _speechFailed
-                          ? 'This device could not play audio. Use the pronunciation hints below.'
-                          : 'No German voice was found. Pronunciation hints are shown for each item.',
+                          ? 'This device could not play audio. The German text and alphabet '
+                              'sound hints are still available.'
+                          : _hasVoice == false
+                              ? 'No German voice was found. Read the German text and check the '
+                                  'alphabet sound hints.'
+                              : 'On iPhone, sound can be muted by silent mode.',
                     ),
                   ),
                 Expanded(
