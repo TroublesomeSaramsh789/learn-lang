@@ -1,0 +1,9 @@
+[
+  {
+    "id": "de",
+    "name": "German",
+    "nativeName": "Deutsch",
+    "base": "en",
+    "ttsLocale": "de-DE"
+  }
+]
