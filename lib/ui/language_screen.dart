@@ -1,104 +1,184 @@
-import 'package:flutter/foundation.dart';
 import 'package:flutter/material.dart';
 
 import '../models/language_data.dart';
 import '../services/speech_service.dart';
-import 'language_tabs.dart';
+import 'language_content.dart';
+import 'learning_pages.dart';
 import 'ui_components.dart';
 
-class LanguageScreen extends StatefulWidget {
-  const LanguageScreen({required this.language, required this.speech, super.key});
+class LanguageScreen extends StatelessWidget {
+  const LanguageScreen(
+      {required this.language, required this.speech, super.key});
 
   final LanguageData language;
   final SpeechService speech;
 
-  @override
-  State<LanguageScreen> createState() => _LanguageScreenState();
-}
+  int get _wordCount => language.categories
+      .fold(0, (total, category) => total + category.words.length);
 
-class _LanguageScreenState extends State<LanguageScreen> {
-  bool? _hasVoice;
-  bool _speechFailed = false;
+  int get _situationCount =>
+      language.phrases.map((phrase) => phrase.situation).toSet().length;
 
-  bool get _isIOS => !kIsWeb && defaultTargetPlatform == TargetPlatform.iOS;
-
-  @override
-  void initState() {
-    super.initState();
-    _checkVoice();
+  void _openAlphabet(BuildContext context) {
+    Navigator.of(context).push<void>(
+      MaterialPageRoute<void>(
+        builder: (_) => LearningPageFrame(
+          title: 'Alphabet & sounds',
+          language: language,
+          speech: speech,
+          contentBuilder: (_, onSpeak) =>
+              AlphabetContent(language: language, onSpeak: onSpeak),
+        ),
+      ),
+    );
   }
 
-  Future<void> _checkVoice() async {
-    final available = await widget.speech.initialize(widget.language.ttsLocale);
-    if (mounted) setState(() => _hasVoice = available);
+  void _openWords(BuildContext context) {
+    Navigator.of(context).push<void>(
+      MaterialPageRoute<void>(
+        builder: (_) => LearningPageFrame(
+          title: 'Word topics',
+          language: language,
+          speech: speech,
+          contentBuilder: (_, __) => WordTopicsContent(
+            categories: language.categories,
+            language: language,
+            speech: speech,
+          ),
+        ),
+      ),
+    );
   }
 
-  Future<void> _speak(String text) async {
-    final worked = await widget.speech.speak(text, widget.language.ttsLocale);
-    if (!mounted || worked || _speechFailed) return;
-    setState(() => _speechFailed = true);
+  void _openPhrases(BuildContext context) {
+    Navigator.of(context).push<void>(
+      MaterialPageRoute<void>(
+        builder: (_) => LearningPageFrame(
+          title: 'Phrase situations',
+          language: language,
+          speech: speech,
+          contentBuilder: (_, __) => PhraseSituationsContent(
+            phrases: language.phrases,
+            language: language,
+            speech: speech,
+          ),
+        ),
+      ),
+    );
   }
 
   @override
   Widget build(BuildContext context) {
-    return DefaultTabController(
-      length: 3,
-      child: Scaffold(
-        appBar: AppBar(
-          titleSpacing: 20,
-          title: Column(
-            crossAxisAlignment: CrossAxisAlignment.start,
+    return Scaffold(
+      appBar: AppBar(
+        titleSpacing: 20,
+        title: Column(
+          crossAxisAlignment: CrossAxisAlignment.start,
+          children: [
+            Text(language.name,
+                style: Theme.of(context).textTheme.titleLarge?.copyWith(
+                      fontWeight: FontWeight.w800,
+                    )),
+            Text(language.nativeName,
+                style: Theme.of(context).textTheme.labelMedium?.copyWith(
+                      color: Theme.of(context).colorScheme.onSurfaceVariant,
+                    )),
+          ],
+        ),
+      ),
+      body: Center(
+        child: ConstrainedBox(
+          constraints: const BoxConstraints(maxWidth: 920),
+          child: ListView(
+            padding: const EdgeInsets.fromLTRB(20, 22, 20, 36),
             children: [
-              Text(widget.language.name,
-                  style: Theme.of(context).textTheme.titleLarge?.copyWith(
-                        fontWeight: FontWeight.w800,
-                      )),
-              Text(widget.language.nativeName,
-                  style: Theme.of(context).textTheme.labelMedium?.copyWith(
-                        color: Theme.of(context).colorScheme.onSurfaceVariant,
-                      )),
-            ],
-          ),
-          bottom: const TabBar(
-            tabs: [
-              Tab(text: 'Alphabet'),
-              Tab(text: 'Words'),
-              Tab(text: 'Phrases'),
-            ],
-          ),
-        ),
-        body: Center(
-          child: ConstrainedBox(
-            constraints: const BoxConstraints(maxWidth: 920),
-            child: Column(
-              children: [
-                if (_hasVoice == false || _speechFailed || _isIOS)
-                  Padding(
-                    padding: const EdgeInsets.fromLTRB(16, 12, 16, 0),
-                    child: InlineNotice(
-                      icon: Icons.record_voice_over_outlined,
-                      message: _speechFailed
-                          ? 'This device could not play audio. The German text and alphabet '
-                              'sound hints are still available.'
-                          : _hasVoice == false
-                              ? 'No German voice was found. Read the German text and check the '
-                                  'alphabet sound hints.'
-                              : 'On iPhone, sound can be muted by silent mode.',
+              Text(
+                'Where do you want to start?',
+                style: Theme.of(context).textTheme.headlineMedium?.copyWith(
+                      fontWeight: FontWeight.w800,
+                      letterSpacing: -0.6,
                     ),
-                  ),
-                Expanded(
-                  child: TabBarView(
-                    children: [
-                      AlphabetTab(language: widget.language, onSpeak: _speak),
-                      WordsTab(language: widget.language, onSpeak: _speak),
-                      PhrasesTab(language: widget.language, onSpeak: _speak),
-                    ],
-                  ),
-                ),
-              ],
-            ),
+              ),
+              const SizedBox(height: 8),
+              Text(
+                'Pick a list to explore. Each topic opens on its own page so you can focus.',
+                style: Theme.of(context).textTheme.bodyLarge?.copyWith(
+                      color: Theme.of(context).colorScheme.onSurfaceVariant,
+                      height: 1.4,
+                    ),
+              ),
+              const SizedBox(height: 22),
+              _ContentSummary(
+                words: _wordCount,
+                topics: language.categories.length,
+                phrases: language.phrases.length,
+                situations: _situationCount,
+              ),
+              const SizedBox(height: 28),
+              const SectionLabel('Choose a list'),
+              NavigationListCard(
+                title: 'Alphabet & sounds',
+                subtitle: 'Letters, umlauts, ß, and tricky sound pairs',
+                detail: '${language.alphabet.length} entries',
+                icon: Icons.abc_rounded,
+                onTap: () => _openAlphabet(context),
+              ),
+              NavigationListCard(
+                title: 'Words by topic',
+                subtitle: 'Everyday words with examples and register notes',
+                detail:
+                    '${language.categories.length} topics · $_wordCount words',
+                icon: Icons.menu_book_rounded,
+                onTap: () => _openWords(context),
+              ),
+              NavigationListCard(
+                title: 'Useful phrases',
+                subtitle: 'Short things to say in real situations',
+                detail:
+                    '$_situationCount situations · ${language.phrases.length} phrases',
+                icon: Icons.chat_bubble_outline_rounded,
+                onTap: () => _openPhrases(context),
+              ),
+            ],
           ),
         ),
+      ),
+    );
+  }
+}
+
+class _ContentSummary extends StatelessWidget {
+  const _ContentSummary({
+    required this.words,
+    required this.topics,
+    required this.phrases,
+    required this.situations,
+  });
+
+  final int words;
+  final int topics;
+  final int phrases;
+  final int situations;
+
+  @override
+  Widget build(BuildContext context) {
+    final style = Theme.of(context).textTheme.labelLarge?.copyWith(
+          color: const Color(0xFF3C4EB1),
+          fontWeight: FontWeight.w800,
+        );
+    return Container(
+      padding: const EdgeInsets.symmetric(horizontal: 18, vertical: 16),
+      decoration: BoxDecoration(
+        color: const Color(0xFFE9ECFF),
+        borderRadius: BorderRadius.circular(18),
+      ),
+      child: Wrap(
+        spacing: 16,
+        runSpacing: 8,
+        children: [
+          Text('$words words · $topics topics', style: style),
+          Text('$phrases phrases · $situations situations', style: style),
+        ],
       ),
     );
   }
