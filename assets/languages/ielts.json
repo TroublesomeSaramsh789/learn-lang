@@ -187,6 +187,66 @@
       "text": "Task response",
       "en": "Support each main claim with a clear explanation or relevant example.",
       "example": "claim → reason → example"
+    },
+    {
+      "text": "Listening: predict the answer",
+      "en": "Use the question to predict whether the gap needs a name, number, date, or noun.",
+      "example": "Check spelling, singular/plural form, and the stated word limit before moving on."
+    },
+    {
+      "text": "Listening: follow corrections",
+      "en": "Speakers may change or correct a detail after first mentioning it.",
+      "example": "Listen for contrast and correction signals such as “actually” or “rather than”."
+    },
+    {
+      "text": "Reading: follow meaning",
+      "en": "Questions often paraphrase the passage instead of repeating its wording.",
+      "example": "Locate the relevant paragraph, then match meaning rather than identical keywords."
+    },
+    {
+      "text": "Reading: check the claim",
+      "en": "For True/False/Not Given, decide whether the passage supports, contradicts, or omits the claim.",
+      "example": "Do not use outside knowledge to turn an unstated detail into True or False."
+    },
+    {
+      "text": "Writing Task 1: select",
+      "en": "Choose the most important patterns and comparisons instead of listing every figure.",
+      "example": "Write a clear overview, then support it with selected data and accurate units."
+    },
+    {
+      "text": "Writing Task 1: compare",
+      "en": "Describe changes and relationships precisely, including start and end values.",
+      "example": "Use “by” for the amount of change and “to” for the final value."
+    },
+    {
+      "text": "Writing Task 2: answer",
+      "en": "Address every part of the prompt and keep each paragraph focused on one main idea.",
+      "example": "Develop a claim with an explanation and a relevant example."
+    },
+    {
+      "text": "Writing: check grammar",
+      "en": "Reserve time to check verb forms, articles, plurals, and sentence boundaries.",
+      "example": "Correct recurring errors before trying to add rare vocabulary."
+    },
+    {
+      "text": "Speaking Part 1",
+      "en": "Give a direct answer, a reason, and one small detail or example.",
+      "example": "Keep responses natural and focused; avoid memorised speeches."
+    },
+    {
+      "text": "Speaking Part 2",
+      "en": "Use brief notes to organise a beginning, key events, and a reflection.",
+      "example": "Tell a connected story rather than reading full sentences from notes."
+    },
+    {
+      "text": "Speaking Part 3",
+      "en": "Explain causes, consequences, comparisons, or possible solutions.",
+      "example": "Qualify broad claims with phrases such as “in many cases” or “it depends”."
+    },
+    {
+      "text": "Build vocabulary accurately",
+      "en": "Learn a new word with its part of speech and a common word partner.",
+      "example": "Record a natural collocation such as “pose a challenge” or “conduct research”."
     }
   ],
   "categories": [
@@ -453,6 +513,2202 @@
           "register": "neutral"
         }
       ]
+    },
+    {
+      "id": "ielts_extension_01",
+      "title": "Building an argument",
+      "words": [
+        {
+          "text": "assertion",
+          "en": "a confident statement that still needs supporting evidence",
+          "example": "Writers often use “assertion” when discussing this issue.",
+          "register": "formal"
+        },
+        {
+          "text": "premise",
+          "en": "an idea accepted as a starting point for reasoning",
+          "example": "Writers often use “premise” when discussing this issue.",
+          "register": "formal"
+        },
+        {
+          "text": "rationale",
+          "en": "the underlying reason for a decision or argument",
+          "example": "Writers often use “rationale” when discussing this issue.",
+          "register": "formal"
+        },
+        {
+          "text": "counterargument",
+          "en": "a reason or claim opposing the main argument",
+          "example": "Writers often use “counterargument” when discussing this issue.",
+          "register": "formal"
+        },
+        {
+          "text": "rebuttal",
+          "en": "a response that challenges an opposing argument",
+          "example": "Writers often use “rebuttal” when discussing this issue.",
+          "register": "formal"
+        },
+        {
+          "text": "concede",
+          "en": "to admit that an opposing point has some merit",
+          "example": "Writers often use “concede” when discussing this issue.",
+          "register": "formal"
+        },
+        {
+          "text": "contend",
+          "en": "to argue or maintain that something is true",
+          "example": "Writers often use “contend” when discussing this issue.",
+          "register": "formal"
+        },
+        {
+          "text": "refute",
+          "en": "to prove that a claim or argument is incorrect",
+          "example": "Writers often use “refute” when discussing this issue.",
+          "register": "formal"
+        },
+        {
+          "text": "substantiate",
+          "en": "to support a claim with evidence",
+          "example": "Writers often use “substantiate” when discussing this issue.",
+          "register": "formal"
+        },
+        {
+          "text": "qualify",
+          "en": "to limit or clarify the strength of a claim",
+          "example": "Writers often use “qualify” when discussing this issue.",
+          "register": "formal"
+        },
+        {
+          "text": "reinforce",
+          "en": "to make an argument or finding stronger",
+          "example": "Writers often use “reinforce” when discussing this issue.",
+          "register": "formal"
+        },
+        {
+          "text": "contradict",
+          "en": "to state the opposite or show inconsistency",
+          "example": "Writers often use “contradict” when discussing this issue.",
+          "register": "formal"
+        },
+        {
+          "text": "deduce",
+          "en": "to reach a conclusion from available evidence",
+          "example": "Writers often use “deduce” when discussing this issue.",
+          "register": "formal"
+        },
+        {
+          "text": "infer",
+          "en": "to form a conclusion based on clues or evidence",
+          "example": "Writers often use “infer” when discussing this issue.",
+          "register": "formal"
+        },
+        {
+          "text": "elaborate",
+          "en": "to explain an idea in greater detail",
+          "example": "Writers often use “elaborate” when discussing this issue.",
+          "register": "formal"
+        },
+        {
+          "text": "distinguish",
+          "en": "to recognize or explain the difference between things",
+          "example": "Writers often use “distinguish” when discussing this issue.",
+          "register": "formal"
+        },
+        {
+          "text": "advocate",
+          "en": "to publicly support a policy or course of action",
+          "example": "Writers often use “advocate” when discussing this issue.",
+          "register": "formal"
+        },
+        {
+          "text": "justify",
+          "en": "to give a sound reason for a choice or claim",
+          "example": "Writers often use “justify” when discussing this issue.",
+          "register": "formal"
+        },
+        {
+          "text": "conversely",
+          "en": "used to introduce an opposite or contrasting point",
+          "example": "Writers often use “conversely” when discussing this issue.",
+          "register": "formal"
+        },
+        {
+          "text": "notwithstanding",
+          "en": "despite a fact or condition already mentioned",
+          "example": "Writers often use “notwithstanding” when discussing this issue.",
+          "register": "formal"
+        }
+      ]
+    },
+    {
+      "id": "ielts_extension_02",
+      "title": "Research & methods",
+      "words": [
+        {
+          "text": "methodology",
+          "en": "the system of methods used in a particular study",
+          "example": "Writers often use “methodology” when discussing this issue.",
+          "register": "formal"
+        },
+        {
+          "text": "qualitative",
+          "en": "based on descriptions, experiences, or non-numerical information",
+          "example": "Writers often use “qualitative” when discussing this issue.",
+          "register": "formal"
+        },
+        {
+          "text": "quantitative",
+          "en": "based on quantities, measurements, or numerical data",
+          "example": "Writers often use “quantitative” when discussing this issue.",
+          "register": "formal"
+        },
+        {
+          "text": "longitudinal",
+          "en": "observed or measured over an extended period",
+          "example": "Writers often use “longitudinal” when discussing this issue.",
+          "register": "formal"
+        },
+        {
+          "text": "participant",
+          "en": "a person who takes part in a study or activity",
+          "example": "Writers often use “participant” when discussing this issue.",
+          "register": "formal"
+        },
+        {
+          "text": "sample size",
+          "en": "the number of people or items included in a study",
+          "example": "Writers often use “sample size” when discussing this issue.",
+          "register": "formal"
+        },
+        {
+          "text": "response rate",
+          "en": "the proportion of people who reply to a survey",
+          "example": "Writers often use “response rate” when discussing this issue.",
+          "register": "formal"
+        },
+        {
+          "text": "peer review",
+          "en": "evaluation of research by other specialists in the field",
+          "example": "Writers often use “peer review” when discussing this issue.",
+          "register": "formal"
+        },
+        {
+          "text": "replicability",
+          "en": "the ability to repeat a study and obtain similar results",
+          "example": "Writers often use “replicability” when discussing this issue.",
+          "register": "formal"
+        },
+        {
+          "text": "validity",
+          "en": "the extent to which a measure or conclusion is well founded",
+          "example": "Writers often use “validity” when discussing this issue.",
+          "register": "formal"
+        },
+        {
+          "text": "reliability",
+          "en": "the consistency of a measure or research result",
+          "example": "Writers often use “reliability” when discussing this issue.",
+          "register": "formal"
+        },
+        {
+          "text": "confounding variable",
+          "en": "an outside factor that may distort a relationship",
+          "example": "Writers often use “confounding variable” when discussing this issue.",
+          "register": "formal"
+        },
+        {
+          "text": "self-reported",
+          "en": "provided directly by participants about themselves",
+          "example": "Writers often use “self-reported” when discussing this issue.",
+          "register": "formal"
+        },
+        {
+          "text": "observation",
+          "en": "the act of carefully watching and recording events",
+          "example": "Writers often use “observation” when discussing this issue.",
+          "register": "formal"
+        },
+        {
+          "text": "bias",
+          "en": "a systematic influence that can distort judgement or results",
+          "example": "Writers often use “bias” when discussing this issue.",
+          "register": "formal"
+        },
+        {
+          "text": "limitation",
+          "en": "a factor that restricts the strength or scope of a study",
+          "example": "Writers often use “limitation” when discussing this issue.",
+          "register": "formal"
+        },
+        {
+          "text": "causation",
+          "en": "a relationship in which one factor directly produces another",
+          "example": "Writers often use “causation” when discussing this issue.",
+          "register": "formal"
+        },
+        {
+          "text": "correlation coefficient",
+          "en": "a numerical measure of the strength of a relationship",
+          "example": "Writers often use “correlation coefficient” when discussing this issue.",
+          "register": "formal"
+        },
+        {
+          "text": "representative sample",
+          "en": "a sample that reflects important features of a wider group",
+          "example": "Writers often use “representative sample” when discussing this issue.",
+          "register": "formal"
+        },
+        {
+          "text": "case study",
+          "en": "a detailed examination of one person, group, or situation",
+          "example": "Writers often use “case study” when discussing this issue.",
+          "register": "formal"
+        }
+      ]
+    },
+    {
+      "id": "ielts_extension_03",
+      "title": "Education & learning",
+      "words": [
+        {
+          "text": "curriculum",
+          "en": "the subjects and content included in a course of study",
+          "example": "Writers often use “curriculum” when discussing this issue.",
+          "register": "formal"
+        },
+        {
+          "text": "pedagogy",
+          "en": "the methods and practice of teaching",
+          "example": "Writers often use “pedagogy” when discussing this issue.",
+          "register": "formal"
+        },
+        {
+          "text": "literacy",
+          "en": "the ability to read and write effectively",
+          "example": "Writers often use “literacy” when discussing this issue.",
+          "register": "formal"
+        },
+        {
+          "text": "numeracy",
+          "en": "the ability to understand and use numbers",
+          "example": "Writers often use “numeracy” when discussing this issue.",
+          "register": "formal"
+        },
+        {
+          "text": "proficiency",
+          "en": "a high level of skill or competence",
+          "example": "Writers often use “proficiency” when discussing this issue.",
+          "register": "formal"
+        },
+        {
+          "text": "retention",
+          "en": "the ability to remember or keep learned information",
+          "example": "Writers often use “retention” when discussing this issue.",
+          "register": "formal"
+        },
+        {
+          "text": "dropout rate",
+          "en": "the proportion of learners who leave a course early",
+          "example": "Writers often use “dropout rate” when discussing this issue.",
+          "register": "formal"
+        },
+        {
+          "text": "tuition",
+          "en": "teaching or the fee charged for instruction",
+          "example": "Writers often use “tuition” when discussing this issue.",
+          "register": "formal"
+        },
+        {
+          "text": "scholarship",
+          "en": "financial support awarded for education",
+          "example": "Writers often use “scholarship” when discussing this issue.",
+          "register": "formal"
+        },
+        {
+          "text": "assessment",
+          "en": "a judgement of knowledge, ability, or progress",
+          "example": "Writers often use “assessment” when discussing this issue.",
+          "register": "formal"
+        },
+        {
+          "text": "vocational training",
+          "en": "education that prepares people for a particular occupation",
+          "example": "Writers often use “vocational training” when discussing this issue.",
+          "register": "formal"
+        },
+        {
+          "text": "prerequisite",
+          "en": "a requirement that must be met before something else",
+          "example": "Writers often use “prerequisite” when discussing this issue.",
+          "register": "formal"
+        },
+        {
+          "text": "lifelong learning",
+          "en": "continued education throughout a person's life",
+          "example": "Writers often use “lifelong learning” when discussing this issue.",
+          "register": "formal"
+        },
+        {
+          "text": "instructional",
+          "en": "relating to teaching or providing directions",
+          "example": "Writers often use “instructional” when discussing this issue.",
+          "register": "formal"
+        },
+        {
+          "text": "attentive",
+          "en": "paying close attention to information or a task",
+          "example": "Writers often use “attentive” when discussing this issue.",
+          "register": "formal"
+        },
+        {
+          "text": "concentration",
+          "en": "the ability to focus attention on one activity",
+          "example": "Writers often use “concentration” when discussing this issue.",
+          "register": "formal"
+        },
+        {
+          "text": "comprehension",
+          "en": "the ability to understand information or meaning",
+          "example": "Writers often use “comprehension” when discussing this issue.",
+          "register": "formal"
+        },
+        {
+          "text": "critical thinking",
+          "en": "careful analysis and evaluation of information",
+          "example": "Writers often use “critical thinking” when discussing this issue.",
+          "register": "formal"
+        },
+        {
+          "text": "academic performance",
+          "en": "how well a learner achieves educational goals",
+          "example": "Writers often use “academic performance” when discussing this issue.",
+          "register": "formal"
+        },
+        {
+          "text": "educational attainment",
+          "en": "the highest level of education a person completes",
+          "example": "Writers often use “educational attainment” when discussing this issue.",
+          "register": "formal"
+        }
+      ]
+    },
+    {
+      "id": "ielts_extension_04",
+      "title": "Environment & climate",
+      "words": [
+        {
+          "text": "biodiversity",
+          "en": "the variety of living species in an area or ecosystem",
+          "example": "Writers often use “biodiversity” when discussing this issue.",
+          "register": "formal"
+        },
+        {
+          "text": "conservation",
+          "en": "the protection and careful management of nature",
+          "example": "Writers often use “conservation” when discussing this issue.",
+          "register": "formal"
+        },
+        {
+          "text": "habitat",
+          "en": "the natural home of a plant or animal",
+          "example": "Writers often use “habitat” when discussing this issue.",
+          "register": "formal"
+        },
+        {
+          "text": "deforestation",
+          "en": "the large-scale removal of forests",
+          "example": "Writers often use “deforestation” when discussing this issue.",
+          "register": "formal"
+        },
+        {
+          "text": "ecosystem",
+          "en": "a community of organisms and their physical environment",
+          "example": "Writers often use “ecosystem” when discussing this issue.",
+          "register": "formal"
+        },
+        {
+          "text": "contamination",
+          "en": "the presence of harmful substances in an environment",
+          "example": "Writers often use “contamination” when discussing this issue.",
+          "register": "formal"
+        },
+        {
+          "text": "drought",
+          "en": "a long period with unusually little rainfall",
+          "example": "Writers often use “drought” when discussing this issue.",
+          "register": "formal"
+        },
+        {
+          "text": "fossil fuel",
+          "en": "a fuel formed from ancient organic material",
+          "example": "Writers often use “fossil fuel” when discussing this issue.",
+          "register": "formal"
+        },
+        {
+          "text": "carbon footprint",
+          "en": "the greenhouse gas emissions caused by an activity or person",
+          "example": "Writers often use “carbon footprint” when discussing this issue.",
+          "register": "formal"
+        },
+        {
+          "text": "renewable energy",
+          "en": "energy from sources that naturally replenish",
+          "example": "Writers often use “renewable energy” when discussing this issue.",
+          "register": "formal"
+        },
+        {
+          "text": "non-renewable resource",
+          "en": "a resource that cannot be replaced within a human timescale",
+          "example": "Writers often use “non-renewable resource” when discussing this issue.",
+          "register": "formal"
+        },
+        {
+          "text": "waste management",
+          "en": "the collection, treatment, and disposal of waste",
+          "example": "Writers often use “waste management” when discussing this issue.",
+          "register": "formal"
+        },
+        {
+          "text": "emissions reduction",
+          "en": "a decrease in gases released into the atmosphere",
+          "example": "Writers often use “emissions reduction” when discussing this issue.",
+          "register": "formal"
+        },
+        {
+          "text": "resource-intensive",
+          "en": "requiring a large amount of material or energy",
+          "example": "Writers often use “resource-intensive” when discussing this issue.",
+          "register": "formal"
+        },
+        {
+          "text": "environmental degradation",
+          "en": "damage to the natural environment",
+          "example": "Writers often use “environmental degradation” when discussing this issue.",
+          "register": "formal"
+        },
+        {
+          "text": "circular economy",
+          "en": "a system that reduces waste through reuse and recycling",
+          "example": "Writers often use “circular economy” when discussing this issue.",
+          "register": "formal"
+        },
+        {
+          "text": "water scarcity",
+          "en": "a shortage of available fresh water",
+          "example": "Writers often use “water scarcity” when discussing this issue.",
+          "register": "formal"
+        },
+        {
+          "text": "landfill",
+          "en": "a site where waste is buried in the ground",
+          "example": "Writers often use “landfill” when discussing this issue.",
+          "register": "formal"
+        },
+        {
+          "text": "conservationist",
+          "en": "a person who works to protect nature",
+          "example": "Writers often use “conservationist” when discussing this issue.",
+          "register": "formal"
+        },
+        {
+          "text": "resilience",
+          "en": "the ability to recover from difficulty or environmental change",
+          "example": "Writers often use “resilience” when discussing this issue.",
+          "register": "formal"
+        }
+      ]
+    },
+    {
+      "id": "ielts_extension_05",
+      "title": "Society & communities",
+      "words": [
+        {
+          "text": "social cohesion",
+          "en": "the strength of relationships and trust within a community",
+          "example": "Writers often use “social cohesion” when discussing this issue.",
+          "register": "formal"
+        },
+        {
+          "text": "social mobility",
+          "en": "the ability to change social or economic position",
+          "example": "Writers often use “social mobility” when discussing this issue.",
+          "register": "formal"
+        },
+        {
+          "text": "marginalised",
+          "en": "excluded or given less power in society",
+          "example": "Writers often use “marginalised” when discussing this issue.",
+          "register": "formal"
+        },
+        {
+          "text": "displacement",
+          "en": "being forced to leave one's home or usual place",
+          "example": "Writers often use “displacement” when discussing this issue.",
+          "register": "formal"
+        },
+        {
+          "text": "integration",
+          "en": "the process of becoming part of a group or society",
+          "example": "Writers often use “integration” when discussing this issue.",
+          "register": "formal"
+        },
+        {
+          "text": "migration",
+          "en": "movement of people from one place to another",
+          "example": "Writers often use “migration” when discussing this issue.",
+          "register": "formal"
+        },
+        {
+          "text": "ageing population",
+          "en": "a population in which the average age is increasing",
+          "example": "Writers often use “ageing population” when discussing this issue.",
+          "register": "formal"
+        },
+        {
+          "text": "urbanisation",
+          "en": "the growth in the proportion of people living in cities",
+          "example": "Writers often use “urbanisation” when discussing this issue.",
+          "register": "formal"
+        },
+        {
+          "text": "public services",
+          "en": "services provided for the community, often by government",
+          "example": "Writers often use “public services” when discussing this issue.",
+          "register": "formal"
+        },
+        {
+          "text": "civic engagement",
+          "en": "participation in public and community life",
+          "example": "Writers often use “civic engagement” when discussing this issue.",
+          "register": "formal"
+        },
+        {
+          "text": "social isolation",
+          "en": "a lack of regular contact with other people",
+          "example": "Writers often use “social isolation” when discussing this issue.",
+          "register": "formal"
+        },
+        {
+          "text": "living standards",
+          "en": "the level of comfort, wealth, and necessities people have",
+          "example": "Writers often use “living standards” when discussing this issue.",
+          "register": "formal"
+        },
+        {
+          "text": "demographic shift",
+          "en": "a significant change in the structure of a population",
+          "example": "Writers often use “demographic shift” when discussing this issue.",
+          "register": "formal"
+        },
+        {
+          "text": "household composition",
+          "en": "the people who live together in a home",
+          "example": "Writers often use “household composition” when discussing this issue.",
+          "register": "formal"
+        },
+        {
+          "text": "community-based",
+          "en": "organized within and serving a local community",
+          "example": "Writers often use “community-based” when discussing this issue.",
+          "register": "formal"
+        },
+        {
+          "text": "urban sprawl",
+          "en": "the uncontrolled outward growth of a city",
+          "example": "Writers often use “urban sprawl” when discussing this issue.",
+          "register": "formal"
+        },
+        {
+          "text": "public awareness",
+          "en": "the level of knowledge a population has about an issue",
+          "example": "Writers often use “public awareness” when discussing this issue.",
+          "register": "formal"
+        },
+        {
+          "text": "social responsibility",
+          "en": "a duty to consider effects on society",
+          "example": "Writers often use “social responsibility” when discussing this issue.",
+          "register": "formal"
+        },
+        {
+          "text": "cultural heritage",
+          "en": "traditions and history passed between generations",
+          "example": "Writers often use “cultural heritage” when discussing this issue.",
+          "register": "formal"
+        },
+        {
+          "text": "population density",
+          "en": "the number of people living in a given area",
+          "example": "Writers often use “population density” when discussing this issue.",
+          "register": "formal"
+        }
+      ]
+    },
+    {
+      "id": "ielts_extension_06",
+      "title": "Economy & employment",
+      "words": [
+        {
+          "text": "inflation",
+          "en": "a general rise in prices over time",
+          "example": "Writers often use “inflation” when discussing this issue.",
+          "register": "formal"
+        },
+        {
+          "text": "productivity",
+          "en": "the amount produced relative to time or resources used",
+          "example": "Writers often use “productivity” when discussing this issue.",
+          "register": "formal"
+        },
+        {
+          "text": "labour force",
+          "en": "people who are working or actively seeking work",
+          "example": "Writers often use “labour force” when discussing this issue.",
+          "register": "formal"
+        },
+        {
+          "text": "expenditure",
+          "en": "money spent by a person, organization, or government",
+          "example": "Writers often use “expenditure” when discussing this issue.",
+          "register": "formal"
+        },
+        {
+          "text": "revenue",
+          "en": "income received by a business or government",
+          "example": "Writers often use “revenue” when discussing this issue.",
+          "register": "formal"
+        },
+        {
+          "text": "affordability",
+          "en": "whether the cost of something is manageable",
+          "example": "Writers often use “affordability” when discussing this issue.",
+          "register": "formal"
+        },
+        {
+          "text": "consumption",
+          "en": "the use or purchase of goods and services",
+          "example": "Writers often use “consumption” when discussing this issue.",
+          "register": "formal"
+        },
+        {
+          "text": "supply chain",
+          "en": "the connected process of producing and delivering goods",
+          "example": "Writers often use “supply chain” when discussing this issue.",
+          "register": "formal"
+        },
+        {
+          "text": "recession",
+          "en": "a significant decline in economic activity",
+          "example": "Writers often use “recession” when discussing this issue.",
+          "register": "formal"
+        },
+        {
+          "text": "gross domestic product",
+          "en": "the total value of goods and services produced in a country",
+          "example": "Writers often use “gross domestic product” when discussing this issue.",
+          "register": "formal"
+        },
+        {
+          "text": "disposable income",
+          "en": "money left after taxes and essential costs",
+          "example": "Writers often use “disposable income” when discussing this issue.",
+          "register": "formal"
+        },
+        {
+          "text": "job security",
+          "en": "the likelihood that employment will continue",
+          "example": "Writers often use “job security” when discussing this issue.",
+          "register": "formal"
+        },
+        {
+          "text": "working conditions",
+          "en": "the circumstances in which people do their jobs",
+          "example": "Writers often use “working conditions” when discussing this issue.",
+          "register": "formal"
+        },
+        {
+          "text": "wage gap",
+          "en": "a difference between the earnings of groups",
+          "example": "Writers often use “wage gap” when discussing this issue.",
+          "register": "formal"
+        },
+        {
+          "text": "purchasing power",
+          "en": "the amount of goods or services money can buy",
+          "example": "Writers often use “purchasing power” when discussing this issue.",
+          "register": "formal"
+        },
+        {
+          "text": "economic downturn",
+          "en": "a period when economic activity becomes weaker",
+          "example": "Writers often use “economic downturn” when discussing this issue.",
+          "register": "formal"
+        },
+        {
+          "text": "cost of living",
+          "en": "the amount needed to pay for basic everyday expenses",
+          "example": "Writers often use “cost of living” when discussing this issue.",
+          "register": "formal"
+        },
+        {
+          "text": "small business",
+          "en": "a company with a relatively small workforce or revenue",
+          "example": "Writers often use “small business” when discussing this issue.",
+          "register": "formal"
+        },
+        {
+          "text": "unemployment benefit",
+          "en": "financial support for people without a job",
+          "example": "Writers often use “unemployment benefit” when discussing this issue.",
+          "register": "formal"
+        },
+        {
+          "text": "career progression",
+          "en": "the development of someone's work responsibilities or status",
+          "example": "Writers often use “career progression” when discussing this issue.",
+          "register": "formal"
+        }
+      ]
+    },
+    {
+      "id": "ielts_extension_07",
+      "title": "Technology & media",
+      "words": [
+        {
+          "text": "automation",
+          "en": "the use of machines or software to perform tasks",
+          "example": "Writers often use “automation” when discussing this issue.",
+          "register": "formal"
+        },
+        {
+          "text": "artificial intelligence",
+          "en": "computer systems that perform tasks associated with human intelligence",
+          "example": "Writers often use “artificial intelligence” when discussing this issue.",
+          "register": "formal"
+        },
+        {
+          "text": "data protection",
+          "en": "rules and practices that safeguard personal information",
+          "example": "Writers often use “data protection” when discussing this issue.",
+          "register": "formal"
+        },
+        {
+          "text": "digital divide",
+          "en": "the gap between people with and without access to digital tools",
+          "example": "Writers often use “digital divide” when discussing this issue.",
+          "register": "formal"
+        },
+        {
+          "text": "cybersecurity",
+          "en": "the protection of computers and networks from attack",
+          "example": "Writers often use “cybersecurity” when discussing this issue.",
+          "register": "formal"
+        },
+        {
+          "text": "algorithm",
+          "en": "a set of rules used by a computer to solve a problem",
+          "example": "Writers often use “algorithm” when discussing this issue.",
+          "register": "formal"
+        },
+        {
+          "text": "online engagement",
+          "en": "the ways people interact with digital content",
+          "example": "Writers often use “online engagement” when discussing this issue.",
+          "register": "formal"
+        },
+        {
+          "text": "screen time",
+          "en": "the time spent using a device with a screen",
+          "example": "Writers often use “screen time” when discussing this issue.",
+          "register": "formal"
+        },
+        {
+          "text": "connectivity",
+          "en": "the ability of devices or people to connect",
+          "example": "Writers often use “connectivity” when discussing this issue.",
+          "register": "formal"
+        },
+        {
+          "text": "technological adoption",
+          "en": "the process of starting to use a new technology",
+          "example": "Writers often use “technological adoption” when discussing this issue.",
+          "register": "formal"
+        },
+        {
+          "text": "privacy concern",
+          "en": "worry about how personal information is used",
+          "example": "Writers often use “privacy concern” when discussing this issue.",
+          "register": "formal"
+        },
+        {
+          "text": "digital literacy",
+          "en": "the ability to use digital tools safely and effectively",
+          "example": "Writers often use “digital literacy” when discussing this issue.",
+          "register": "formal"
+        },
+        {
+          "text": "misinformation",
+          "en": "false or inaccurate information shared as if it were true",
+          "example": "Writers often use “misinformation” when discussing this issue.",
+          "register": "formal"
+        },
+        {
+          "text": "media coverage",
+          "en": "the way news organizations report an event",
+          "example": "Writers often use “media coverage” when discussing this issue.",
+          "register": "formal"
+        },
+        {
+          "text": "content moderation",
+          "en": "reviewing and managing material shared online",
+          "example": "Writers often use “content moderation” when discussing this issue.",
+          "register": "formal"
+        },
+        {
+          "text": "remote access",
+          "en": "the ability to use a system from another location",
+          "example": "Writers often use “remote access” when discussing this issue.",
+          "register": "formal"
+        },
+        {
+          "text": "data breach",
+          "en": "an incident in which protected information is exposed",
+          "example": "Writers often use “data breach” when discussing this issue.",
+          "register": "formal"
+        },
+        {
+          "text": "technological advancement",
+          "en": "the development of more capable technology",
+          "example": "Writers often use “technological advancement” when discussing this issue.",
+          "register": "formal"
+        },
+        {
+          "text": "user-friendly",
+          "en": "easy for people to understand and operate",
+          "example": "Writers often use “user-friendly” when discussing this issue.",
+          "register": "formal"
+        },
+        {
+          "text": "obsolete",
+          "en": "no longer used because something newer exists",
+          "example": "Writers often use “obsolete” when discussing this issue.",
+          "register": "formal"
+        }
+      ]
+    },
+    {
+      "id": "ielts_extension_08",
+      "title": "Health & well-being",
+      "words": [
+        {
+          "text": "prevalence",
+          "en": "the proportion of a population affected by a condition",
+          "example": "Writers often use “prevalence” when discussing this issue.",
+          "register": "formal"
+        },
+        {
+          "text": "incidence",
+          "en": "the number of new cases in a population over time",
+          "example": "Writers often use “incidence” when discussing this issue.",
+          "register": "formal"
+        },
+        {
+          "text": "prevention",
+          "en": "action taken to stop a problem before it occurs",
+          "example": "Writers often use “prevention” when discussing this issue.",
+          "register": "formal"
+        },
+        {
+          "text": "diagnosis",
+          "en": "the identification of an illness or condition",
+          "example": "Writers often use “diagnosis” when discussing this issue.",
+          "register": "formal"
+        },
+        {
+          "text": "treatment",
+          "en": "medical care given to improve a condition",
+          "example": "Writers often use “treatment” when discussing this issue.",
+          "register": "formal"
+        },
+        {
+          "text": "sedentary",
+          "en": "involving little physical movement or exercise",
+          "example": "Writers often use “sedentary” when discussing this issue.",
+          "register": "formal"
+        },
+        {
+          "text": "nutrition",
+          "en": "the process of obtaining and using food for health",
+          "example": "Writers often use “nutrition” when discussing this issue.",
+          "register": "formal"
+        },
+        {
+          "text": "life expectancy",
+          "en": "the average number of years a person is expected to live",
+          "example": "Writers often use “life expectancy” when discussing this issue.",
+          "register": "formal"
+        },
+        {
+          "text": "mortality rate",
+          "en": "the number of deaths in a population over a period",
+          "example": "Writers often use “mortality rate” when discussing this issue.",
+          "register": "formal"
+        },
+        {
+          "text": "epidemic",
+          "en": "a rapid spread of a disease among many people",
+          "example": "Writers often use “epidemic” when discussing this issue.",
+          "register": "formal"
+        },
+        {
+          "text": "chronic illness",
+          "en": "a health condition that continues for a long time",
+          "example": "Writers often use “chronic illness” when discussing this issue.",
+          "register": "formal"
+        },
+        {
+          "text": "preventive care",
+          "en": "health services intended to prevent illness",
+          "example": "Writers often use “preventive care” when discussing this issue.",
+          "register": "formal"
+        },
+        {
+          "text": "mental health",
+          "en": "a person's emotional and psychological well-being",
+          "example": "Writers often use “mental health” when discussing this issue.",
+          "register": "formal"
+        },
+        {
+          "text": "healthcare access",
+          "en": "the ability to obtain needed medical services",
+          "example": "Writers often use “healthcare access” when discussing this issue.",
+          "register": "formal"
+        },
+        {
+          "text": "public health",
+          "en": "the health of a population and measures to protect it",
+          "example": "Writers often use “public health” when discussing this issue.",
+          "register": "formal"
+        },
+        {
+          "text": "life satisfaction",
+          "en": "a person's overall evaluation of their life",
+          "example": "Writers often use “life satisfaction” when discussing this issue.",
+          "register": "formal"
+        },
+        {
+          "text": "sleep deprivation",
+          "en": "a state caused by not getting enough sleep",
+          "example": "Writers often use “sleep deprivation” when discussing this issue.",
+          "register": "formal"
+        },
+        {
+          "text": "physical activity",
+          "en": "movement that uses energy and supports fitness",
+          "example": "Writers often use “physical activity” when discussing this issue.",
+          "register": "formal"
+        },
+        {
+          "text": "health outcome",
+          "en": "a measurable effect of healthcare or an intervention",
+          "example": "Writers often use “health outcome” when discussing this issue.",
+          "register": "formal"
+        },
+        {
+          "text": "wellness programme",
+          "en": "an organized effort to support health",
+          "example": "Writers often use “wellness programme” when discussing this issue.",
+          "register": "formal"
+        }
+      ]
+    },
+    {
+      "id": "ielts_extension_09",
+      "title": "Academic linking",
+      "words": [
+        {
+          "text": "to a large extent",
+          "en": "used to show that a claim is mostly, but not completely, true",
+          "example": "Writers often use “to a large extent” when discussing this issue.",
+          "register": "formal"
+        },
+        {
+          "text": "in the long run",
+          "en": "over a long period of time",
+          "example": "Writers often use “in the long run” when discussing this issue.",
+          "register": "formal"
+        },
+        {
+          "text": "in light of",
+          "en": "considering a particular fact or evidence",
+          "example": "Writers often use “in light of” when discussing this issue.",
+          "register": "formal"
+        },
+        {
+          "text": "in the absence of",
+          "en": "when something is not available or present",
+          "example": "Writers often use “in the absence of” when discussing this issue.",
+          "register": "formal"
+        },
+        {
+          "text": "with regard to",
+          "en": "concerning or in relation to a topic",
+          "example": "Writers often use “with regard to” when discussing this issue.",
+          "register": "formal"
+        },
+        {
+          "text": "by the same token",
+          "en": "for a similar reason or in a similar way",
+          "example": "Writers often use “by the same token” when discussing this issue.",
+          "register": "formal"
+        },
+        {
+          "text": "on balance",
+          "en": "after considering the advantages and disadvantages",
+          "example": "Writers often use “on balance” when discussing this issue.",
+          "register": "formal"
+        },
+        {
+          "text": "in practical terms",
+          "en": "when considering how an idea works in real situations",
+          "example": "Writers often use “in practical terms” when discussing this issue.",
+          "register": "formal"
+        },
+        {
+          "text": "a case in point",
+          "en": "an example that clearly illustrates an idea",
+          "example": "Writers often use “a case in point” when discussing this issue.",
+          "register": "formal"
+        },
+        {
+          "text": "to some extent",
+          "en": "partly, but not completely",
+          "example": "Writers often use “to some extent” when discussing this issue.",
+          "register": "formal"
+        },
+        {
+          "text": "in contrast to",
+          "en": "when compared with something different",
+          "example": "Writers often use “in contrast to” when discussing this issue.",
+          "register": "formal"
+        },
+        {
+          "text": "as a consequence",
+          "en": "as a result of a particular action or situation",
+          "example": "Writers often use “as a consequence” when discussing this issue.",
+          "register": "formal"
+        },
+        {
+          "text": "in conjunction with",
+          "en": "together with or alongside something else",
+          "example": "Writers often use “in conjunction with” when discussing this issue.",
+          "register": "formal"
+        },
+        {
+          "text": "for the most part",
+          "en": "usually or in most cases",
+          "example": "Writers often use “for the most part” when discussing this issue.",
+          "register": "formal"
+        },
+        {
+          "text": "from this perspective",
+          "en": "when considered from this particular viewpoint",
+          "example": "Writers often use “from this perspective” when discussing this issue.",
+          "register": "formal"
+        },
+        {
+          "text": "a contributing factor",
+          "en": "one of several causes of an outcome",
+          "example": "Writers often use “a contributing factor” when discussing this issue.",
+          "register": "formal"
+        },
+        {
+          "text": "an underlying cause",
+          "en": "a fundamental reason that is not immediately obvious",
+          "example": "Writers often use “an underlying cause” when discussing this issue.",
+          "register": "formal"
+        },
+        {
+          "text": "a long-term consequence",
+          "en": "an effect that develops or remains over time",
+          "example": "Writers often use “a long-term consequence” when discussing this issue.",
+          "register": "formal"
+        },
+        {
+          "text": "a widely held belief",
+          "en": "an opinion shared by many people",
+          "example": "Writers often use “a widely held belief” when discussing this issue.",
+          "register": "formal"
+        },
+        {
+          "text": "a growing body of evidence",
+          "en": "an increasing amount of research supporting a view",
+          "example": "Writers often use “a growing body of evidence” when discussing this issue.",
+          "register": "formal"
+        }
+      ]
+    },
+    {
+      "id": "ielts_extension_30",
+      "title": "Graph language",
+      "words": [
+        {
+          "text": "upward trend",
+          "en": "a general pattern of increasing values over time",
+          "example": "Writers often use “upward trend” when discussing this issue.",
+          "register": "formal"
+        },
+        {
+          "text": "downward trend",
+          "en": "a general pattern of decreasing values over time",
+          "example": "Writers often use “downward trend” when discussing this issue.",
+          "register": "formal"
+        },
+        {
+          "text": "remain constant",
+          "en": "to stay at the same level without changing",
+          "example": "Writers often use “remain constant” when discussing this issue.",
+          "register": "formal"
+        },
+        {
+          "text": "reach a peak",
+          "en": "to arrive at the highest point in a period",
+          "example": "Writers often use “reach a peak” when discussing this issue.",
+          "register": "formal"
+        },
+        {
+          "text": "reach a low point",
+          "en": "to arrive at the lowest point in a period",
+          "example": "Writers often use “reach a low point” when discussing this issue.",
+          "register": "formal"
+        },
+        {
+          "text": "percentage point",
+          "en": "the arithmetic difference between two percentages",
+          "example": "Writers often use “percentage point” when discussing this issue.",
+          "register": "formal"
+        },
+        {
+          "text": "double",
+          "en": "to become twice as large as an earlier amount",
+          "example": "Writers often use “double” when discussing this issue.",
+          "register": "formal"
+        },
+        {
+          "text": "halve",
+          "en": "to become half as large as an earlier amount",
+          "example": "Writers often use “halve” when discussing this issue.",
+          "register": "formal"
+        },
+        {
+          "text": "marginal increase",
+          "en": "a very small rise in a value",
+          "example": "Writers often use “marginal increase” when discussing this issue.",
+          "register": "formal"
+        },
+        {
+          "text": "sharp decline",
+          "en": "a rapid and substantial fall",
+          "example": "Writers often use “sharp decline” when discussing this issue.",
+          "register": "formal"
+        },
+        {
+          "text": "gradual rise",
+          "en": "a slow and steady increase",
+          "example": "Writers often use “gradual rise” when discussing this issue.",
+          "register": "formal"
+        },
+        {
+          "text": "overall pattern",
+          "en": "the main direction or shape shown by the data",
+          "example": "Writers often use “overall pattern” when discussing this issue.",
+          "register": "formal"
+        },
+        {
+          "text": "at the beginning of the period",
+          "en": "during the first part of the time shown",
+          "example": "Writers often use “at the beginning of the period” when discussing this issue.",
+          "register": "formal"
+        },
+        {
+          "text": "by the end of the period",
+          "en": "at the final point in the time shown",
+          "example": "Writers often use “by the end of the period” when discussing this issue.",
+          "register": "formal"
+        },
+        {
+          "text": "in comparison with",
+          "en": "when measured or considered against another value",
+          "example": "Writers often use “in comparison with” when discussing this issue.",
+          "register": "formal"
+        },
+        {
+          "text": "the largest share",
+          "en": "the greatest proportion of a whole",
+          "example": "Writers often use “the largest share” when discussing this issue.",
+          "register": "formal"
+        },
+        {
+          "text": "the smallest proportion",
+          "en": "the least part of a total",
+          "example": "Writers often use “the smallest proportion” when discussing this issue.",
+          "register": "formal"
+        },
+        {
+          "text": "a considerable gap",
+          "en": "a large difference between two values",
+          "example": "Writers often use “a considerable gap” when discussing this issue.",
+          "register": "formal"
+        },
+        {
+          "text": "a slight variation",
+          "en": "a small change or difference",
+          "example": "Writers often use “a slight variation” when discussing this issue.",
+          "register": "formal"
+        },
+        {
+          "text": "to level off",
+          "en": "to stop rising or falling and become stable",
+          "example": "Writers often use “to level off” when discussing this issue.",
+          "register": "formal"
+        }
+      ]
+    },
+    {
+      "id": "ielts_extension_31",
+      "title": "Policy & governance",
+      "words": [
+        {
+          "text": "legislation",
+          "en": "laws considered collectively or a particular proposed law",
+          "example": "Writers often use “legislation” when discussing this issue.",
+          "register": "formal"
+        },
+        {
+          "text": "regulation",
+          "en": "an official rule that controls an activity",
+          "example": "Writers often use “regulation” when discussing this issue.",
+          "register": "formal"
+        },
+        {
+          "text": "enforcement",
+          "en": "the act of making sure that a law or rule is followed",
+          "example": "Writers often use “enforcement” when discussing this issue.",
+          "register": "formal"
+        },
+        {
+          "text": "taxpayer",
+          "en": "a person or organization that pays taxes",
+          "example": "Writers often use “taxpayer” when discussing this issue.",
+          "register": "formal"
+        },
+        {
+          "text": "taxation",
+          "en": "the system by which governments collect taxes",
+          "example": "Writers often use “taxation” when discussing this issue.",
+          "register": "formal"
+        },
+        {
+          "text": "subsidy",
+          "en": "money provided by government to support an activity",
+          "example": "Writers often use “subsidy” when discussing this issue.",
+          "register": "formal"
+        },
+        {
+          "text": "public expenditure",
+          "en": "money spent by a government",
+          "example": "Writers often use “public expenditure” when discussing this issue.",
+          "register": "formal"
+        },
+        {
+          "text": "private sector",
+          "en": "businesses that are not owned by the government",
+          "example": "Writers often use “private sector” when discussing this issue.",
+          "register": "formal"
+        },
+        {
+          "text": "public sector",
+          "en": "services and organizations operated by government",
+          "example": "Writers often use “public sector” when discussing this issue.",
+          "register": "formal"
+        },
+        {
+          "text": "stakeholder",
+          "en": "a person or group affected by a decision",
+          "example": "Writers often use “stakeholder” when discussing this issue.",
+          "register": "formal"
+        },
+        {
+          "text": "public consultation",
+          "en": "a process of gathering views from the public",
+          "example": "Writers often use “public consultation” when discussing this issue.",
+          "register": "formal"
+        },
+        {
+          "text": "accountability",
+          "en": "the duty to explain and accept responsibility for actions",
+          "example": "Writers often use “accountability” when discussing this issue.",
+          "register": "formal"
+        },
+        {
+          "text": "transparency",
+          "en": "openness that allows decisions to be understood",
+          "example": "Writers often use “transparency” when discussing this issue.",
+          "register": "formal"
+        },
+        {
+          "text": "implementation",
+          "en": "the process of putting a plan into practice",
+          "example": "Writers often use “implementation” when discussing this issue.",
+          "register": "formal"
+        },
+        {
+          "text": "mandate",
+          "en": "an official authority or instruction to act",
+          "example": "Writers often use “mandate” when discussing this issue.",
+          "register": "formal"
+        },
+        {
+          "text": "compliance",
+          "en": "the act of following a rule or requirement",
+          "example": "Writers often use “compliance” when discussing this issue.",
+          "register": "formal"
+        },
+        {
+          "text": "policy reform",
+          "en": "a change intended to improve an existing policy",
+          "example": "Writers often use “policy reform” when discussing this issue.",
+          "register": "formal"
+        },
+        {
+          "text": "public provision",
+          "en": "services or resources supplied by the state",
+          "example": "Writers often use “public provision” when discussing this issue.",
+          "register": "formal"
+        },
+        {
+          "text": "regulatory framework",
+          "en": "the set of rules governing an area of activity",
+          "example": "Writers often use “regulatory framework” when discussing this issue.",
+          "register": "formal"
+        },
+        {
+          "text": "unintended consequence",
+          "en": "an effect that was not planned or expected",
+          "example": "Writers often use “unintended consequence” when discussing this issue.",
+          "register": "formal"
+        }
+      ]
+    },
+    {
+      "id": "ielts_extension_32",
+      "title": "Cities & culture",
+      "words": [
+        {
+          "text": "cultural diversity",
+          "en": "the presence of different cultural groups in a society",
+          "example": "Writers often use “cultural diversity” when discussing this issue.",
+          "register": "formal"
+        },
+        {
+          "text": "preservation",
+          "en": "the act of protecting something from loss or damage",
+          "example": "Writers often use “preservation” when discussing this issue.",
+          "register": "formal"
+        },
+        {
+          "text": "overcrowding",
+          "en": "a condition in which too many people occupy a space",
+          "example": "Writers often use “overcrowding” when discussing this issue.",
+          "register": "formal"
+        },
+        {
+          "text": "affordable housing",
+          "en": "housing priced within the reach of typical households",
+          "example": "Writers often use “affordable housing” when discussing this issue.",
+          "register": "formal"
+        },
+        {
+          "text": "urban planning",
+          "en": "the design and organization of towns and cities",
+          "example": "Writers often use “urban planning” when discussing this issue.",
+          "register": "formal"
+        },
+        {
+          "text": "rural development",
+          "en": "efforts to improve economic and social life outside cities",
+          "example": "Writers often use “rural development” when discussing this issue.",
+          "register": "formal"
+        },
+        {
+          "text": "traffic congestion",
+          "en": "a situation in which roads are crowded with vehicles",
+          "example": "Writers often use “traffic congestion” when discussing this issue.",
+          "register": "formal"
+        },
+        {
+          "text": "commuter",
+          "en": "a person who travels regularly between home and work",
+          "example": "Writers often use “commuter” when discussing this issue.",
+          "register": "formal"
+        },
+        {
+          "text": "local community",
+          "en": "people who live in the same area",
+          "example": "Writers often use “local community” when discussing this issue.",
+          "register": "formal"
+        },
+        {
+          "text": "public amenity",
+          "en": "a useful facility available to people in a community",
+          "example": "Writers often use “public amenity” when discussing this issue.",
+          "register": "formal"
+        },
+        {
+          "text": "quality of life",
+          "en": "a person's general level of health, comfort, and happiness",
+          "example": "Writers often use “quality of life” when discussing this issue.",
+          "register": "formal"
+        },
+        {
+          "text": "green space",
+          "en": "an area of grass, trees, or other natural features in a town",
+          "example": "Writers often use “green space” when discussing this issue.",
+          "register": "formal"
+        },
+        {
+          "text": "pedestrian-friendly",
+          "en": "designed to be safe and convenient for people walking",
+          "example": "Writers often use “pedestrian-friendly” when discussing this issue.",
+          "register": "formal"
+        },
+        {
+          "text": "heritage site",
+          "en": "a place valued for its historical or cultural importance",
+          "example": "Writers often use “heritage site” when discussing this issue.",
+          "register": "formal"
+        },
+        {
+          "text": "mass tourism",
+          "en": "large numbers of people visiting the same destination",
+          "example": "Writers often use “mass tourism” when discussing this issue.",
+          "register": "formal"
+        },
+        {
+          "text": "resident population",
+          "en": "people who normally live in a place",
+          "example": "Writers often use “resident population” when discussing this issue.",
+          "register": "formal"
+        },
+        {
+          "text": "urban renewal",
+          "en": "the improvement or redevelopment of an urban area",
+          "example": "Writers often use “urban renewal” when discussing this issue.",
+          "register": "formal"
+        },
+        {
+          "text": "public transport network",
+          "en": "connected bus, train, or other shared travel services",
+          "example": "Writers often use “public transport network” when discussing this issue.",
+          "register": "formal"
+        },
+        {
+          "text": "mixed-use development",
+          "en": "an area combining homes, shops, and workplaces",
+          "example": "Writers often use “mixed-use development” when discussing this issue.",
+          "register": "formal"
+        }
+      ]
+    },
+    {
+      "id": "ielts_extension_33",
+      "title": "Academic expression",
+      "words": [
+        {
+          "text": "a notable exception",
+          "en": "a case that is important because it differs from a general rule",
+          "example": "Writers often use “a notable exception” when discussing this issue.",
+          "register": "formal"
+        },
+        {
+          "text": "it is reasonable to assume",
+          "en": "it is sensible to accept something as likely, though not certain",
+          "example": "Writers often use “it is reasonable to assume” when discussing this issue.",
+          "register": "formal"
+        },
+        {
+          "text": "this raises the question of",
+          "en": "this introduces an important issue to consider",
+          "example": "Writers often use “this raises the question of” when discussing this issue.",
+          "register": "formal"
+        },
+        {
+          "text": "the available evidence",
+          "en": "the information that can currently be used to support a conclusion",
+          "example": "Writers often use “the available evidence” when discussing this issue.",
+          "register": "formal"
+        },
+        {
+          "text": "a range of factors",
+          "en": "several different elements that may affect an outcome",
+          "example": "Writers often use “a range of factors” when discussing this issue.",
+          "register": "formal"
+        },
+        {
+          "text": "a clear distinction",
+          "en": "an easily understood difference between two things",
+          "example": "Writers often use “a clear distinction” when discussing this issue.",
+          "register": "formal"
+        },
+        {
+          "text": "a common misconception",
+          "en": "a widely held but incorrect belief",
+          "example": "Writers often use “a common misconception” when discussing this issue.",
+          "register": "formal"
+        },
+        {
+          "text": "a practical alternative",
+          "en": "another option that can realistically be used",
+          "example": "Writers often use “a practical alternative” when discussing this issue.",
+          "register": "formal"
+        },
+        {
+          "text": "an effective measure",
+          "en": "an action that successfully achieves its intended purpose",
+          "example": "Writers often use “an effective measure” when discussing this issue.",
+          "register": "formal"
+        },
+        {
+          "text": "a potential drawback",
+          "en": "a possible disadvantage that should be considered",
+          "example": "Writers often use “a potential drawback” when discussing this issue.",
+          "register": "formal"
+        },
+        {
+          "text": "to address this concern",
+          "en": "to take action in response to a worry or problem",
+          "example": "Writers often use “to address this concern” when discussing this issue.",
+          "register": "formal"
+        },
+        {
+          "text": "to provide an explanation",
+          "en": "to give reasons that make an event or result understandable",
+          "example": "Writers often use “to provide an explanation” when discussing this issue.",
+          "register": "formal"
+        },
+        {
+          "text": "to reach a consensus",
+          "en": "to arrive at a shared agreement",
+          "example": "Writers often use “to reach a consensus” when discussing this issue.",
+          "register": "formal"
+        },
+        {
+          "text": "to place emphasis on",
+          "en": "to give particular importance or attention to something",
+          "example": "Writers often use “to place emphasis on” when discussing this issue.",
+          "register": "formal"
+        },
+        {
+          "text": "to draw attention to",
+          "en": "to make people notice a particular point",
+          "example": "Writers often use “to draw attention to” when discussing this issue.",
+          "register": "formal"
+        },
+        {
+          "text": "to take into account",
+          "en": "to consider a relevant fact when deciding or reasoning",
+          "example": "Writers often use “to take into account” when discussing this issue.",
+          "register": "formal"
+        },
+        {
+          "text": "to pose a threat",
+          "en": "to present a possible danger or risk",
+          "example": "Writers often use “to pose a threat” when discussing this issue.",
+          "register": "formal"
+        },
+        {
+          "text": "to bring about change",
+          "en": "to cause a situation to become different",
+          "example": "Writers often use “to bring about change” when discussing this issue.",
+          "register": "formal"
+        },
+        {
+          "text": "to be associated with",
+          "en": "to be connected with, without necessarily causing",
+          "example": "Writers often use “to be associated with” when discussing this issue.",
+          "register": "formal"
+        },
+        {
+          "text": "to be dependent on",
+          "en": "to require or be affected by a particular condition",
+          "example": "Writers often use “to be dependent on” when discussing this issue.",
+          "register": "formal"
+        },
+        {
+          "text": "epistemic",
+          "en": "relating to knowledge, its sources, or its justification",
+          "example": "The essay makes an epistemic claim about the reliability of the evidence.",
+          "register": "formal"
+        }
+      ]
+    },
+    {
+      "id": "education_learning",
+      "title": "Education & learning",
+      "words": [
+        {
+          "text": "curriculum reform",
+          "en": "changes to the subjects or content taught in schools",
+          "example": "Curriculum reform should reflect the skills students need in adult life.",
+          "register": "formal"
+        },
+        {
+          "text": "learning outcomes",
+          "en": "the knowledge or skills learners gain from a course",
+          "example": "Clear learning outcomes help students understand the purpose of each course.",
+          "register": "formal"
+        },
+        {
+          "text": "attainment gap",
+          "en": "a difference in educational achievement between groups",
+          "example": "Targeted support may help narrow the attainment gap.",
+          "register": "formal"
+        },
+        {
+          "text": "tuition fees",
+          "en": "charges paid for teaching at a school, college, or university",
+          "example": "High tuition fees can discourage students from lower-income families.",
+          "register": "formal"
+        },
+        {
+          "text": "transferable skills",
+          "en": "abilities that are useful across different jobs or settings",
+          "example": "Teamwork and communication are transferable skills valued by many employers.",
+          "register": "formal"
+        }
+      ]
+    },
+    {
+      "id": "work_economy",
+      "title": "Work & the economy",
+      "words": [
+        {
+          "text": "work-life balance",
+          "en": "the relationship between time spent working and personal life",
+          "example": "Flexible schedules can improve work-life balance for parents.",
+          "register": "formal"
+        },
+        {
+          "text": "labour market",
+          "en": "the supply of workers and the demand for their skills",
+          "example": "Automation is changing the skills required in the labour market.",
+          "register": "formal"
+        },
+        {
+          "text": "professional development",
+          "en": "training that helps someone progress in a career",
+          "example": "Employers can support professional development through mentoring.",
+          "register": "formal"
+        },
+        {
+          "text": "income inequality",
+          "en": "an uneven distribution of income across a population",
+          "example": "Access to education may help reduce income inequality over time.",
+          "register": "formal"
+        },
+        {
+          "text": "economic growth",
+          "en": "an increase in the production of goods and services",
+          "example": "Investment in infrastructure can contribute to economic growth.",
+          "register": "formal"
+        },
+        {
+          "text": "productivity gains",
+          "en": "increases in the amount produced for a given amount of work",
+          "example": "Digital tools may create productivity gains, although workers need training.",
+          "register": "formal"
+        }
+      ]
+    },
+    {
+      "id": "technology_environment",
+      "title": "Technology & the environment",
+      "words": [
+        {
+          "text": "data privacy",
+          "en": "the protection of personal information",
+          "example": "Companies should explain how they use data and protect data privacy.",
+          "register": "formal"
+        },
+        {
+          "text": "routine tasks",
+          "en": "repeated activities that follow a predictable process",
+          "example": "Software can automate routine tasks and free staff for complex work.",
+          "register": "formal"
+        },
+        {
+          "text": "carbon emissions",
+          "en": "gases released by activities such as transport and energy production",
+          "example": "A reliable bus network could help cities lower carbon emissions.",
+          "register": "formal"
+        },
+        {
+          "text": "biodiversity loss",
+          "en": "the reduction in the variety of plant and animal life",
+          "example": "Habitat destruction is a major cause of biodiversity loss.",
+          "register": "formal"
+        }
+      ]
+    },
+    {
+      "id": "health_society",
+      "title": "Health & society",
+      "words": [
+        {
+          "text": "preventive healthcare",
+          "en": "care intended to stop illness or detect it early",
+          "example": "Preventive healthcare can reduce the need for costly treatment later.",
+          "register": "formal"
+        },
+        {
+          "text": "sedentary lifestyle",
+          "en": "a way of living that involves little physical activity",
+          "example": "Long periods of screen use can contribute to a sedentary lifestyle.",
+          "register": "formal"
+        },
+        {
+          "text": "mental well-being",
+          "en": "a person’s emotional and psychological health",
+          "example": "Strong social connections can support mental well-being.",
+          "register": "formal"
+        },
+        {
+          "text": "vulnerable groups",
+          "en": "people who face greater risks or barriers than others",
+          "example": "Public services should be accessible to vulnerable groups.",
+          "register": "formal"
+        }
+      ]
+    },
+    {
+      "id": "cities_policy",
+      "title": "Cities & public policy",
+      "words": [
+        {
+          "text": "evidence-based decisions",
+          "en": "choices informed by reliable research and data",
+          "example": "Evidence-based decisions are more likely to address the causes of a problem.",
+          "register": "formal"
+        },
+        {
+          "text": "enforce regulations",
+          "en": "make sure rules are followed",
+          "example": "Authorities need enough staff to enforce regulations consistently.",
+          "register": "formal"
+        },
+        {
+          "text": "unintended consequences",
+          "en": "effects that were not planned or expected",
+          "example": "A new parking policy may have unintended consequences for small businesses.",
+          "register": "formal"
+        },
+        {
+          "text": "allocate resources",
+          "en": "distribute money, staff, or materials for specific purposes",
+          "example": "Local councils must allocate resources according to community needs.",
+          "register": "formal"
+        }
+      ]
+    },
+    {
+      "id": "media_culture_research",
+      "title": "Media, culture & research",
+      "words": [
+        {
+          "text": "media literacy",
+          "en": "the ability to assess and interpret media messages",
+          "example": "Media literacy helps students distinguish reporting from opinion.",
+          "register": "formal"
+        },
+        {
+          "text": "credible sources",
+          "en": "sources that are trustworthy and supported by evidence",
+          "example": "Students should compare credible sources before reaching a conclusion.",
+          "register": "formal"
+        },
+        {
+          "text": "editorial independence",
+          "en": "freedom for journalists to make reporting decisions without improper influence",
+          "example": "Editorial independence can strengthen public trust in journalism.",
+          "register": "formal"
+        },
+        {
+          "text": "globalisation",
+          "en": "growing connections between countries through trade, travel, and communication",
+          "example": "Globalisation has made some products widely available.",
+          "register": "formal"
+        },
+        {
+          "text": "research findings",
+          "en": "results produced by a study or investigation",
+          "example": "The research findings should be interpreted in light of the sample size.",
+          "register": "formal"
+        }
+      ]
+    },
+    {
+      "id": "task1_data_language",
+      "title": "Task 1: data & trends",
+      "words": [
+        {
+          "text": "remain stable",
+          "en": "to stay at roughly the same level",
+          "example": "After 2018, the proportion remained stable at around 40 per cent.",
+          "register": "formal"
+        },
+        {
+          "text": "peak at",
+          "en": "to reach the highest point of a period",
+          "example": "Visitor numbers peaked at 1.2 million in July.",
+          "register": "formal"
+        },
+        {
+          "text": "a gradual decline",
+          "en": "a slow decrease over time",
+          "example": "The chart shows a gradual decline in household water use.",
+          "register": "formal"
+        },
+        {
+          "text": "a sharp increase",
+          "en": "a fast and substantial rise",
+          "example": "There was a sharp increase in online sales after 2020.",
+          "register": "formal"
+        },
+        {
+          "text": "in percentage points",
+          "en": "used to describe the difference between two percentages",
+          "example": "The share rose from 20 to 30 per cent, an increase of 10 percentage points.",
+          "register": "formal"
+        }
+      ]
+    },
+    {
+      "id": "grammar_accuracy",
+      "title": "Grammar & accuracy",
+      "words": [
+        {
+          "text": "subject–verb agreement",
+          "en": "make the verb match the main subject in number",
+          "example": "The number of applicants has risen, while a number of courses have expanded.",
+          "register": "formal"
+        },
+        {
+          "text": "countable and uncountable nouns",
+          "en": "use quantity words and plural forms that match the noun",
+          "example": "The survey collected useful information and several detailed responses.",
+          "register": "formal"
+        },
+        {
+          "text": "time reference",
+          "en": "choose a tense that matches when an event happened or continues",
+          "example": "The rate fell in 2015, but it has increased since then.",
+          "register": "formal"
+        },
+        {
+          "text": "modal verbs",
+          "en": "use verbs such as may, might, and should to show possibility or advice",
+          "example": "Local authorities could improve access by extending evening services.",
+          "register": "formal"
+        },
+        {
+          "text": "conditional sentences",
+          "en": "use if-clauses to connect a condition with a likely or imagined result",
+          "example": "If bus services were more reliable, fewer commuters might drive.",
+          "register": "formal"
+        },
+        {
+          "text": "relative clauses",
+          "en": "add information about a person, place, or thing using who, which, or that",
+          "example": "Students who receive regular feedback can identify weaknesses sooner.",
+          "register": "formal"
+        },
+        {
+          "text": "passive voice",
+          "en": "focus on an action or result when the doer is unknown or less important",
+          "example": "The responses were collected online and analysed by the research team.",
+          "register": "formal"
+        },
+        {
+          "text": "parallel structure",
+          "en": "use the same grammatical form for items in a list",
+          "example": "The policy aims to cut waste, improve access, and reduce costs.",
+          "register": "formal"
+        },
+        {
+          "text": "hedging",
+          "en": "use cautious language when a claim is uncertain or limited",
+          "example": "The findings suggest that flexible hours may improve staff retention.",
+          "register": "formal"
+        },
+        {
+          "text": "article use",
+          "en": "use a, an, or the appropriately with singular countable nouns",
+          "example": "A university introduced the programme after a year of consultation.",
+          "register": "formal"
+        },
+        {
+          "text": "complex sentence",
+          "en": "combine a main clause with a dependent clause to show relationships",
+          "example": "Although the scheme is costly, it could benefit low-income households.",
+          "register": "formal"
+        },
+        {
+          "text": "preposition collocation",
+          "en": "learn which preposition naturally follows a particular word",
+          "example": "Several factors contribute to the decline, including higher costs.",
+          "register": "formal"
+        }
+      ]
+    },
+    {
+      "id": "crime_justice",
+      "title": "Crime & public safety",
+      "words": [
+        {
+          "text": "deter crime",
+          "en": "discourage people from committing offences",
+          "example": "Visible street lighting may deter crime in poorly lit areas.",
+          "register": "formal"
+        },
+        {
+          "text": "repeat offending",
+          "en": "committing another offence after an earlier conviction",
+          "example": "Education and employment support may help reduce repeat offending.",
+          "register": "formal"
+        },
+        {
+          "text": "community service",
+          "en": "unpaid work performed for the benefit of the community as a penalty",
+          "example": "Community service can allow offenders to make a practical contribution.",
+          "register": "formal"
+        },
+        {
+          "text": "rehabilitation programme",
+          "en": "support intended to help an offender return to society",
+          "example": "A rehabilitation programme may address the causes of harmful behaviour.",
+          "register": "formal"
+        },
+        {
+          "text": "public safety",
+          "en": "the protection of people from danger or harm",
+          "example": "Public safety should be considered when cities redesign busy roads.",
+          "register": "formal"
+        },
+        {
+          "text": "victim support",
+          "en": "services that assist people affected by crime",
+          "example": "Victim support services can provide advice as well as emotional care.",
+          "register": "formal"
+        },
+        {
+          "text": "juvenile justice",
+          "en": "the legal system and policies concerning young offenders",
+          "example": "Juvenile justice systems often place greater emphasis on rehabilitation.",
+          "register": "formal"
+        },
+        {
+          "text": "law enforcement",
+          "en": "the work of ensuring that laws are obeyed",
+          "example": "Effective law enforcement depends on public trust and clear procedures.",
+          "register": "formal"
+        }
+      ]
+    },
+    {
+      "id": "food_agriculture",
+      "title": "Food & agriculture",
+      "words": [
+        {
+          "text": "food security",
+          "en": "reliable access to enough safe and nutritious food",
+          "example": "Drought can threaten food security in regions dependent on rain-fed crops.",
+          "register": "formal"
+        },
+        {
+          "text": "food waste",
+          "en": "food that is discarded despite being suitable for consumption",
+          "example": "Clear date labels could help households reduce food waste.",
+          "register": "formal"
+        },
+        {
+          "text": "seasonal produce",
+          "en": "fruit and vegetables grown and sold during their natural season",
+          "example": "Buying seasonal produce can support nearby farms.",
+          "register": "formal"
+        },
+        {
+          "text": "intensive farming",
+          "en": "high-output agriculture that uses substantial inputs on limited land",
+          "example": "Intensive farming can increase yields but may place pressure on soil and water.",
+          "register": "formal"
+        },
+        {
+          "text": "sustainable farming",
+          "en": "agriculture that protects resources while producing food over time",
+          "example": "Sustainable farming practices can improve soil health.",
+          "register": "formal"
+        },
+        {
+          "text": "nutritional value",
+          "en": "the amount of nutrients a food provides",
+          "example": "Food education can help consumers compare nutritional value.",
+          "register": "formal"
+        },
+        {
+          "text": "food labelling",
+          "en": "information printed on food packaging",
+          "example": "Consistent food labelling makes ingredients easier to compare.",
+          "register": "formal"
+        },
+        {
+          "text": "local supply chain",
+          "en": "the linked steps that move goods from nearby producers to buyers",
+          "example": "A local supply chain can connect small farms with urban markets.",
+          "register": "formal"
+        }
+      ]
+    },
+    {
+      "id": "family_children",
+      "title": "Family & childhood",
+      "words": [
+        {
+          "text": "early childhood development",
+          "en": "the physical, social, and cognitive growth of young children",
+          "example": "Quality childcare can support early childhood development.",
+          "register": "formal"
+        },
+        {
+          "text": "childcare provision",
+          "en": "the availability of services that care for children",
+          "example": "Affordable childcare provision can help parents return to work.",
+          "register": "formal"
+        },
+        {
+          "text": "parental leave",
+          "en": "time away from work for a parent after a child is born or adopted",
+          "example": "Paid parental leave can give families more time to adjust.",
+          "register": "formal"
+        },
+        {
+          "text": "peer pressure",
+          "en": "influence from people of a similar age or social group",
+          "example": "Schools can help young people respond to peer pressure.",
+          "register": "formal"
+        },
+        {
+          "text": "household responsibilities",
+          "en": "regular tasks needed to maintain a home",
+          "example": "Sharing household responsibilities can teach children independence.",
+          "register": "formal"
+        },
+        {
+          "text": "intergenerational support",
+          "en": "help or care exchanged between different age groups",
+          "example": "Intergenerational support can benefit both older people and young families.",
+          "register": "formal"
+        },
+        {
+          "text": "independent decision-making",
+          "en": "the ability to make choices without relying on others",
+          "example": "Project work can help students develop independent decision-making.",
+          "register": "formal"
+        }
+      ]
+    },
+    {
+      "id": "tourism_culture",
+      "title": "Tourism & culture",
+      "words": [
+        {
+          "text": "cultural exchange",
+          "en": "sharing ideas and customs between people from different cultures",
+          "example": "Study abroad programmes can encourage cultural exchange.",
+          "register": "formal"
+        },
+        {
+          "text": "visitor management",
+          "en": "planning how visitors use a place or attraction",
+          "example": "Good visitor management can reduce crowding in historic centres.",
+          "register": "formal"
+        },
+        {
+          "text": "seasonal employment",
+          "en": "work that is available mainly during certain times of year",
+          "example": "Tourism creates seasonal employment in many coastal communities.",
+          "register": "formal"
+        },
+        {
+          "text": "overtourism",
+          "en": "tourism at a level that harms local life or the environment",
+          "example": "Overtourism can place pressure on housing and public transport.",
+          "register": "formal"
+        },
+        {
+          "text": "local economy",
+          "en": "the businesses, jobs, and income within a particular area",
+          "example": "Tourist spending can support the local economy.",
+          "register": "formal"
+        },
+        {
+          "text": "authentic experience",
+          "en": "an experience that reflects local life and culture",
+          "example": "Smaller guided tours may offer visitors a more authentic experience.",
+          "register": "formal"
+        }
+      ]
+    },
+    {
+      "id": "science_research",
+      "title": "Science & research",
+      "words": [
+        {
+          "text": "longitudinal study",
+          "en": "research that follows the same people or group over a period of time",
+          "example": "A longitudinal study can show how habits change over several years.",
+          "register": "formal"
+        },
+        {
+          "text": "causal relationship",
+          "en": "a connection in which one factor directly produces a change in another",
+          "example": "Further research is needed to establish a causal relationship.",
+          "register": "formal"
+        },
+        {
+          "text": "replicate findings",
+          "en": "repeat a study to check whether similar results occur",
+          "example": "Other teams should replicate the findings before the treatment is widely adopted.",
+          "register": "formal"
+        },
+        {
+          "text": "research limitation",
+          "en": "a feature of a study that restricts its conclusions",
+          "example": "The small sample is an important research limitation.",
+          "register": "formal"
+        },
+        {
+          "text": "data collection",
+          "en": "the process of gathering information for analysis",
+          "example": "Consistent data collection improves comparisons between regions.",
+          "register": "formal"
+        },
+        {
+          "text": "scientific evidence",
+          "en": "information obtained through systematic observation or testing",
+          "example": "Policy decisions should take account of the available scientific evidence.",
+          "register": "formal"
+        }
+      ]
     }
   ],
   "phrases": [
@@ -595,6 +2851,111 @@
       "en": "Overall, the benefits will probably be greater than the costs if…",
       "note": "State the condition that supports your conclusion.",
       "register": "formal"
+    },
+    {
+      "situation": "Writing Task 2",
+      "text": "One contributing factor is…",
+      "en": "One factor that helps cause the situation is…",
+      "note": "Name a specific cause, then explain how it contributes to the issue.",
+      "register": "formal"
+    },
+    {
+      "situation": "Writing Task 2",
+      "text": "A potential drawback of this approach is…",
+      "en": "One possible disadvantage of this approach is…",
+      "note": "Follow with a concrete consequence, not a general objection.",
+      "register": "formal"
+    },
+    {
+      "situation": "Writing Task 2",
+      "text": "This may be effective provided that…",
+      "en": "This may work well if…",
+      "note": "Use provided that to state a necessary condition.",
+      "register": "formal"
+    },
+    {
+      "situation": "Writing Task 2",
+      "text": "The issue cannot be attributed to a single cause.",
+      "en": "The issue has more than one cause.",
+      "note": "Use this to introduce a balanced discussion of interacting factors.",
+      "register": "formal"
+    },
+    {
+      "situation": "Writing Task 2",
+      "text": "On balance, the advantages are likely to outweigh the disadvantages.",
+      "en": "Overall, the benefits will probably be greater than the drawbacks.",
+      "note": "Use only when the essay has compared both sides and supports this judgement.",
+      "register": "formal"
+    },
+    {
+      "situation": "Writing Task 1",
+      "text": "The figure for X was approximately twice that for Y.",
+      "en": "X was about double Y.",
+      "note": "Use for a clear comparison between two values.",
+      "register": "formal"
+    },
+    {
+      "situation": "Writing Task 1",
+      "text": "X accounted for the largest proportion, whereas Y represented the smallest.",
+      "en": "X made up the biggest share, while Y made up the smallest.",
+      "note": "Replace X and Y with categories shown in the visual.",
+      "register": "formal"
+    },
+    {
+      "situation": "Writing Task 1",
+      "text": "After reaching a peak in…, the figure declined gradually.",
+      "en": "After its highest point in…, the figure fell slowly.",
+      "note": "Use past tense for a completed time period.",
+      "register": "formal"
+    },
+    {
+      "situation": "Speaking Part 1",
+      "text": "I have been interested in… for as long as I can remember.",
+      "en": "I have liked… for a long time.",
+      "note": "Adapt the ending to a genuine interest or activity.",
+      "register": "neutral"
+    },
+    {
+      "situation": "Speaking Part 2",
+      "text": "One detail that stands out in my memory is…",
+      "en": "One thing I remember clearly is…",
+      "note": "Use to add a specific detail to a personal story.",
+      "register": "neutral"
+    },
+    {
+      "situation": "Speaking Part 3",
+      "text": "The answer may differ depending on…",
+      "en": "It may be different according to…",
+      "note": "Name the factor that could change the answer.",
+      "register": "neutral"
+    },
+    {
+      "situation": "Speaking Part 3",
+      "text": "A practical way to address this would be to…",
+      "en": "One realistic way to deal with this is to…",
+      "note": "Suggest a realistic action and explain who could take it.",
+      "register": "neutral"
+    },
+    {
+      "situation": "Linking ideas",
+      "text": "Admittedly, this measure would involve an initial cost.",
+      "en": "It is true that this measure would cost money at first.",
+      "note": "Acknowledge a limitation before explaining the longer-term benefit.",
+      "register": "formal"
+    },
+    {
+      "situation": "Linking ideas",
+      "text": "The long-term impact would depend on how…",
+      "en": "The lasting effect would depend on how…",
+      "note": "Complete with a condition, such as how the policy is funded.",
+      "register": "formal"
+    },
+    {
+      "situation": "Reading and listening",
+      "text": "The passage does not provide sufficient information to determine whether…",
+      "en": "There is not enough information in the passage to know whether…",
+      "note": "Useful reasoning for Not Given questions; do not infer missing details.",
+      "register": "neutral"
     }
   ]
 }

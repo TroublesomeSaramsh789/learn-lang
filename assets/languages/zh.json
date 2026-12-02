@@ -441,6 +441,1704 @@
           "register": "neutral"
         }
       ]
+    },
+    {
+      "id": "numbers_0_100",
+      "title": "Numbers 0–100",
+      "words": [
+        {
+          "text": "零",
+          "en": "zero",
+          "example": "数字 0 用中文写作“零”。",
+          "register": "neutral"
+        },
+        {
+          "text": "一",
+          "en": "one",
+          "example": "数字 1 用中文写作“一”。",
+          "register": "neutral"
+        },
+        {
+          "text": "二",
+          "en": "two",
+          "example": "数字 2 用中文写作“二”。",
+          "register": "neutral"
+        },
+        {
+          "text": "三",
+          "en": "three",
+          "example": "数字 3 用中文写作“三”。",
+          "register": "neutral"
+        },
+        {
+          "text": "四",
+          "en": "four",
+          "example": "数字 4 用中文写作“四”。",
+          "register": "neutral"
+        },
+        {
+          "text": "五",
+          "en": "five",
+          "example": "数字 5 用中文写作“五”。",
+          "register": "neutral"
+        },
+        {
+          "text": "六",
+          "en": "six",
+          "example": "数字 6 用中文写作“六”。",
+          "register": "neutral"
+        },
+        {
+          "text": "七",
+          "en": "seven",
+          "example": "数字 7 用中文写作“七”。",
+          "register": "neutral"
+        },
+        {
+          "text": "八",
+          "en": "eight",
+          "example": "数字 8 用中文写作“八”。",
+          "register": "neutral"
+        },
+        {
+          "text": "九",
+          "en": "nine",
+          "example": "数字 9 用中文写作“九”。",
+          "register": "neutral"
+        },
+        {
+          "text": "十",
+          "en": "ten",
+          "example": "数字 10 用中文写作“十”。",
+          "register": "neutral"
+        },
+        {
+          "text": "十一",
+          "en": "eleven",
+          "example": "数字 11 用中文写作“十一”。",
+          "register": "neutral"
+        },
+        {
+          "text": "十二",
+          "en": "twelve",
+          "example": "数字 12 用中文写作“十二”。",
+          "register": "neutral"
+        },
+        {
+          "text": "十三",
+          "en": "thirteen",
+          "example": "数字 13 用中文写作“十三”。",
+          "register": "neutral"
+        },
+        {
+          "text": "十四",
+          "en": "fourteen",
+          "example": "数字 14 用中文写作“十四”。",
+          "register": "neutral"
+        },
+        {
+          "text": "十五",
+          "en": "fifteen",
+          "example": "数字 15 用中文写作“十五”。",
+          "register": "neutral"
+        },
+        {
+          "text": "十六",
+          "en": "sixteen",
+          "example": "数字 16 用中文写作“十六”。",
+          "register": "neutral"
+        },
+        {
+          "text": "十七",
+          "en": "seventeen",
+          "example": "数字 17 用中文写作“十七”。",
+          "register": "neutral"
+        },
+        {
+          "text": "十八",
+          "en": "eighteen",
+          "example": "数字 18 用中文写作“十八”。",
+          "register": "neutral"
+        },
+        {
+          "text": "十九",
+          "en": "nineteen",
+          "example": "数字 19 用中文写作“十九”。",
+          "register": "neutral"
+        },
+        {
+          "text": "二十",
+          "en": "twenty",
+          "example": "数字 20 用中文写作“二十”。",
+          "register": "neutral"
+        },
+        {
+          "text": "二十一",
+          "en": "twenty-one",
+          "example": "数字 21 用中文写作“二十一”。",
+          "register": "neutral"
+        },
+        {
+          "text": "二十二",
+          "en": "twenty-two",
+          "example": "数字 22 用中文写作“二十二”。",
+          "register": "neutral"
+        },
+        {
+          "text": "二十三",
+          "en": "twenty-three",
+          "example": "数字 23 用中文写作“二十三”。",
+          "register": "neutral"
+        },
+        {
+          "text": "二十四",
+          "en": "twenty-four",
+          "example": "数字 24 用中文写作“二十四”。",
+          "register": "neutral"
+        },
+        {
+          "text": "二十五",
+          "en": "twenty-five",
+          "example": "数字 25 用中文写作“二十五”。",
+          "register": "neutral"
+        },
+        {
+          "text": "二十六",
+          "en": "twenty-six",
+          "example": "数字 26 用中文写作“二十六”。",
+          "register": "neutral"
+        },
+        {
+          "text": "二十七",
+          "en": "twenty-seven",
+          "example": "数字 27 用中文写作“二十七”。",
+          "register": "neutral"
+        },
+        {
+          "text": "二十八",
+          "en": "twenty-eight",
+          "example": "数字 28 用中文写作“二十八”。",
+          "register": "neutral"
+        },
+        {
+          "text": "二十九",
+          "en": "twenty-nine",
+          "example": "数字 29 用中文写作“二十九”。",
+          "register": "neutral"
+        },
+        {
+          "text": "三十",
+          "en": "thirty",
+          "example": "数字 30 用中文写作“三十”。",
+          "register": "neutral"
+        },
+        {
+          "text": "三十一",
+          "en": "thirty-one",
+          "example": "数字 31 用中文写作“三十一”。",
+          "register": "neutral"
+        },
+        {
+          "text": "三十二",
+          "en": "thirty-two",
+          "example": "数字 32 用中文写作“三十二”。",
+          "register": "neutral"
+        },
+        {
+          "text": "三十三",
+          "en": "thirty-three",
+          "example": "数字 33 用中文写作“三十三”。",
+          "register": "neutral"
+        },
+        {
+          "text": "三十四",
+          "en": "thirty-four",
+          "example": "数字 34 用中文写作“三十四”。",
+          "register": "neutral"
+        },
+        {
+          "text": "三十五",
+          "en": "thirty-five",
+          "example": "数字 35 用中文写作“三十五”。",
+          "register": "neutral"
+        },
+        {
+          "text": "三十六",
+          "en": "thirty-six",
+          "example": "数字 36 用中文写作“三十六”。",
+          "register": "neutral"
+        },
+        {
+          "text": "三十七",
+          "en": "thirty-seven",
+          "example": "数字 37 用中文写作“三十七”。",
+          "register": "neutral"
+        },
+        {
+          "text": "三十八",
+          "en": "thirty-eight",
+          "example": "数字 38 用中文写作“三十八”。",
+          "register": "neutral"
+        },
+        {
+          "text": "三十九",
+          "en": "thirty-nine",
+          "example": "数字 39 用中文写作“三十九”。",
+          "register": "neutral"
+        },
+        {
+          "text": "四十",
+          "en": "forty",
+          "example": "数字 40 用中文写作“四十”。",
+          "register": "neutral"
+        },
+        {
+          "text": "四十一",
+          "en": "forty-one",
+          "example": "数字 41 用中文写作“四十一”。",
+          "register": "neutral"
+        },
+        {
+          "text": "四十二",
+          "en": "forty-two",
+          "example": "数字 42 用中文写作“四十二”。",
+          "register": "neutral"
+        },
+        {
+          "text": "四十三",
+          "en": "forty-three",
+          "example": "数字 43 用中文写作“四十三”。",
+          "register": "neutral"
+        },
+        {
+          "text": "四十四",
+          "en": "forty-four",
+          "example": "数字 44 用中文写作“四十四”。",
+          "register": "neutral"
+        },
+        {
+          "text": "四十五",
+          "en": "forty-five",
+          "example": "数字 45 用中文写作“四十五”。",
+          "register": "neutral"
+        },
+        {
+          "text": "四十六",
+          "en": "forty-six",
+          "example": "数字 46 用中文写作“四十六”。",
+          "register": "neutral"
+        },
+        {
+          "text": "四十七",
+          "en": "forty-seven",
+          "example": "数字 47 用中文写作“四十七”。",
+          "register": "neutral"
+        },
+        {
+          "text": "四十八",
+          "en": "forty-eight",
+          "example": "数字 48 用中文写作“四十八”。",
+          "register": "neutral"
+        },
+        {
+          "text": "四十九",
+          "en": "forty-nine",
+          "example": "数字 49 用中文写作“四十九”。",
+          "register": "neutral"
+        },
+        {
+          "text": "五十",
+          "en": "fifty",
+          "example": "数字 50 用中文写作“五十”。",
+          "register": "neutral"
+        },
+        {
+          "text": "五十一",
+          "en": "fifty-one",
+          "example": "数字 51 用中文写作“五十一”。",
+          "register": "neutral"
+        },
+        {
+          "text": "五十二",
+          "en": "fifty-two",
+          "example": "数字 52 用中文写作“五十二”。",
+          "register": "neutral"
+        },
+        {
+          "text": "五十三",
+          "en": "fifty-three",
+          "example": "数字 53 用中文写作“五十三”。",
+          "register": "neutral"
+        },
+        {
+          "text": "五十四",
+          "en": "fifty-four",
+          "example": "数字 54 用中文写作“五十四”。",
+          "register": "neutral"
+        },
+        {
+          "text": "五十五",
+          "en": "fifty-five",
+          "example": "数字 55 用中文写作“五十五”。",
+          "register": "neutral"
+        },
+        {
+          "text": "五十六",
+          "en": "fifty-six",
+          "example": "数字 56 用中文写作“五十六”。",
+          "register": "neutral"
+        },
+        {
+          "text": "五十七",
+          "en": "fifty-seven",
+          "example": "数字 57 用中文写作“五十七”。",
+          "register": "neutral"
+        },
+        {
+          "text": "五十八",
+          "en": "fifty-eight",
+          "example": "数字 58 用中文写作“五十八”。",
+          "register": "neutral"
+        },
+        {
+          "text": "五十九",
+          "en": "fifty-nine",
+          "example": "数字 59 用中文写作“五十九”。",
+          "register": "neutral"
+        },
+        {
+          "text": "六十",
+          "en": "sixty",
+          "example": "数字 60 用中文写作“六十”。",
+          "register": "neutral"
+        },
+        {
+          "text": "六十一",
+          "en": "sixty-one",
+          "example": "数字 61 用中文写作“六十一”。",
+          "register": "neutral"
+        },
+        {
+          "text": "六十二",
+          "en": "sixty-two",
+          "example": "数字 62 用中文写作“六十二”。",
+          "register": "neutral"
+        },
+        {
+          "text": "六十三",
+          "en": "sixty-three",
+          "example": "数字 63 用中文写作“六十三”。",
+          "register": "neutral"
+        },
+        {
+          "text": "六十四",
+          "en": "sixty-four",
+          "example": "数字 64 用中文写作“六十四”。",
+          "register": "neutral"
+        },
+        {
+          "text": "六十五",
+          "en": "sixty-five",
+          "example": "数字 65 用中文写作“六十五”。",
+          "register": "neutral"
+        },
+        {
+          "text": "六十六",
+          "en": "sixty-six",
+          "example": "数字 66 用中文写作“六十六”。",
+          "register": "neutral"
+        },
+        {
+          "text": "六十七",
+          "en": "sixty-seven",
+          "example": "数字 67 用中文写作“六十七”。",
+          "register": "neutral"
+        },
+        {
+          "text": "六十八",
+          "en": "sixty-eight",
+          "example": "数字 68 用中文写作“六十八”。",
+          "register": "neutral"
+        },
+        {
+          "text": "六十九",
+          "en": "sixty-nine",
+          "example": "数字 69 用中文写作“六十九”。",
+          "register": "neutral"
+        },
+        {
+          "text": "七十",
+          "en": "seventy",
+          "example": "数字 70 用中文写作“七十”。",
+          "register": "neutral"
+        },
+        {
+          "text": "七十一",
+          "en": "seventy-one",
+          "example": "数字 71 用中文写作“七十一”。",
+          "register": "neutral"
+        },
+        {
+          "text": "七十二",
+          "en": "seventy-two",
+          "example": "数字 72 用中文写作“七十二”。",
+          "register": "neutral"
+        },
+        {
+          "text": "七十三",
+          "en": "seventy-three",
+          "example": "数字 73 用中文写作“七十三”。",
+          "register": "neutral"
+        },
+        {
+          "text": "七十四",
+          "en": "seventy-four",
+          "example": "数字 74 用中文写作“七十四”。",
+          "register": "neutral"
+        },
+        {
+          "text": "七十五",
+          "en": "seventy-five",
+          "example": "数字 75 用中文写作“七十五”。",
+          "register": "neutral"
+        },
+        {
+          "text": "七十六",
+          "en": "seventy-six",
+          "example": "数字 76 用中文写作“七十六”。",
+          "register": "neutral"
+        },
+        {
+          "text": "七十七",
+          "en": "seventy-seven",
+          "example": "数字 77 用中文写作“七十七”。",
+          "register": "neutral"
+        },
+        {
+          "text": "七十八",
+          "en": "seventy-eight",
+          "example": "数字 78 用中文写作“七十八”。",
+          "register": "neutral"
+        },
+        {
+          "text": "七十九",
+          "en": "seventy-nine",
+          "example": "数字 79 用中文写作“七十九”。",
+          "register": "neutral"
+        },
+        {
+          "text": "八十",
+          "en": "eighty",
+          "example": "数字 80 用中文写作“八十”。",
+          "register": "neutral"
+        },
+        {
+          "text": "八十一",
+          "en": "eighty-one",
+          "example": "数字 81 用中文写作“八十一”。",
+          "register": "neutral"
+        },
+        {
+          "text": "八十二",
+          "en": "eighty-two",
+          "example": "数字 82 用中文写作“八十二”。",
+          "register": "neutral"
+        },
+        {
+          "text": "八十三",
+          "en": "eighty-three",
+          "example": "数字 83 用中文写作“八十三”。",
+          "register": "neutral"
+        },
+        {
+          "text": "八十四",
+          "en": "eighty-four",
+          "example": "数字 84 用中文写作“八十四”。",
+          "register": "neutral"
+        },
+        {
+          "text": "八十五",
+          "en": "eighty-five",
+          "example": "数字 85 用中文写作“八十五”。",
+          "register": "neutral"
+        },
+        {
+          "text": "八十六",
+          "en": "eighty-six",
+          "example": "数字 86 用中文写作“八十六”。",
+          "register": "neutral"
+        },
+        {
+          "text": "八十七",
+          "en": "eighty-seven",
+          "example": "数字 87 用中文写作“八十七”。",
+          "register": "neutral"
+        },
+        {
+          "text": "八十八",
+          "en": "eighty-eight",
+          "example": "数字 88 用中文写作“八十八”。",
+          "register": "neutral"
+        },
+        {
+          "text": "八十九",
+          "en": "eighty-nine",
+          "example": "数字 89 用中文写作“八十九”。",
+          "register": "neutral"
+        },
+        {
+          "text": "九十",
+          "en": "ninety",
+          "example": "数字 90 用中文写作“九十”。",
+          "register": "neutral"
+        },
+        {
+          "text": "九十一",
+          "en": "ninety-one",
+          "example": "数字 91 用中文写作“九十一”。",
+          "register": "neutral"
+        },
+        {
+          "text": "九十二",
+          "en": "ninety-two",
+          "example": "数字 92 用中文写作“九十二”。",
+          "register": "neutral"
+        },
+        {
+          "text": "九十三",
+          "en": "ninety-three",
+          "example": "数字 93 用中文写作“九十三”。",
+          "register": "neutral"
+        },
+        {
+          "text": "九十四",
+          "en": "ninety-four",
+          "example": "数字 94 用中文写作“九十四”。",
+          "register": "neutral"
+        },
+        {
+          "text": "九十五",
+          "en": "ninety-five",
+          "example": "数字 95 用中文写作“九十五”。",
+          "register": "neutral"
+        },
+        {
+          "text": "九十六",
+          "en": "ninety-six",
+          "example": "数字 96 用中文写作“九十六”。",
+          "register": "neutral"
+        },
+        {
+          "text": "九十七",
+          "en": "ninety-seven",
+          "example": "数字 97 用中文写作“九十七”。",
+          "register": "neutral"
+        },
+        {
+          "text": "九十八",
+          "en": "ninety-eight",
+          "example": "数字 98 用中文写作“九十八”。",
+          "register": "neutral"
+        },
+        {
+          "text": "九十九",
+          "en": "ninety-nine",
+          "example": "数字 99 用中文写作“九十九”。",
+          "register": "neutral"
+        },
+        {
+          "text": "一百",
+          "en": "one hundred",
+          "example": "数字 100 用中文写作“一百”。",
+          "register": "neutral"
+        }
+      ]
+    },
+    {
+      "id": "everyday_01_zh",
+      "title": "People & family",
+      "words": [
+        {
+          "text": "母亲",
+          "en": "mother",
+          "example": "我喜欢母亲。",
+          "register": "neutral"
+        },
+        {
+          "text": "父亲",
+          "en": "father",
+          "example": "我喜欢父亲。",
+          "register": "neutral"
+        },
+        {
+          "text": "父母",
+          "en": "parent",
+          "example": "我喜欢父母。",
+          "register": "neutral"
+        },
+        {
+          "text": "孩子",
+          "en": "child",
+          "example": "我喜欢孩子。",
+          "register": "neutral"
+        },
+        {
+          "text": "姐姐 / 妹妹",
+          "en": "sister",
+          "example": "我喜欢姐姐 / 妹妹。",
+          "register": "neutral"
+        },
+        {
+          "text": "哥哥 / 弟弟",
+          "en": "brother",
+          "example": "我喜欢哥哥 / 弟弟。",
+          "register": "neutral"
+        },
+        {
+          "text": "朋友",
+          "en": "friend",
+          "example": "我喜欢朋友。",
+          "register": "neutral"
+        },
+        {
+          "text": "邻居",
+          "en": "neighbor",
+          "example": "我喜欢邻居。",
+          "register": "neutral"
+        },
+        {
+          "text": "老师",
+          "en": "teacher",
+          "example": "我喜欢老师。",
+          "register": "neutral"
+        },
+        {
+          "text": "学生",
+          "en": "student",
+          "example": "我喜欢学生。",
+          "register": "neutral"
+        },
+        {
+          "text": "医生",
+          "en": "doctor",
+          "example": "我喜欢医生。",
+          "register": "neutral"
+        },
+        {
+          "text": "名字",
+          "en": "name",
+          "example": "我喜欢名字。",
+          "register": "neutral"
+        }
+      ]
+    },
+    {
+      "id": "everyday_02_zh",
+      "title": "At home",
+      "words": [
+        {
+          "text": "房子",
+          "en": "house",
+          "example": "我喜欢房子。",
+          "register": "neutral"
+        },
+        {
+          "text": "公寓",
+          "en": "apartment",
+          "example": "我喜欢公寓。",
+          "register": "neutral"
+        },
+        {
+          "text": "房间",
+          "en": "room",
+          "example": "我喜欢房间。",
+          "register": "neutral"
+        },
+        {
+          "text": "厨房",
+          "en": "kitchen",
+          "example": "我喜欢厨房。",
+          "register": "neutral"
+        },
+        {
+          "text": "浴室",
+          "en": "bathroom",
+          "example": "我喜欢浴室。",
+          "register": "neutral"
+        },
+        {
+          "text": "卧室",
+          "en": "bedroom",
+          "example": "我喜欢卧室。",
+          "register": "neutral"
+        },
+        {
+          "text": "门",
+          "en": "door",
+          "example": "我喜欢门。",
+          "register": "neutral"
+        },
+        {
+          "text": "窗户",
+          "en": "window",
+          "example": "我喜欢窗户。",
+          "register": "neutral"
+        },
+        {
+          "text": "桌子",
+          "en": "table",
+          "example": "我喜欢桌子。",
+          "register": "neutral"
+        },
+        {
+          "text": "椅子",
+          "en": "chair",
+          "example": "我喜欢椅子。",
+          "register": "neutral"
+        },
+        {
+          "text": "床",
+          "en": "bed",
+          "example": "我喜欢床。",
+          "register": "neutral"
+        },
+        {
+          "text": "钥匙",
+          "en": "key",
+          "example": "我喜欢钥匙。",
+          "register": "neutral"
+        }
+      ]
+    },
+    {
+      "id": "everyday_03_zh",
+      "title": "Food & meals",
+      "words": [
+        {
+          "text": "早餐",
+          "en": "breakfast",
+          "example": "我喜欢早餐。",
+          "register": "neutral"
+        },
+        {
+          "text": "午餐",
+          "en": "lunch",
+          "example": "我喜欢午餐。",
+          "register": "neutral"
+        },
+        {
+          "text": "晚餐",
+          "en": "dinner",
+          "example": "我喜欢晚餐。",
+          "register": "neutral"
+        },
+        {
+          "text": "鸡蛋",
+          "en": "egg",
+          "example": "我喜欢鸡蛋。",
+          "register": "neutral"
+        },
+        {
+          "text": "牛奶",
+          "en": "milk",
+          "example": "我喜欢牛奶。",
+          "register": "neutral"
+        },
+        {
+          "text": "鸡肉",
+          "en": "chicken",
+          "example": "我喜欢鸡肉。",
+          "register": "neutral"
+        },
+        {
+          "text": "鱼",
+          "en": "fish",
+          "example": "我喜欢鱼。",
+          "register": "neutral"
+        },
+        {
+          "text": "水果",
+          "en": "fruit",
+          "example": "我喜欢水果。",
+          "register": "neutral"
+        },
+        {
+          "text": "蔬菜",
+          "en": "vegetable",
+          "example": "我喜欢蔬菜。",
+          "register": "neutral"
+        },
+        {
+          "text": "苹果",
+          "en": "apple",
+          "example": "我喜欢苹果。",
+          "register": "neutral"
+        },
+        {
+          "text": "盐",
+          "en": "salt",
+          "example": "我喜欢盐。",
+          "register": "neutral"
+        }
+      ]
+    },
+    {
+      "id": "everyday_04_zh",
+      "title": "Body & health",
+      "words": [
+        {
+          "text": "头",
+          "en": "head",
+          "example": "我喜欢头。",
+          "register": "neutral"
+        },
+        {
+          "text": "眼睛",
+          "en": "eye",
+          "example": "我喜欢眼睛。",
+          "register": "neutral"
+        },
+        {
+          "text": "手",
+          "en": "hand",
+          "example": "我喜欢手。",
+          "register": "neutral"
+        },
+        {
+          "text": "脚",
+          "en": "foot",
+          "example": "我喜欢脚。",
+          "register": "neutral"
+        },
+        {
+          "text": "嘴",
+          "en": "mouth",
+          "example": "我喜欢嘴。",
+          "register": "neutral"
+        },
+        {
+          "text": "心脏",
+          "en": "heart",
+          "example": "我喜欢心脏。",
+          "register": "neutral"
+        },
+        {
+          "text": "疼痛",
+          "en": "pain",
+          "example": "我喜欢疼痛。",
+          "register": "neutral"
+        },
+        {
+          "text": "发烧",
+          "en": "fever",
+          "example": "我喜欢发烧。",
+          "register": "neutral"
+        },
+        {
+          "text": "药",
+          "en": "medicine",
+          "example": "我喜欢药。",
+          "register": "neutral"
+        },
+        {
+          "text": "医院",
+          "en": "hospital",
+          "example": "我喜欢医院。",
+          "register": "neutral"
+        },
+        {
+          "text": "累",
+          "en": "tired",
+          "example": "这很累。",
+          "register": "neutral"
+        },
+        {
+          "text": "生病",
+          "en": "sick",
+          "example": "这很生病。",
+          "register": "neutral"
+        }
+      ]
+    },
+    {
+      "id": "everyday_05_zh",
+      "title": "Around town",
+      "words": [
+        {
+          "text": "街道",
+          "en": "street",
+          "example": "我喜欢街道。",
+          "register": "neutral"
+        },
+        {
+          "text": "市场",
+          "en": "market",
+          "example": "我喜欢市场。",
+          "register": "neutral"
+        },
+        {
+          "text": "银行",
+          "en": "bank",
+          "example": "我喜欢银行。",
+          "register": "neutral"
+        },
+        {
+          "text": "商店",
+          "en": "store",
+          "example": "我喜欢商店。",
+          "register": "neutral"
+        },
+        {
+          "text": "图书馆",
+          "en": "library",
+          "example": "我喜欢图书馆。",
+          "register": "neutral"
+        },
+        {
+          "text": "学校",
+          "en": "school",
+          "example": "我喜欢学校。",
+          "register": "neutral"
+        },
+        {
+          "text": "公园",
+          "en": "park",
+          "example": "我喜欢公园。",
+          "register": "neutral"
+        },
+        {
+          "text": "酒店",
+          "en": "hotel",
+          "example": "我喜欢酒店。",
+          "register": "neutral"
+        },
+        {
+          "text": "餐厅",
+          "en": "restaurant",
+          "example": "我喜欢餐厅。",
+          "register": "neutral"
+        },
+        {
+          "text": "厕所",
+          "en": "toilet",
+          "example": "我喜欢厕所。",
+          "register": "neutral"
+        },
+        {
+          "text": "拐角",
+          "en": "corner",
+          "example": "我喜欢拐角。",
+          "register": "neutral"
+        },
+        {
+          "text": "地址",
+          "en": "address",
+          "example": "我喜欢地址。",
+          "register": "neutral"
+        }
+      ]
+    },
+    {
+      "id": "everyday_06_zh",
+      "title": "Travel & transport",
+      "words": [
+        {
+          "text": "汽车",
+          "en": "car",
+          "example": "我喜欢汽车。",
+          "register": "neutral"
+        },
+        {
+          "text": "自行车",
+          "en": "bicycle",
+          "example": "我喜欢自行车。",
+          "register": "neutral"
+        },
+        {
+          "text": "飞机",
+          "en": "airplane",
+          "example": "我喜欢飞机。",
+          "register": "neutral"
+        },
+        {
+          "text": "道路",
+          "en": "road",
+          "example": "我喜欢道路。",
+          "register": "neutral"
+        },
+        {
+          "text": "地图",
+          "en": "map",
+          "example": "我喜欢地图。",
+          "register": "neutral"
+        },
+        {
+          "text": "行李",
+          "en": "luggage",
+          "example": "我喜欢行李。",
+          "register": "neutral"
+        },
+        {
+          "text": "护照",
+          "en": "passport",
+          "example": "我喜欢护照。",
+          "register": "neutral"
+        },
+        {
+          "text": "预订",
+          "en": "reservation",
+          "example": "我喜欢预订。",
+          "register": "neutral"
+        },
+        {
+          "text": "到达",
+          "en": "arrive",
+          "example": "我会到达。",
+          "register": "neutral"
+        },
+        {
+          "text": "离开",
+          "en": "leave",
+          "example": "我会离开。",
+          "register": "neutral"
+        },
+        {
+          "text": "转弯",
+          "en": "turn",
+          "example": "我会转弯。",
+          "register": "neutral"
+        },
+        {
+          "text": "迷路",
+          "en": "lost",
+          "example": "这很迷路。",
+          "register": "neutral"
+        }
+      ]
+    },
+    {
+      "id": "everyday_07_zh",
+      "title": "Work & study",
+      "words": [
+        {
+          "text": "工作",
+          "en": "job",
+          "example": "我喜欢工作。",
+          "register": "neutral"
+        },
+        {
+          "text": "办公室",
+          "en": "office",
+          "example": "我喜欢办公室。",
+          "register": "neutral"
+        },
+        {
+          "text": "会议",
+          "en": "meeting",
+          "example": "我喜欢会议。",
+          "register": "neutral"
+        },
+        {
+          "text": "问题",
+          "en": "question",
+          "example": "我喜欢问题。",
+          "register": "neutral"
+        },
+        {
+          "text": "回答",
+          "en": "answer",
+          "example": "我喜欢回答。",
+          "register": "neutral"
+        },
+        {
+          "text": "书",
+          "en": "book",
+          "example": "我喜欢书。",
+          "register": "neutral"
+        },
+        {
+          "text": "纸",
+          "en": "paper",
+          "example": "我喜欢纸。",
+          "register": "neutral"
+        },
+        {
+          "text": "笔",
+          "en": "pen",
+          "example": "我喜欢笔。",
+          "register": "neutral"
+        },
+        {
+          "text": "电脑",
+          "en": "computer",
+          "example": "我喜欢电脑。",
+          "register": "neutral"
+        },
+        {
+          "text": "语言",
+          "en": "language",
+          "example": "我喜欢语言。",
+          "register": "neutral"
+        }
+      ]
+    },
+    {
+      "id": "everyday_08_zh",
+      "title": "Clothes & shopping",
+      "words": [
+        {
+          "text": "衬衫",
+          "en": "shirt",
+          "example": "我喜欢衬衫。",
+          "register": "neutral"
+        },
+        {
+          "text": "裤子",
+          "en": "trousers",
+          "example": "我喜欢裤子。",
+          "register": "neutral"
+        },
+        {
+          "text": "鞋子",
+          "en": "shoes",
+          "example": "我喜欢鞋子。",
+          "register": "neutral"
+        },
+        {
+          "text": "外套",
+          "en": "coat",
+          "example": "我喜欢外套。",
+          "register": "neutral"
+        },
+        {
+          "text": "连衣裙",
+          "en": "dress",
+          "example": "我喜欢连衣裙。",
+          "register": "neutral"
+        },
+        {
+          "text": "帽子",
+          "en": "hat",
+          "example": "我喜欢帽子。",
+          "register": "neutral"
+        },
+        {
+          "text": "袜子",
+          "en": "socks",
+          "example": "我喜欢袜子。",
+          "register": "neutral"
+        },
+        {
+          "text": "尺寸",
+          "en": "size",
+          "example": "我喜欢尺寸。",
+          "register": "neutral"
+        },
+        {
+          "text": "颜色",
+          "en": "color",
+          "example": "我喜欢颜色。",
+          "register": "neutral"
+        },
+        {
+          "text": "穿",
+          "en": "wear",
+          "example": "我会穿。",
+          "register": "neutral"
+        },
+        {
+          "text": "买",
+          "en": "buy",
+          "example": "我会买。",
+          "register": "neutral"
+        },
+        {
+          "text": "花费",
+          "en": "cost",
+          "example": "我会花费。",
+          "register": "neutral"
+        }
+      ]
+    },
+    {
+      "id": "everyday_09_zh",
+      "title": "Weather & nature",
+      "words": [
+        {
+          "text": "太阳",
+          "en": "sun",
+          "example": "我喜欢太阳。",
+          "register": "neutral"
+        },
+        {
+          "text": "雨",
+          "en": "rain",
+          "example": "我喜欢雨。",
+          "register": "neutral"
+        },
+        {
+          "text": "风",
+          "en": "wind",
+          "example": "我喜欢风。",
+          "register": "neutral"
+        },
+        {
+          "text": "雪",
+          "en": "snow",
+          "example": "我喜欢雪。",
+          "register": "neutral"
+        },
+        {
+          "text": "热",
+          "en": "hot",
+          "example": "这很热。",
+          "register": "neutral"
+        },
+        {
+          "text": "冷",
+          "en": "cold",
+          "example": "这很冷。",
+          "register": "neutral"
+        },
+        {
+          "text": "天空",
+          "en": "sky",
+          "example": "我喜欢天空。",
+          "register": "neutral"
+        },
+        {
+          "text": "树",
+          "en": "tree",
+          "example": "我喜欢树。",
+          "register": "neutral"
+        },
+        {
+          "text": "花",
+          "en": "flower",
+          "example": "我喜欢花。",
+          "register": "neutral"
+        },
+        {
+          "text": "动物",
+          "en": "animal",
+          "example": "我喜欢动物。",
+          "register": "neutral"
+        },
+        {
+          "text": "海",
+          "en": "sea",
+          "example": "我喜欢海。",
+          "register": "neutral"
+        },
+        {
+          "text": "山",
+          "en": "mountain",
+          "example": "我喜欢山。",
+          "register": "neutral"
+        }
+      ]
+    },
+    {
+      "id": "everyday_10_zh",
+      "title": "Everyday actions",
+      "words": [
+        {
+          "text": "做饭",
+          "en": "cook",
+          "example": "我会做饭。",
+          "register": "neutral"
+        },
+        {
+          "text": "吃",
+          "en": "eat",
+          "example": "我会吃。",
+          "register": "neutral"
+        },
+        {
+          "text": "喝",
+          "en": "drink",
+          "example": "我会喝。",
+          "register": "neutral"
+        },
+        {
+          "text": "睡觉",
+          "en": "sleep",
+          "example": "我会睡觉。",
+          "register": "neutral"
+        },
+        {
+          "text": "醒来",
+          "en": "wake up",
+          "example": "日常对话中可以这样说：“醒来”。",
+          "register": "neutral"
+        },
+        {
+          "text": "打开",
+          "en": "open",
+          "example": "我会打开。",
+          "register": "neutral"
+        },
+        {
+          "text": "关上",
+          "en": "close",
+          "example": "我会关上。",
+          "register": "neutral"
+        },
+        {
+          "text": "帮助",
+          "en": "help",
+          "example": "我会帮助。",
+          "register": "neutral"
+        },
+        {
+          "text": "等待",
+          "en": "wait",
+          "example": "我会等待。",
+          "register": "neutral"
+        },
+        {
+          "text": "给",
+          "en": "give",
+          "example": "我会给。",
+          "register": "neutral"
+        },
+        {
+          "text": "拿 / 取",
+          "en": "take",
+          "example": "我会拿 / 取。",
+          "register": "neutral"
+        }
+      ]
+    },
+    {
+      "id": "everyday_11_zh",
+      "title": "Descriptions & feelings",
+      "words": [
+        {
+          "text": "开心",
+          "en": "happy",
+          "example": "这很开心。",
+          "register": "neutral"
+        },
+        {
+          "text": "难过",
+          "en": "sad",
+          "example": "这很难过。",
+          "register": "neutral"
+        },
+        {
+          "text": "生气",
+          "en": "angry",
+          "example": "日常对话中可以这样说：“生气”。",
+          "register": "neutral"
+        },
+        {
+          "text": "害怕",
+          "en": "afraid",
+          "example": "这很害怕。",
+          "register": "neutral"
+        },
+        {
+          "text": "容易",
+          "en": "easy",
+          "example": "这很容易。",
+          "register": "neutral"
+        },
+        {
+          "text": "困难",
+          "en": "difficult",
+          "example": "这很困难。",
+          "register": "neutral"
+        },
+        {
+          "text": "重要",
+          "en": "important",
+          "example": "这很重要。",
+          "register": "neutral"
+        },
+        {
+          "text": "准备好",
+          "en": "ready",
+          "example": "这很准备好。",
+          "register": "neutral"
+        },
+        {
+          "text": "新的",
+          "en": "new",
+          "example": "这很新的。",
+          "register": "neutral"
+        },
+        {
+          "text": "旧的",
+          "en": "old",
+          "example": "这很旧的。",
+          "register": "neutral"
+        },
+        {
+          "text": "大的",
+          "en": "big",
+          "example": "这很大的。",
+          "register": "neutral"
+        },
+        {
+          "text": "小的",
+          "en": "small",
+          "example": "这很小的。",
+          "register": "neutral"
+        }
+      ]
+    },
+    {
+      "id": "everyday_12_zh",
+      "title": "Time & calendar",
+      "words": [
+        {
+          "text": "星期一",
+          "en": "Monday",
+          "example": "日常对话中可以这样说：“星期一”。",
+          "register": "neutral"
+        },
+        {
+          "text": "星期二",
+          "en": "Tuesday",
+          "example": "日常对话中可以这样说：“星期二”。",
+          "register": "neutral"
+        },
+        {
+          "text": "星期三",
+          "en": "Wednesday",
+          "example": "日常对话中可以这样说：“星期三”。",
+          "register": "neutral"
+        },
+        {
+          "text": "星期四",
+          "en": "Thursday",
+          "example": "日常对话中可以这样说：“星期四”。",
+          "register": "neutral"
+        },
+        {
+          "text": "星期五",
+          "en": "Friday",
+          "example": "日常对话中可以这样说：“星期五”。",
+          "register": "neutral"
+        },
+        {
+          "text": "星期六",
+          "en": "Saturday",
+          "example": "日常对话中可以这样说：“星期六”。",
+          "register": "neutral"
+        },
+        {
+          "text": "星期日",
+          "en": "Sunday",
+          "example": "日常对话中可以这样说：“星期日”。",
+          "register": "neutral"
+        },
+        {
+          "text": "一月",
+          "en": "January",
+          "example": "日常对话中可以这样说：“一月”。",
+          "register": "neutral"
+        },
+        {
+          "text": "二月",
+          "en": "February",
+          "example": "日常对话中可以这样说：“二月”。",
+          "register": "neutral"
+        },
+        {
+          "text": "三月",
+          "en": "March",
+          "example": "日常对话中可以这样说：“三月”。",
+          "register": "neutral"
+        },
+        {
+          "text": "四月",
+          "en": "April",
+          "example": "日常对话中可以这样说：“四月”。",
+          "register": "neutral"
+        },
+        {
+          "text": "五月",
+          "en": "May",
+          "example": "日常对话中可以这样说：“五月”。",
+          "register": "neutral"
+        },
+        {
+          "text": "六月",
+          "en": "June",
+          "example": "日常对话中可以这样说：“六月”。",
+          "register": "neutral"
+        },
+        {
+          "text": "七月",
+          "en": "July",
+          "example": "日常对话中可以这样说：“七月”。",
+          "register": "neutral"
+        },
+        {
+          "text": "八月",
+          "en": "August",
+          "example": "日常对话中可以这样说：“八月”。",
+          "register": "neutral"
+        },
+        {
+          "text": "九月",
+          "en": "September",
+          "example": "日常对话中可以这样说：“九月”。",
+          "register": "neutral"
+        },
+        {
+          "text": "十月",
+          "en": "October",
+          "example": "日常对话中可以这样说：“十月”。",
+          "register": "neutral"
+        },
+        {
+          "text": "十一月",
+          "en": "November",
+          "example": "日常对话中可以这样说：“十一月”。",
+          "register": "neutral"
+        },
+        {
+          "text": "十二月",
+          "en": "December",
+          "example": "日常对话中可以这样说：“十二月”。",
+          "register": "neutral"
+        },
+        {
+          "text": "早上",
+          "en": "morning",
+          "example": "我喜欢早上。",
+          "register": "neutral"
+        },
+        {
+          "text": "下午",
+          "en": "afternoon",
+          "example": "我喜欢下午。",
+          "register": "neutral"
+        },
+        {
+          "text": "晚上",
+          "en": "evening",
+          "example": "我喜欢晚上。",
+          "register": "neutral"
+        },
+        {
+          "text": "昨天",
+          "en": "yesterday",
+          "example": "日常对话中可以这样说：“昨天”。",
+          "register": "neutral"
+        },
+        {
+          "text": "下周",
+          "en": "next week",
+          "example": "日常对话中可以这样说：“下周”。",
+          "register": "neutral"
+        },
+        {
+          "text": "上周",
+          "en": "last week",
+          "example": "日常对话中可以这样说：“上周”。",
+          "register": "neutral"
+        },
+        {
+          "text": "周末",
+          "en": "weekend",
+          "example": "我喜欢周末。",
+          "register": "neutral"
+        },
+        {
+          "text": "早",
+          "en": "early",
+          "example": "我早做这件事。",
+          "register": "neutral"
+        },
+        {
+          "text": "晚",
+          "en": "late",
+          "example": "我晚做这件事。",
+          "register": "neutral"
+        }
+      ]
+    },
+    {
+      "id": "everyday_13_zh",
+      "title": "Questions & polite words",
+      "words": [
+        {
+          "text": "谁",
+          "en": "who",
+          "example": "日常对话中可以这样说：“谁”。",
+          "register": "neutral"
+        },
+        {
+          "text": "什么",
+          "en": "what",
+          "example": "日常对话中可以这样说：“什么”。",
+          "register": "neutral"
+        },
+        {
+          "text": "哪里",
+          "en": "where",
+          "example": "日常对话中可以这样说：“哪里”。",
+          "register": "neutral"
+        },
+        {
+          "text": "什么时候",
+          "en": "when",
+          "example": "日常对话中可以这样说：“什么时候”。",
+          "register": "neutral"
+        },
+        {
+          "text": "为什么",
+          "en": "why",
+          "example": "日常对话中可以这样说：“为什么”。",
+          "register": "neutral"
+        },
+        {
+          "text": "怎么",
+          "en": "how",
+          "example": "日常对话中可以这样说：“怎么”。",
+          "register": "neutral"
+        },
+        {
+          "text": "哪个",
+          "en": "which",
+          "example": "日常对话中可以这样说：“哪个”。",
+          "register": "neutral"
+        },
+        {
+          "text": "多少",
+          "en": "how much",
+          "example": "日常对话中可以这样说：“多少”。",
+          "register": "neutral"
+        },
+        {
+          "text": "再一次",
+          "en": "again",
+          "example": "我再一次做这件事。",
+          "register": "neutral"
+        },
+        {
+          "text": "请",
+          "en": "please",
+          "example": "日常对话中可以这样说：“请”。",
+          "register": "neutral"
+        },
+        {
+          "text": "是",
+          "en": "yes",
+          "example": "日常对话中可以这样说：“是”。",
+          "register": "neutral"
+        },
+        {
+          "text": "不",
+          "en": "no",
+          "example": "日常对话中可以这样说：“不”。",
+          "register": "neutral"
+        }
+      ]
     }
   ],
   "phrases": [

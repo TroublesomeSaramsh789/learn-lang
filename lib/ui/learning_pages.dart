@@ -105,10 +105,11 @@ class WordTopicsContent extends StatelessWidget {
   Widget build(BuildContext context) {
     final wordCount =
         categories.fold(0, (total, category) => total + category.words.length);
+    final itemLabel = language.id == 'ielts' ? 'study items' : 'words';
     return ListView(
       padding: const EdgeInsets.fromLTRB(18, 18, 18, 32),
       children: [
-        Text('$wordCount words in ${categories.length} topics',
+        Text('$wordCount $itemLabel in ${categories.length} topics',
             style: Theme.of(context).textTheme.bodyLarge?.copyWith(
                   color: Theme.of(context).colorScheme.onSurfaceVariant,
                 )),
@@ -116,8 +117,10 @@ class WordTopicsContent extends StatelessWidget {
         for (final category in categories)
           NavigationListCard(
             title: category.title,
-            subtitle: 'Browse useful words with examples',
-            detail: '${category.words.length} words',
+            subtitle: language.id == 'ielts'
+                ? 'Study vocabulary, grammar, and examples'
+                : 'Browse useful words with examples',
+            detail: '${category.words.length} $itemLabel',
             icon: Icons.bookmark_outline_rounded,
             onTap: () {
               Navigator.of(context).push<void>(
@@ -129,6 +132,7 @@ class WordTopicsContent extends StatelessWidget {
                     contentBuilder: (_, onSpeak) => WordCategoryContent(
                       category: category,
                       onSpeak: onSpeak,
+                      isIelts: language.id == 'ielts',
                     ),
                   ),
                 ),

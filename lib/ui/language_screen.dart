@@ -9,10 +9,14 @@ import 'ui_components.dart';
 
 class LanguageScreen extends StatelessWidget {
   const LanguageScreen(
-      {required this.language, required this.speech, super.key});
+      {required this.language,
+      required this.speech,
+      required this.onChangeLanguage,
+      super.key});
 
   final LanguageData language;
   final SpeechService speech;
+  final Future<void> Function(BuildContext) onChangeLanguage;
 
   int get _wordCount => language.categories
       .fold(0, (total, category) => total + category.words.length);
@@ -32,7 +36,7 @@ class LanguageScreen extends StatelessWidget {
     Navigator.of(context).push<void>(
       MaterialPageRoute<void>(
         builder: (_) => LearningPageFrame(
-          title: 'Alphabet & sounds',
+          title: 'Writing system & sounds',
           language: language,
           speech: speech,
           contentBuilder: (_, onSpeak) =>
@@ -81,6 +85,14 @@ class LanguageScreen extends StatelessWidget {
     return Scaffold(
       appBar: AppBar(
         titleSpacing: 20,
+        actions: [
+          IconButton(
+            tooltip: 'Change language',
+            onPressed: () => onChangeLanguage(context),
+            icon: const Icon(Icons.language_rounded),
+          ),
+          const SizedBox(width: 8),
+        ],
         title: Column(
           crossAxisAlignment: CrossAxisAlignment.start,
           children: [
@@ -119,6 +131,7 @@ class LanguageScreen extends StatelessWidget {
               const SizedBox(height: 22),
               _ContentSummary(
                 words: _wordCount,
+                itemLabel: language.id == 'ielts' ? 'study items' : 'words',
                 topics: language.categories.length,
                 phrases: language.phrases.length,
                 situations: _situationCount,
@@ -134,17 +147,26 @@ class LanguageScreen extends StatelessWidget {
                 onTap: () => _openFlashcards(context),
               ),
               NavigationListCard(
-                title: 'Writing system & sounds',
-                subtitle: 'Explore letters, characters, pronunciation, and sound patterns',
+                title: language.id == 'ko'
+                    ? 'Hangul & pronunciation'
+                    : language.id == 'ja'
+                        ? 'Japanese writing & pronunciation'
+                        : 'Writing system & sounds',
+                subtitle:
+                    'Explore letters, characters, pronunciation, and sound patterns',
                 detail: '${language.alphabet.length} entries',
                 icon: Icons.abc_rounded,
                 onTap: () => _openAlphabet(context),
               ),
               NavigationListCard(
-                title: 'Words by topic',
-                subtitle: 'Everyday words with examples and register notes',
+                title: language.id == 'ielts'
+                    ? 'Study by topic'
+                    : 'Words by topic',
+                subtitle: language.id == 'ielts'
+                    ? 'Vocabulary, grammar, data language, and examples'
+                    : 'Everyday words with examples and register notes',
                 detail:
-                    '${language.categories.length} topics · $_wordCount words',
+                    '${language.categories.length} topics · $_wordCount ${language.id == 'ielts' ? 'study items' : 'words'}',
                 icon: Icons.menu_book_rounded,
                 onTap: () => _openWords(context),
               ),
@@ -167,12 +189,14 @@ class LanguageScreen extends StatelessWidget {
 class _ContentSummary extends StatelessWidget {
   const _ContentSummary({
     required this.words,
+    required this.itemLabel,
     required this.topics,
     required this.phrases,
     required this.situations,
   });
 
   final int words;
+  final String itemLabel;
   final int topics;
   final int phrases;
   final int situations;
@@ -193,7 +217,7 @@ class _ContentSummary extends StatelessWidget {
         spacing: 16,
         runSpacing: 8,
         children: [
-          Text('$words words · $topics topics', style: style),
+          Text('$words $itemLabel · $topics topics', style: style),
           Text('$phrases phrases · $situations situations', style: style),
         ],
       ),

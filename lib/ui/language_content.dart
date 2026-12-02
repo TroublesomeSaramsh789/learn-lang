@@ -15,7 +15,12 @@ class AlphabetContent extends StatelessWidget {
     return ListView(
       padding: const EdgeInsets.fromLTRB(18, 20, 18, 32),
       children: [
-        Text('Writing system & sounds',
+        Text(
+            language.id == 'ko'
+                ? 'Hangul & pronunciation'
+                : language.id == 'ja'
+                    ? 'Japanese writing & pronunciation'
+                    : 'Writing system & sounds',
             style: Theme.of(context).textTheme.headlineSmall?.copyWith(
                   fontWeight: FontWeight.w800,
                 )),
@@ -93,7 +98,9 @@ class AlphabetContent extends StatelessWidget {
         ),
         if (language.pronunciationTips.isNotEmpty) ...[
           const SizedBox(height: 28),
-          const SectionLabel('Pronunciation shortcuts'),
+          SectionLabel(language.id == 'ielts'
+              ? 'Exam skills & language guidance'
+              : 'Pronunciation shortcuts'),
           for (final tip in language.pronunciationTips)
             Card(
               margin: const EdgeInsets.only(bottom: 9),
@@ -148,10 +155,14 @@ class AlphabetContent extends StatelessWidget {
 
 class WordCategoryContent extends StatelessWidget {
   const WordCategoryContent(
-      {required this.category, required this.onSpeak, super.key});
+      {required this.category,
+      required this.onSpeak,
+      required this.isIelts,
+      super.key});
 
   final WordCategory category;
   final Future<void> Function(String) onSpeak;
+  final bool isIelts;
 
   @override
   Widget build(BuildContext context) {
@@ -163,7 +174,8 @@ class WordCategoryContent extends StatelessWidget {
                   fontWeight: FontWeight.w800,
                 )),
         const SizedBox(height: 6),
-        Text('${category.words.length} words with examples and context.',
+        Text(
+            '${category.words.length} ${isIelts ? 'study items' : 'words'} with examples and context.',
             style: Theme.of(context).textTheme.bodyMedium?.copyWith(
                   color: Theme.of(context).colorScheme.onSurfaceVariant,
                 )),
@@ -195,6 +207,18 @@ class WordCategoryContent extends StatelessWidget {
                             RegisterBadge(label: word.register),
                           ],
                         ),
+                        if (word.pronunciation.isNotEmpty) ...[
+                          const SizedBox(height: 2),
+                          Text(word.pronunciation,
+                              style: Theme.of(context)
+                                  .textTheme
+                                  .labelSmall
+                                  ?.copyWith(
+                                    color: Theme.of(context)
+                                        .colorScheme
+                                        .onSurfaceVariant,
+                                  )),
+                        ],
                         const SizedBox(height: 2),
                         Text(word.english,
                             style: Theme.of(context)
@@ -275,6 +299,18 @@ class PhraseListContent extends StatelessWidget {
                                   fontWeight: FontWeight.w800,
                                   height: 1.25,
                                 )),
+                        if (phrase.pronunciation.isNotEmpty) ...[
+                          const SizedBox(height: 2),
+                          Text(phrase.pronunciation,
+                              style: Theme.of(context)
+                                  .textTheme
+                                  .labelSmall
+                                  ?.copyWith(
+                                    color: Theme.of(context)
+                                        .colorScheme
+                                        .onSurfaceVariant,
+                                  )),
+                        ],
                         const SizedBox(height: 4),
                         Text(phrase.english,
                             style: Theme.of(context)

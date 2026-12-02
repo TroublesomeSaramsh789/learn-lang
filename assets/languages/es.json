@@ -477,6 +477,1722 @@
           "register": "neutral"
         }
       ]
+    },
+    {
+      "id": "numbers_0_100",
+      "title": "Numbers 0–100",
+      "words": [
+        {
+          "text": "cero",
+          "en": "zero",
+          "example": "El número 0 se escribe «cero» en español.",
+          "register": "neutral"
+        },
+        {
+          "text": "uno",
+          "en": "one",
+          "example": "El número 1 se escribe «uno» en español.",
+          "register": "neutral"
+        },
+        {
+          "text": "dos",
+          "en": "two",
+          "example": "El número 2 se escribe «dos» en español.",
+          "register": "neutral"
+        },
+        {
+          "text": "tres",
+          "en": "three",
+          "example": "El número 3 se escribe «tres» en español.",
+          "register": "neutral"
+        },
+        {
+          "text": "cuatro",
+          "en": "four",
+          "example": "El número 4 se escribe «cuatro» en español.",
+          "register": "neutral"
+        },
+        {
+          "text": "cinco",
+          "en": "five",
+          "example": "El número 5 se escribe «cinco» en español.",
+          "register": "neutral"
+        },
+        {
+          "text": "seis",
+          "en": "six",
+          "example": "El número 6 se escribe «seis» en español.",
+          "register": "neutral"
+        },
+        {
+          "text": "siete",
+          "en": "seven",
+          "example": "El número 7 se escribe «siete» en español.",
+          "register": "neutral"
+        },
+        {
+          "text": "ocho",
+          "en": "eight",
+          "example": "El número 8 se escribe «ocho» en español.",
+          "register": "neutral"
+        },
+        {
+          "text": "nueve",
+          "en": "nine",
+          "example": "El número 9 se escribe «nueve» en español.",
+          "register": "neutral"
+        },
+        {
+          "text": "diez",
+          "en": "ten",
+          "example": "El número 10 se escribe «diez» en español.",
+          "register": "neutral"
+        },
+        {
+          "text": "once",
+          "en": "eleven",
+          "example": "El número 11 se escribe «once» en español.",
+          "register": "neutral"
+        },
+        {
+          "text": "doce",
+          "en": "twelve",
+          "example": "El número 12 se escribe «doce» en español.",
+          "register": "neutral"
+        },
+        {
+          "text": "trece",
+          "en": "thirteen",
+          "example": "El número 13 se escribe «trece» en español.",
+          "register": "neutral"
+        },
+        {
+          "text": "catorce",
+          "en": "fourteen",
+          "example": "El número 14 se escribe «catorce» en español.",
+          "register": "neutral"
+        },
+        {
+          "text": "quince",
+          "en": "fifteen",
+          "example": "El número 15 se escribe «quince» en español.",
+          "register": "neutral"
+        },
+        {
+          "text": "dieciséis",
+          "en": "sixteen",
+          "example": "El número 16 se escribe «dieciséis» en español.",
+          "register": "neutral"
+        },
+        {
+          "text": "diecisiete",
+          "en": "seventeen",
+          "example": "El número 17 se escribe «diecisiete» en español.",
+          "register": "neutral"
+        },
+        {
+          "text": "dieciocho",
+          "en": "eighteen",
+          "example": "El número 18 se escribe «dieciocho» en español.",
+          "register": "neutral"
+        },
+        {
+          "text": "diecinueve",
+          "en": "nineteen",
+          "example": "El número 19 se escribe «diecinueve» en español.",
+          "register": "neutral"
+        },
+        {
+          "text": "veinte",
+          "en": "twenty",
+          "example": "El número 20 se escribe «veinte» en español.",
+          "register": "neutral"
+        },
+        {
+          "text": "veintiuno",
+          "en": "twenty-one",
+          "example": "El número 21 se escribe «veintiún» en español.",
+          "register": "neutral"
+        },
+        {
+          "text": "veintidos",
+          "en": "twenty-two",
+          "example": "El número 22 se escribe «veintidos» en español.",
+          "register": "neutral"
+        },
+        {
+          "text": "veintitres",
+          "en": "twenty-three",
+          "example": "El número 23 se escribe «veintitres» en español.",
+          "register": "neutral"
+        },
+        {
+          "text": "veinticuatro",
+          "en": "twenty-four",
+          "example": "El número 24 se escribe «veinticuatro» en español.",
+          "register": "neutral"
+        },
+        {
+          "text": "veinticinco",
+          "en": "twenty-five",
+          "example": "El número 25 se escribe «veinticinco» en español.",
+          "register": "neutral"
+        },
+        {
+          "text": "veintiseis",
+          "en": "twenty-six",
+          "example": "El número 26 se escribe «veintiseis» en español.",
+          "register": "neutral"
+        },
+        {
+          "text": "veintisiete",
+          "en": "twenty-seven",
+          "example": "El número 27 se escribe «veintisiete» en español.",
+          "register": "neutral"
+        },
+        {
+          "text": "veintiocho",
+          "en": "twenty-eight",
+          "example": "El número 28 se escribe «veintiocho» en español.",
+          "register": "neutral"
+        },
+        {
+          "text": "veintinueve",
+          "en": "twenty-nine",
+          "example": "El número 29 se escribe «veintinueve» en español.",
+          "register": "neutral"
+        },
+        {
+          "text": "treinta",
+          "en": "thirty",
+          "example": "El número 30 se escribe «treinta» en español.",
+          "register": "neutral"
+        },
+        {
+          "text": "treinta y uno",
+          "en": "thirty-one",
+          "example": "El número 31 se escribe «treinta y uno» en español.",
+          "register": "neutral"
+        },
+        {
+          "text": "treinta y dos",
+          "en": "thirty-two",
+          "example": "El número 32 se escribe «treinta y dos» en español.",
+          "register": "neutral"
+        },
+        {
+          "text": "treinta y tres",
+          "en": "thirty-three",
+          "example": "El número 33 se escribe «treinta y tres» en español.",
+          "register": "neutral"
+        },
+        {
+          "text": "treinta y cuatro",
+          "en": "thirty-four",
+          "example": "El número 34 se escribe «treinta y cuatro» en español.",
+          "register": "neutral"
+        },
+        {
+          "text": "treinta y cinco",
+          "en": "thirty-five",
+          "example": "El número 35 se escribe «treinta y cinco» en español.",
+          "register": "neutral"
+        },
+        {
+          "text": "treinta y seis",
+          "en": "thirty-six",
+          "example": "El número 36 se escribe «treinta y seis» en español.",
+          "register": "neutral"
+        },
+        {
+          "text": "treinta y siete",
+          "en": "thirty-seven",
+          "example": "El número 37 se escribe «treinta y siete» en español.",
+          "register": "neutral"
+        },
+        {
+          "text": "treinta y ocho",
+          "en": "thirty-eight",
+          "example": "El número 38 se escribe «treinta y ocho» en español.",
+          "register": "neutral"
+        },
+        {
+          "text": "treinta y nueve",
+          "en": "thirty-nine",
+          "example": "El número 39 se escribe «treinta y nueve» en español.",
+          "register": "neutral"
+        },
+        {
+          "text": "cuarenta",
+          "en": "forty",
+          "example": "El número 40 se escribe «cuarenta» en español.",
+          "register": "neutral"
+        },
+        {
+          "text": "cuarenta y uno",
+          "en": "forty-one",
+          "example": "El número 41 se escribe «cuarenta y uno» en español.",
+          "register": "neutral"
+        },
+        {
+          "text": "cuarenta y dos",
+          "en": "forty-two",
+          "example": "El número 42 se escribe «cuarenta y dos» en español.",
+          "register": "neutral"
+        },
+        {
+          "text": "cuarenta y tres",
+          "en": "forty-three",
+          "example": "El número 43 se escribe «cuarenta y tres» en español.",
+          "register": "neutral"
+        },
+        {
+          "text": "cuarenta y cuatro",
+          "en": "forty-four",
+          "example": "El número 44 se escribe «cuarenta y cuatro» en español.",
+          "register": "neutral"
+        },
+        {
+          "text": "cuarenta y cinco",
+          "en": "forty-five",
+          "example": "El número 45 se escribe «cuarenta y cinco» en español.",
+          "register": "neutral"
+        },
+        {
+          "text": "cuarenta y seis",
+          "en": "forty-six",
+          "example": "El número 46 se escribe «cuarenta y seis» en español.",
+          "register": "neutral"
+        },
+        {
+          "text": "cuarenta y siete",
+          "en": "forty-seven",
+          "example": "El número 47 se escribe «cuarenta y siete» en español.",
+          "register": "neutral"
+        },
+        {
+          "text": "cuarenta y ocho",
+          "en": "forty-eight",
+          "example": "El número 48 se escribe «cuarenta y ocho» en español.",
+          "register": "neutral"
+        },
+        {
+          "text": "cuarenta y nueve",
+          "en": "forty-nine",
+          "example": "El número 49 se escribe «cuarenta y nueve» en español.",
+          "register": "neutral"
+        },
+        {
+          "text": "cincuenta",
+          "en": "fifty",
+          "example": "El número 50 se escribe «cincuenta» en español.",
+          "register": "neutral"
+        },
+        {
+          "text": "cincuenta y uno",
+          "en": "fifty-one",
+          "example": "El número 51 se escribe «cincuenta y uno» en español.",
+          "register": "neutral"
+        },
+        {
+          "text": "cincuenta y dos",
+          "en": "fifty-two",
+          "example": "El número 52 se escribe «cincuenta y dos» en español.",
+          "register": "neutral"
+        },
+        {
+          "text": "cincuenta y tres",
+          "en": "fifty-three",
+          "example": "El número 53 se escribe «cincuenta y tres» en español.",
+          "register": "neutral"
+        },
+        {
+          "text": "cincuenta y cuatro",
+          "en": "fifty-four",
+          "example": "El número 54 se escribe «cincuenta y cuatro» en español.",
+          "register": "neutral"
+        },
+        {
+          "text": "cincuenta y cinco",
+          "en": "fifty-five",
+          "example": "El número 55 se escribe «cincuenta y cinco» en español.",
+          "register": "neutral"
+        },
+        {
+          "text": "cincuenta y seis",
+          "en": "fifty-six",
+          "example": "El número 56 se escribe «cincuenta y seis» en español.",
+          "register": "neutral"
+        },
+        {
+          "text": "cincuenta y siete",
+          "en": "fifty-seven",
+          "example": "El número 57 se escribe «cincuenta y siete» en español.",
+          "register": "neutral"
+        },
+        {
+          "text": "cincuenta y ocho",
+          "en": "fifty-eight",
+          "example": "El número 58 se escribe «cincuenta y ocho» en español.",
+          "register": "neutral"
+        },
+        {
+          "text": "cincuenta y nueve",
+          "en": "fifty-nine",
+          "example": "El número 59 se escribe «cincuenta y nueve» en español.",
+          "register": "neutral"
+        },
+        {
+          "text": "sesenta",
+          "en": "sixty",
+          "example": "El número 60 se escribe «sesenta» en español.",
+          "register": "neutral"
+        },
+        {
+          "text": "sesenta y uno",
+          "en": "sixty-one",
+          "example": "El número 61 se escribe «sesenta y uno» en español.",
+          "register": "neutral"
+        },
+        {
+          "text": "sesenta y dos",
+          "en": "sixty-two",
+          "example": "El número 62 se escribe «sesenta y dos» en español.",
+          "register": "neutral"
+        },
+        {
+          "text": "sesenta y tres",
+          "en": "sixty-three",
+          "example": "El número 63 se escribe «sesenta y tres» en español.",
+          "register": "neutral"
+        },
+        {
+          "text": "sesenta y cuatro",
+          "en": "sixty-four",
+          "example": "El número 64 se escribe «sesenta y cuatro» en español.",
+          "register": "neutral"
+        },
+        {
+          "text": "sesenta y cinco",
+          "en": "sixty-five",
+          "example": "El número 65 se escribe «sesenta y cinco» en español.",
+          "register": "neutral"
+        },
+        {
+          "text": "sesenta y seis",
+          "en": "sixty-six",
+          "example": "El número 66 se escribe «sesenta y seis» en español.",
+          "register": "neutral"
+        },
+        {
+          "text": "sesenta y siete",
+          "en": "sixty-seven",
+          "example": "El número 67 se escribe «sesenta y siete» en español.",
+          "register": "neutral"
+        },
+        {
+          "text": "sesenta y ocho",
+          "en": "sixty-eight",
+          "example": "El número 68 se escribe «sesenta y ocho» en español.",
+          "register": "neutral"
+        },
+        {
+          "text": "sesenta y nueve",
+          "en": "sixty-nine",
+          "example": "El número 69 se escribe «sesenta y nueve» en español.",
+          "register": "neutral"
+        },
+        {
+          "text": "setenta",
+          "en": "seventy",
+          "example": "El número 70 se escribe «setenta» en español.",
+          "register": "neutral"
+        },
+        {
+          "text": "setenta y uno",
+          "en": "seventy-one",
+          "example": "El número 71 se escribe «setenta y uno» en español.",
+          "register": "neutral"
+        },
+        {
+          "text": "setenta y dos",
+          "en": "seventy-two",
+          "example": "El número 72 se escribe «setenta y dos» en español.",
+          "register": "neutral"
+        },
+        {
+          "text": "setenta y tres",
+          "en": "seventy-three",
+          "example": "El número 73 se escribe «setenta y tres» en español.",
+          "register": "neutral"
+        },
+        {
+          "text": "setenta y cuatro",
+          "en": "seventy-four",
+          "example": "El número 74 se escribe «setenta y cuatro» en español.",
+          "register": "neutral"
+        },
+        {
+          "text": "setenta y cinco",
+          "en": "seventy-five",
+          "example": "El número 75 se escribe «setenta y cinco» en español.",
+          "register": "neutral"
+        },
+        {
+          "text": "setenta y seis",
+          "en": "seventy-six",
+          "example": "El número 76 se escribe «setenta y seis» en español.",
+          "register": "neutral"
+        },
+        {
+          "text": "setenta y siete",
+          "en": "seventy-seven",
+          "example": "El número 77 se escribe «setenta y siete» en español.",
+          "register": "neutral"
+        },
+        {
+          "text": "setenta y ocho",
+          "en": "seventy-eight",
+          "example": "El número 78 se escribe «setenta y ocho» en español.",
+          "register": "neutral"
+        },
+        {
+          "text": "setenta y nueve",
+          "en": "seventy-nine",
+          "example": "El número 79 se escribe «setenta y nueve» en español.",
+          "register": "neutral"
+        },
+        {
+          "text": "ochenta",
+          "en": "eighty",
+          "example": "El número 80 se escribe «ochenta» en español.",
+          "register": "neutral"
+        },
+        {
+          "text": "ochenta y uno",
+          "en": "eighty-one",
+          "example": "El número 81 se escribe «ochenta y uno» en español.",
+          "register": "neutral"
+        },
+        {
+          "text": "ochenta y dos",
+          "en": "eighty-two",
+          "example": "El número 82 se escribe «ochenta y dos» en español.",
+          "register": "neutral"
+        },
+        {
+          "text": "ochenta y tres",
+          "en": "eighty-three",
+          "example": "El número 83 se escribe «ochenta y tres» en español.",
+          "register": "neutral"
+        },
+        {
+          "text": "ochenta y cuatro",
+          "en": "eighty-four",
+          "example": "El número 84 se escribe «ochenta y cuatro» en español.",
+          "register": "neutral"
+        },
+        {
+          "text": "ochenta y cinco",
+          "en": "eighty-five",
+          "example": "El número 85 se escribe «ochenta y cinco» en español.",
+          "register": "neutral"
+        },
+        {
+          "text": "ochenta y seis",
+          "en": "eighty-six",
+          "example": "El número 86 se escribe «ochenta y seis» en español.",
+          "register": "neutral"
+        },
+        {
+          "text": "ochenta y siete",
+          "en": "eighty-seven",
+          "example": "El número 87 se escribe «ochenta y siete» en español.",
+          "register": "neutral"
+        },
+        {
+          "text": "ochenta y ocho",
+          "en": "eighty-eight",
+          "example": "El número 88 se escribe «ochenta y ocho» en español.",
+          "register": "neutral"
+        },
+        {
+          "text": "ochenta y nueve",
+          "en": "eighty-nine",
+          "example": "El número 89 se escribe «ochenta y nueve» en español.",
+          "register": "neutral"
+        },
+        {
+          "text": "noventa",
+          "en": "ninety",
+          "example": "El número 90 se escribe «noventa» en español.",
+          "register": "neutral"
+        },
+        {
+          "text": "noventa y uno",
+          "en": "ninety-one",
+          "example": "El número 91 se escribe «noventa y uno» en español.",
+          "register": "neutral"
+        },
+        {
+          "text": "noventa y dos",
+          "en": "ninety-two",
+          "example": "El número 92 se escribe «noventa y dos» en español.",
+          "register": "neutral"
+        },
+        {
+          "text": "noventa y tres",
+          "en": "ninety-three",
+          "example": "El número 93 se escribe «noventa y tres» en español.",
+          "register": "neutral"
+        },
+        {
+          "text": "noventa y cuatro",
+          "en": "ninety-four",
+          "example": "El número 94 se escribe «noventa y cuatro» en español.",
+          "register": "neutral"
+        },
+        {
+          "text": "noventa y cinco",
+          "en": "ninety-five",
+          "example": "El número 95 se escribe «noventa y cinco» en español.",
+          "register": "neutral"
+        },
+        {
+          "text": "noventa y seis",
+          "en": "ninety-six",
+          "example": "El número 96 se escribe «noventa y seis» en español.",
+          "register": "neutral"
+        },
+        {
+          "text": "noventa y siete",
+          "en": "ninety-seven",
+          "example": "El número 97 se escribe «noventa y siete» en español.",
+          "register": "neutral"
+        },
+        {
+          "text": "noventa y ocho",
+          "en": "ninety-eight",
+          "example": "El número 98 se escribe «noventa y ocho» en español.",
+          "register": "neutral"
+        },
+        {
+          "text": "noventa y nueve",
+          "en": "ninety-nine",
+          "example": "El número 99 se escribe «noventa y nueve» en español.",
+          "register": "neutral"
+        },
+        {
+          "text": "cien",
+          "en": "one hundred",
+          "example": "El número 100 se escribe «cien» en español.",
+          "register": "neutral"
+        }
+      ]
+    },
+    {
+      "id": "everyday_01_es",
+      "title": "People & family",
+      "words": [
+        {
+          "text": "la madre",
+          "en": "mother",
+          "example": "Me gusta la madre.",
+          "register": "neutral"
+        },
+        {
+          "text": "el padre",
+          "en": "father",
+          "example": "Me gusta el padre.",
+          "register": "neutral"
+        },
+        {
+          "text": "el padre / la madre",
+          "en": "parent",
+          "example": "Me gusta el padre / la madre.",
+          "register": "neutral"
+        },
+        {
+          "text": "el niño / la niña",
+          "en": "child",
+          "example": "Me gusta el niño / la niña.",
+          "register": "neutral"
+        },
+        {
+          "text": "la hermana",
+          "en": "sister",
+          "example": "Me gusta la hermana.",
+          "register": "neutral"
+        },
+        {
+          "text": "el hermano",
+          "en": "brother",
+          "example": "Me gusta el hermano.",
+          "register": "neutral"
+        },
+        {
+          "text": "el amigo / la amiga",
+          "en": "friend",
+          "example": "Me gusta el amigo / la amiga.",
+          "register": "neutral"
+        },
+        {
+          "text": "el vecino / la vecina",
+          "en": "neighbor",
+          "example": "Me gusta el vecino / la vecina.",
+          "register": "neutral"
+        },
+        {
+          "text": "el profesor / la profesora",
+          "en": "teacher",
+          "example": "Me gusta el profesor / la profesora.",
+          "register": "neutral"
+        },
+        {
+          "text": "el estudiante / la estudiante",
+          "en": "student",
+          "example": "Me gusta el estudiante / la estudiante.",
+          "register": "neutral"
+        },
+        {
+          "text": "el médico / la médica",
+          "en": "doctor",
+          "example": "Me gusta el médico / la médica.",
+          "register": "neutral"
+        },
+        {
+          "text": "el nombre",
+          "en": "name",
+          "example": "Me gusta el nombre.",
+          "register": "neutral"
+        }
+      ]
+    },
+    {
+      "id": "everyday_02_es",
+      "title": "At home",
+      "words": [
+        {
+          "text": "la casa",
+          "en": "house",
+          "example": "Me gusta la casa.",
+          "register": "neutral"
+        },
+        {
+          "text": "el apartamento",
+          "en": "apartment",
+          "example": "Me gusta el apartamento.",
+          "register": "neutral"
+        },
+        {
+          "text": "la habitación",
+          "en": "room",
+          "example": "Me gusta la habitación.",
+          "register": "neutral"
+        },
+        {
+          "text": "la cocina",
+          "en": "kitchen",
+          "example": "Me gusta la cocina.",
+          "register": "neutral"
+        },
+        {
+          "text": "el baño",
+          "en": "bathroom",
+          "example": "Me gusta el baño.",
+          "register": "neutral"
+        },
+        {
+          "text": "el dormitorio",
+          "en": "bedroom",
+          "example": "Me gusta el dormitorio.",
+          "register": "neutral"
+        },
+        {
+          "text": "la puerta",
+          "en": "door",
+          "example": "Me gusta la puerta.",
+          "register": "neutral"
+        },
+        {
+          "text": "la ventana",
+          "en": "window",
+          "example": "Me gusta la ventana.",
+          "register": "neutral"
+        },
+        {
+          "text": "la mesa",
+          "en": "table",
+          "example": "Me gusta la mesa.",
+          "register": "neutral"
+        },
+        {
+          "text": "la silla",
+          "en": "chair",
+          "example": "Me gusta la silla.",
+          "register": "neutral"
+        },
+        {
+          "text": "la cama",
+          "en": "bed",
+          "example": "Me gusta la cama.",
+          "register": "neutral"
+        },
+        {
+          "text": "la llave",
+          "en": "key",
+          "example": "Me gusta la llave.",
+          "register": "neutral"
+        }
+      ]
+    },
+    {
+      "id": "everyday_03_es",
+      "title": "Food & meals",
+      "words": [
+        {
+          "text": "el desayuno",
+          "en": "breakfast",
+          "example": "Me gusta el desayuno.",
+          "register": "neutral"
+        },
+        {
+          "text": "el almuerzo",
+          "en": "lunch",
+          "example": "Me gusta el almuerzo.",
+          "register": "neutral"
+        },
+        {
+          "text": "la cena",
+          "en": "dinner",
+          "example": "Me gusta la cena.",
+          "register": "neutral"
+        },
+        {
+          "text": "el huevo",
+          "en": "egg",
+          "example": "Me gusta el huevo.",
+          "register": "neutral"
+        },
+        {
+          "text": "la leche",
+          "en": "milk",
+          "example": "Me gusta la leche.",
+          "register": "neutral"
+        },
+        {
+          "text": "el arroz",
+          "en": "rice",
+          "example": "Me gusta el arroz.",
+          "register": "neutral"
+        },
+        {
+          "text": "el pollo",
+          "en": "chicken",
+          "example": "Me gusta el pollo.",
+          "register": "neutral"
+        },
+        {
+          "text": "el pescado",
+          "en": "fish",
+          "example": "Me gusta el pescado.",
+          "register": "neutral"
+        },
+        {
+          "text": "la fruta",
+          "en": "fruit",
+          "example": "Me gusta la fruta.",
+          "register": "neutral"
+        },
+        {
+          "text": "la verdura",
+          "en": "vegetable",
+          "example": "Me gusta la verdura.",
+          "register": "neutral"
+        },
+        {
+          "text": "la manzana",
+          "en": "apple",
+          "example": "Me gusta la manzana.",
+          "register": "neutral"
+        },
+        {
+          "text": "la sal",
+          "en": "salt",
+          "example": "Me gusta la sal.",
+          "register": "neutral"
+        }
+      ]
+    },
+    {
+      "id": "everyday_04_es",
+      "title": "Body & health",
+      "words": [
+        {
+          "text": "la cabeza",
+          "en": "head",
+          "example": "Me gusta la cabeza.",
+          "register": "neutral"
+        },
+        {
+          "text": "el ojo",
+          "en": "eye",
+          "example": "Me gusta el ojo.",
+          "register": "neutral"
+        },
+        {
+          "text": "la mano",
+          "en": "hand",
+          "example": "Me gusta la mano.",
+          "register": "neutral"
+        },
+        {
+          "text": "el pie",
+          "en": "foot",
+          "example": "Me gusta el pie.",
+          "register": "neutral"
+        },
+        {
+          "text": "la boca",
+          "en": "mouth",
+          "example": "Me gusta la boca.",
+          "register": "neutral"
+        },
+        {
+          "text": "el corazón",
+          "en": "heart",
+          "example": "Me gusta el corazón.",
+          "register": "neutral"
+        },
+        {
+          "text": "el dolor",
+          "en": "pain",
+          "example": "Me gusta el dolor.",
+          "register": "neutral"
+        },
+        {
+          "text": "la fiebre",
+          "en": "fever",
+          "example": "Me gusta la fiebre.",
+          "register": "neutral"
+        },
+        {
+          "text": "el medicamento",
+          "en": "medicine",
+          "example": "Me gusta el medicamento.",
+          "register": "neutral"
+        },
+        {
+          "text": "el hospital",
+          "en": "hospital",
+          "example": "Me gusta el hospital.",
+          "register": "neutral"
+        },
+        {
+          "text": "cansado / cansada",
+          "en": "tired",
+          "example": "Es muy cansado / cansada.",
+          "register": "neutral"
+        },
+        {
+          "text": "enfermo / enferma",
+          "en": "sick",
+          "example": "Es muy enfermo / enferma.",
+          "register": "neutral"
+        }
+      ]
+    },
+    {
+      "id": "everyday_05_es",
+      "title": "Around town",
+      "words": [
+        {
+          "text": "la calle",
+          "en": "street",
+          "example": "Me gusta la calle.",
+          "register": "neutral"
+        },
+        {
+          "text": "el mercado",
+          "en": "market",
+          "example": "Me gusta el mercado.",
+          "register": "neutral"
+        },
+        {
+          "text": "el banco",
+          "en": "bank",
+          "example": "Me gusta el banco.",
+          "register": "neutral"
+        },
+        {
+          "text": "la tienda",
+          "en": "store",
+          "example": "Me gusta la tienda.",
+          "register": "neutral"
+        },
+        {
+          "text": "la biblioteca",
+          "en": "library",
+          "example": "Me gusta la biblioteca.",
+          "register": "neutral"
+        },
+        {
+          "text": "la escuela",
+          "en": "school",
+          "example": "Me gusta la escuela.",
+          "register": "neutral"
+        },
+        {
+          "text": "el parque",
+          "en": "park",
+          "example": "Me gusta el parque.",
+          "register": "neutral"
+        },
+        {
+          "text": "el hotel",
+          "en": "hotel",
+          "example": "Me gusta el hotel.",
+          "register": "neutral"
+        },
+        {
+          "text": "el restaurante",
+          "en": "restaurant",
+          "example": "Me gusta el restaurante.",
+          "register": "neutral"
+        },
+        {
+          "text": "la esquina",
+          "en": "corner",
+          "example": "Me gusta la esquina.",
+          "register": "neutral"
+        },
+        {
+          "text": "la dirección",
+          "en": "address",
+          "example": "Me gusta la dirección.",
+          "register": "neutral"
+        }
+      ]
+    },
+    {
+      "id": "everyday_06_es",
+      "title": "Travel & transport",
+      "words": [
+        {
+          "text": "el coche / el carro",
+          "en": "car",
+          "example": "Me gusta el coche / el carro.",
+          "register": "neutral"
+        },
+        {
+          "text": "la bicicleta",
+          "en": "bicycle",
+          "example": "Me gusta la bicicleta.",
+          "register": "neutral"
+        },
+        {
+          "text": "el avión",
+          "en": "airplane",
+          "example": "Me gusta el avión.",
+          "register": "neutral"
+        },
+        {
+          "text": "la carretera",
+          "en": "road",
+          "example": "Me gusta la carretera.",
+          "register": "neutral"
+        },
+        {
+          "text": "el mapa",
+          "en": "map",
+          "example": "Me gusta el mapa.",
+          "register": "neutral"
+        },
+        {
+          "text": "el equipaje",
+          "en": "luggage",
+          "example": "Me gusta el equipaje.",
+          "register": "neutral"
+        },
+        {
+          "text": "el pasaporte",
+          "en": "passport",
+          "example": "Me gusta el pasaporte.",
+          "register": "neutral"
+        },
+        {
+          "text": "la reserva",
+          "en": "reservation",
+          "example": "Me gusta la reserva.",
+          "register": "neutral"
+        },
+        {
+          "text": "llegar",
+          "en": "arrive",
+          "example": "Puedo llegar.",
+          "register": "neutral"
+        },
+        {
+          "text": "salir",
+          "en": "leave",
+          "example": "Puedo salir.",
+          "register": "neutral"
+        },
+        {
+          "text": "girar",
+          "en": "turn",
+          "example": "Puedo girar.",
+          "register": "neutral"
+        },
+        {
+          "text": "perdido / perdida",
+          "en": "lost",
+          "example": "Es muy perdido / perdida.",
+          "register": "neutral"
+        }
+      ]
+    },
+    {
+      "id": "everyday_07_es",
+      "title": "Work & study",
+      "words": [
+        {
+          "text": "el trabajo",
+          "en": "job",
+          "example": "Me gusta el trabajo.",
+          "register": "neutral"
+        },
+        {
+          "text": "la oficina",
+          "en": "office",
+          "example": "Me gusta la oficina.",
+          "register": "neutral"
+        },
+        {
+          "text": "la reunión",
+          "en": "meeting",
+          "example": "Me gusta la reunión.",
+          "register": "neutral"
+        },
+        {
+          "text": "la pregunta",
+          "en": "question",
+          "example": "Me gusta la pregunta.",
+          "register": "neutral"
+        },
+        {
+          "text": "la respuesta",
+          "en": "answer",
+          "example": "Me gusta la respuesta.",
+          "register": "neutral"
+        },
+        {
+          "text": "el libro",
+          "en": "book",
+          "example": "Me gusta el libro.",
+          "register": "neutral"
+        },
+        {
+          "text": "el papel",
+          "en": "paper",
+          "example": "Me gusta el papel.",
+          "register": "neutral"
+        },
+        {
+          "text": "el bolígrafo",
+          "en": "pen",
+          "example": "Me gusta el bolígrafo.",
+          "register": "neutral"
+        },
+        {
+          "text": "el ordenador / la computadora",
+          "en": "computer",
+          "example": "Me gusta el ordenador / la computadora.",
+          "register": "neutral"
+        },
+        {
+          "text": "el idioma",
+          "en": "language",
+          "example": "Me gusta el idioma.",
+          "register": "neutral"
+        },
+        {
+          "text": "aprender",
+          "en": "learn",
+          "example": "Puedo aprender.",
+          "register": "neutral"
+        },
+        {
+          "text": "trabajar",
+          "en": "work",
+          "example": "Puedo trabajar.",
+          "register": "neutral"
+        }
+      ]
+    },
+    {
+      "id": "everyday_08_es",
+      "title": "Clothes & shopping",
+      "words": [
+        {
+          "text": "la camisa",
+          "en": "shirt",
+          "example": "Me gusta la camisa.",
+          "register": "neutral"
+        },
+        {
+          "text": "el pantalón",
+          "en": "trousers",
+          "example": "Me gusta el pantalón.",
+          "register": "neutral"
+        },
+        {
+          "text": "los zapatos",
+          "en": "shoes",
+          "example": "Me gusta los zapatos.",
+          "register": "neutral"
+        },
+        {
+          "text": "el abrigo",
+          "en": "coat",
+          "example": "Me gusta el abrigo.",
+          "register": "neutral"
+        },
+        {
+          "text": "el vestido",
+          "en": "dress",
+          "example": "Me gusta el vestido.",
+          "register": "neutral"
+        },
+        {
+          "text": "el sombrero",
+          "en": "hat",
+          "example": "Me gusta el sombrero.",
+          "register": "neutral"
+        },
+        {
+          "text": "los calcetines",
+          "en": "socks",
+          "example": "Me gusta los calcetines.",
+          "register": "neutral"
+        },
+        {
+          "text": "la talla",
+          "en": "size",
+          "example": "Me gusta la talla.",
+          "register": "neutral"
+        },
+        {
+          "text": "el color",
+          "en": "color",
+          "example": "Me gusta el color.",
+          "register": "neutral"
+        },
+        {
+          "text": "llevar",
+          "en": "wear",
+          "example": "Puedo llevar.",
+          "register": "neutral"
+        },
+        {
+          "text": "comprar",
+          "en": "buy",
+          "example": "Puedo comprar.",
+          "register": "neutral"
+        },
+        {
+          "text": "costar",
+          "en": "cost",
+          "example": "Puedo costar.",
+          "register": "neutral"
+        }
+      ]
+    },
+    {
+      "id": "everyday_09_es",
+      "title": "Weather & nature",
+      "words": [
+        {
+          "text": "el sol",
+          "en": "sun",
+          "example": "Me gusta el sol.",
+          "register": "neutral"
+        },
+        {
+          "text": "la lluvia",
+          "en": "rain",
+          "example": "Me gusta la lluvia.",
+          "register": "neutral"
+        },
+        {
+          "text": "el viento",
+          "en": "wind",
+          "example": "Me gusta el viento.",
+          "register": "neutral"
+        },
+        {
+          "text": "la nieve",
+          "en": "snow",
+          "example": "Me gusta la nieve.",
+          "register": "neutral"
+        },
+        {
+          "text": "caliente",
+          "en": "hot",
+          "example": "Es muy caliente.",
+          "register": "neutral"
+        },
+        {
+          "text": "frío / fría",
+          "en": "cold",
+          "example": "Es muy frío / fría.",
+          "register": "neutral"
+        },
+        {
+          "text": "el cielo",
+          "en": "sky",
+          "example": "Me gusta el cielo.",
+          "register": "neutral"
+        },
+        {
+          "text": "el árbol",
+          "en": "tree",
+          "example": "Me gusta el árbol.",
+          "register": "neutral"
+        },
+        {
+          "text": "la flor",
+          "en": "flower",
+          "example": "Me gusta la flor.",
+          "register": "neutral"
+        },
+        {
+          "text": "el animal",
+          "en": "animal",
+          "example": "Me gusta el animal.",
+          "register": "neutral"
+        },
+        {
+          "text": "el mar",
+          "en": "sea",
+          "example": "Me gusta el mar.",
+          "register": "neutral"
+        },
+        {
+          "text": "la montaña",
+          "en": "mountain",
+          "example": "Me gusta la montaña.",
+          "register": "neutral"
+        }
+      ]
+    },
+    {
+      "id": "everyday_10_es",
+      "title": "Everyday actions",
+      "words": [
+        {
+          "text": "cocinar",
+          "en": "cook",
+          "example": "Puedo cocinar.",
+          "register": "neutral"
+        },
+        {
+          "text": "comer",
+          "en": "eat",
+          "example": "Puedo comer.",
+          "register": "neutral"
+        },
+        {
+          "text": "beber",
+          "en": "drink",
+          "example": "Puedo beber.",
+          "register": "neutral"
+        },
+        {
+          "text": "dormir",
+          "en": "sleep",
+          "example": "Puedo dormir.",
+          "register": "neutral"
+        },
+        {
+          "text": "despertarse",
+          "en": "wake up",
+          "example": "En contexto, puedes decir «despertarse».",
+          "register": "neutral"
+        },
+        {
+          "text": "abrir",
+          "en": "open",
+          "example": "Puedo abrir.",
+          "register": "neutral"
+        },
+        {
+          "text": "cerrar",
+          "en": "close",
+          "example": "Puedo cerrar.",
+          "register": "neutral"
+        },
+        {
+          "text": "ayudar",
+          "en": "help",
+          "example": "Puedo ayudar.",
+          "register": "neutral"
+        },
+        {
+          "text": "esperar",
+          "en": "wait",
+          "example": "Puedo esperar.",
+          "register": "neutral"
+        },
+        {
+          "text": "dar",
+          "en": "give",
+          "example": "Puedo dar.",
+          "register": "neutral"
+        },
+        {
+          "text": "tomar",
+          "en": "take",
+          "example": "Puedo tomar.",
+          "register": "neutral"
+        }
+      ]
+    },
+    {
+      "id": "everyday_11_es",
+      "title": "Descriptions & feelings",
+      "words": [
+        {
+          "text": "feliz",
+          "en": "happy",
+          "example": "Es muy feliz.",
+          "register": "neutral"
+        },
+        {
+          "text": "triste",
+          "en": "sad",
+          "example": "Es muy triste.",
+          "register": "neutral"
+        },
+        {
+          "text": "enfadado / enfadada",
+          "en": "angry",
+          "example": "En contexto, puedes decir «enfadado / enfadada».",
+          "register": "neutral"
+        },
+        {
+          "text": "asustado / asustada",
+          "en": "afraid",
+          "example": "Es muy asustado / asustada.",
+          "register": "neutral"
+        },
+        {
+          "text": "fácil",
+          "en": "easy",
+          "example": "Es muy fácil.",
+          "register": "neutral"
+        },
+        {
+          "text": "difícil",
+          "en": "difficult",
+          "example": "Es muy difícil.",
+          "register": "neutral"
+        },
+        {
+          "text": "importante",
+          "en": "important",
+          "example": "Es muy importante.",
+          "register": "neutral"
+        },
+        {
+          "text": "listo / lista",
+          "en": "ready",
+          "example": "Es muy listo / lista.",
+          "register": "neutral"
+        },
+        {
+          "text": "nuevo / nueva",
+          "en": "new",
+          "example": "Es muy nuevo / nueva.",
+          "register": "neutral"
+        },
+        {
+          "text": "viejo / vieja",
+          "en": "old",
+          "example": "Es muy viejo / vieja.",
+          "register": "neutral"
+        },
+        {
+          "text": "grande",
+          "en": "big",
+          "example": "Es muy grande.",
+          "register": "neutral"
+        },
+        {
+          "text": "pequeño / pequeña",
+          "en": "small",
+          "example": "Es muy pequeño / pequeña.",
+          "register": "neutral"
+        }
+      ]
+    },
+    {
+      "id": "everyday_12_es",
+      "title": "Time & calendar",
+      "words": [
+        {
+          "text": "lunes",
+          "en": "Monday",
+          "example": "En contexto, puedes decir «lunes».",
+          "register": "neutral"
+        },
+        {
+          "text": "martes",
+          "en": "Tuesday",
+          "example": "En contexto, puedes decir «martes».",
+          "register": "neutral"
+        },
+        {
+          "text": "miércoles",
+          "en": "Wednesday",
+          "example": "En contexto, puedes decir «miércoles».",
+          "register": "neutral"
+        },
+        {
+          "text": "jueves",
+          "en": "Thursday",
+          "example": "En contexto, puedes decir «jueves».",
+          "register": "neutral"
+        },
+        {
+          "text": "viernes",
+          "en": "Friday",
+          "example": "En contexto, puedes decir «viernes».",
+          "register": "neutral"
+        },
+        {
+          "text": "sábado",
+          "en": "Saturday",
+          "example": "En contexto, puedes decir «sábado».",
+          "register": "neutral"
+        },
+        {
+          "text": "domingo",
+          "en": "Sunday",
+          "example": "En contexto, puedes decir «domingo».",
+          "register": "neutral"
+        },
+        {
+          "text": "enero",
+          "en": "January",
+          "example": "En contexto, puedes decir «enero».",
+          "register": "neutral"
+        },
+        {
+          "text": "febrero",
+          "en": "February",
+          "example": "En contexto, puedes decir «febrero».",
+          "register": "neutral"
+        },
+        {
+          "text": "marzo",
+          "en": "March",
+          "example": "En contexto, puedes decir «marzo».",
+          "register": "neutral"
+        },
+        {
+          "text": "abril",
+          "en": "April",
+          "example": "En contexto, puedes decir «abril».",
+          "register": "neutral"
+        },
+        {
+          "text": "mayo",
+          "en": "May",
+          "example": "En contexto, puedes decir «mayo».",
+          "register": "neutral"
+        },
+        {
+          "text": "junio",
+          "en": "June",
+          "example": "En contexto, puedes decir «junio».",
+          "register": "neutral"
+        },
+        {
+          "text": "julio",
+          "en": "July",
+          "example": "En contexto, puedes decir «julio».",
+          "register": "neutral"
+        },
+        {
+          "text": "agosto",
+          "en": "August",
+          "example": "En contexto, puedes decir «agosto».",
+          "register": "neutral"
+        },
+        {
+          "text": "septiembre",
+          "en": "September",
+          "example": "En contexto, puedes decir «septiembre».",
+          "register": "neutral"
+        },
+        {
+          "text": "octubre",
+          "en": "October",
+          "example": "En contexto, puedes decir «octubre».",
+          "register": "neutral"
+        },
+        {
+          "text": "noviembre",
+          "en": "November",
+          "example": "En contexto, puedes decir «noviembre».",
+          "register": "neutral"
+        },
+        {
+          "text": "diciembre",
+          "en": "December",
+          "example": "En contexto, puedes decir «diciembre».",
+          "register": "neutral"
+        },
+        {
+          "text": "la mañana",
+          "en": "morning",
+          "example": "Me gusta la mañana.",
+          "register": "neutral"
+        },
+        {
+          "text": "la tarde",
+          "en": "afternoon",
+          "example": "Me gusta la tarde.",
+          "register": "neutral"
+        },
+        {
+          "text": "la noche",
+          "en": "evening",
+          "example": "Me gusta la noche.",
+          "register": "neutral"
+        },
+        {
+          "text": "ayer",
+          "en": "yesterday",
+          "example": "En contexto, puedes decir «ayer».",
+          "register": "neutral"
+        },
+        {
+          "text": "la semana que viene",
+          "en": "next week",
+          "example": "En contexto, puedes decir «la semana que viene».",
+          "register": "neutral"
+        },
+        {
+          "text": "la semana pasada",
+          "en": "last week",
+          "example": "En contexto, puedes decir «la semana pasada».",
+          "register": "neutral"
+        },
+        {
+          "text": "el fin de semana",
+          "en": "weekend",
+          "example": "Me gusta el fin de semana.",
+          "register": "neutral"
+        },
+        {
+          "text": "temprano",
+          "en": "early",
+          "example": "Lo hago temprano.",
+          "register": "neutral"
+        },
+        {
+          "text": "tarde",
+          "en": "late",
+          "example": "Lo hago tarde.",
+          "register": "neutral"
+        }
+      ]
+    },
+    {
+      "id": "everyday_13_es",
+      "title": "Questions & polite words",
+      "words": [
+        {
+          "text": "quién",
+          "en": "who",
+          "example": "En contexto, puedes decir «quién».",
+          "register": "neutral"
+        },
+        {
+          "text": "qué",
+          "en": "what",
+          "example": "En contexto, puedes decir «qué».",
+          "register": "neutral"
+        },
+        {
+          "text": "dónde",
+          "en": "where",
+          "example": "En contexto, puedes decir «dónde».",
+          "register": "neutral"
+        },
+        {
+          "text": "cuándo",
+          "en": "when",
+          "example": "En contexto, puedes decir «cuándo».",
+          "register": "neutral"
+        },
+        {
+          "text": "por qué",
+          "en": "why",
+          "example": "En contexto, puedes decir «por qué».",
+          "register": "neutral"
+        },
+        {
+          "text": "cómo",
+          "en": "how",
+          "example": "En contexto, puedes decir «cómo».",
+          "register": "neutral"
+        },
+        {
+          "text": "cuál",
+          "en": "which",
+          "example": "En contexto, puedes decir «cuál».",
+          "register": "neutral"
+        },
+        {
+          "text": "cuánto",
+          "en": "how much",
+          "example": "En contexto, puedes decir «cuánto».",
+          "register": "neutral"
+        },
+        {
+          "text": "otra vez",
+          "en": "again",
+          "example": "Lo hago otra vez.",
+          "register": "neutral"
+        },
+        {
+          "text": "gracias",
+          "en": "thank you",
+          "example": "En contexto, puedes decir «gracias».",
+          "register": "neutral"
+        },
+        {
+          "text": "lo siento",
+          "en": "sorry",
+          "example": "En contexto, puedes decir «lo siento».",
+          "register": "neutral"
+        },
+        {
+          "text": "sí",
+          "en": "yes",
+          "example": "En contexto, puedes decir «sí».",
+          "register": "neutral"
+        },
+        {
+          "text": "no",
+          "en": "no",
+          "example": "En contexto, puedes decir «no».",
+          "register": "neutral"
+        }
+      ]
     }
   ],
   "phrases": [

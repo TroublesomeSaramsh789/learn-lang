@@ -1,0 +1,3190 @@
+{
+  "id": "ja",
+  "name": "Japanese",
+  "nativeName": "日本語",
+  "base": "en",
+  "ttsLocale": "ja-JP",
+  "alphabet": [
+    {
+      "char": "あ",
+      "name": "hiragana a",
+      "hint": "Pronounced “a”; one mora. Used for native words and grammar.",
+      "example": "あ / ア"
+    },
+    {
+      "char": "ア",
+      "name": "katakana a",
+      "hint": "Pronounced “a”; one mora. Used for loanwords and foreign names.",
+      "example": "あ / ア"
+    },
+    {
+      "char": "い",
+      "name": "hiragana i",
+      "hint": "Pronounced “i”; one mora. Used for native words and grammar.",
+      "example": "い / イ"
+    },
+    {
+      "char": "イ",
+      "name": "katakana i",
+      "hint": "Pronounced “i”; one mora. Used for loanwords and foreign names.",
+      "example": "い / イ"
+    },
+    {
+      "char": "う",
+      "name": "hiragana u",
+      "hint": "Pronounced “u”; one mora. Used for native words and grammar.",
+      "example": "う / ウ"
+    },
+    {
+      "char": "ウ",
+      "name": "katakana u",
+      "hint": "Pronounced “u”; one mora. Used for loanwords and foreign names.",
+      "example": "う / ウ"
+    },
+    {
+      "char": "え",
+      "name": "hiragana e",
+      "hint": "Pronounced “e”; one mora. Used for native words and grammar.",
+      "example": "え / エ"
+    },
+    {
+      "char": "エ",
+      "name": "katakana e",
+      "hint": "Pronounced “e”; one mora. Used for loanwords and foreign names.",
+      "example": "え / エ"
+    },
+    {
+      "char": "お",
+      "name": "hiragana o",
+      "hint": "Pronounced “o”; one mora. Used for native words and grammar.",
+      "example": "お / オ"
+    },
+    {
+      "char": "オ",
+      "name": "katakana o",
+      "hint": "Pronounced “o”; one mora. Used for loanwords and foreign names.",
+      "example": "お / オ"
+    },
+    {
+      "char": "か",
+      "name": "hiragana ka",
+      "hint": "Pronounced “ka”; one mora. Used for native words and grammar.",
+      "example": "か / カ"
+    },
+    {
+      "char": "カ",
+      "name": "katakana ka",
+      "hint": "Pronounced “ka”; one mora. Used for loanwords and foreign names.",
+      "example": "か / カ"
+    },
+    {
+      "char": "き",
+      "name": "hiragana ki",
+      "hint": "Pronounced “ki”; one mora. Used for native words and grammar.",
+      "example": "き / キ"
+    },
+    {
+      "char": "キ",
+      "name": "katakana ki",
+      "hint": "Pronounced “ki”; one mora. Used for loanwords and foreign names.",
+      "example": "き / キ"
+    },
+    {
+      "char": "く",
+      "name": "hiragana ku",
+      "hint": "Pronounced “ku”; one mora. Used for native words and grammar.",
+      "example": "く / ク"
+    },
+    {
+      "char": "ク",
+      "name": "katakana ku",
+      "hint": "Pronounced “ku”; one mora. Used for loanwords and foreign names.",
+      "example": "く / ク"
+    },
+    {
+      "char": "け",
+      "name": "hiragana ke",
+      "hint": "Pronounced “ke”; one mora. Used for native words and grammar.",
+      "example": "け / ケ"
+    },
+    {
+      "char": "ケ",
+      "name": "katakana ke",
+      "hint": "Pronounced “ke”; one mora. Used for loanwords and foreign names.",
+      "example": "け / ケ"
+    },
+    {
+      "char": "こ",
+      "name": "hiragana ko",
+      "hint": "Pronounced “ko”; one mora. Used for native words and grammar.",
+      "example": "こ / コ"
+    },
+    {
+      "char": "コ",
+      "name": "katakana ko",
+      "hint": "Pronounced “ko”; one mora. Used for loanwords and foreign names.",
+      "example": "こ / コ"
+    },
+    {
+      "char": "さ",
+      "name": "hiragana sa",
+      "hint": "Pronounced “sa”; one mora. Used for native words and grammar.",
+      "example": "さ / サ"
+    },
+    {
+      "char": "サ",
+      "name": "katakana sa",
+      "hint": "Pronounced “sa”; one mora. Used for loanwords and foreign names.",
+      "example": "さ / サ"
+    },
+    {
+      "char": "し",
+      "name": "hiragana shi",
+      "hint": "Pronounced “shi”; one mora. Used for native words and grammar.",
+      "example": "し / シ"
+    },
+    {
+      "char": "シ",
+      "name": "katakana shi",
+      "hint": "Pronounced “shi”; one mora. Used for loanwords and foreign names.",
+      "example": "し / シ"
+    },
+    {
+      "char": "す",
+      "name": "hiragana su",
+      "hint": "Pronounced “su”; one mora. Used for native words and grammar.",
+      "example": "す / ス"
+    },
+    {
+      "char": "ス",
+      "name": "katakana su",
+      "hint": "Pronounced “su”; one mora. Used for loanwords and foreign names.",
+      "example": "す / ス"
+    },
+    {
+      "char": "せ",
+      "name": "hiragana se",
+      "hint": "Pronounced “se”; one mora. Used for native words and grammar.",
+      "example": "せ / セ"
+    },
+    {
+      "char": "セ",
+      "name": "katakana se",
+      "hint": "Pronounced “se”; one mora. Used for loanwords and foreign names.",
+      "example": "せ / セ"
+    },
+    {
+      "char": "そ",
+      "name": "hiragana so",
+      "hint": "Pronounced “so”; one mora. Used for native words and grammar.",
+      "example": "そ / ソ"
+    },
+    {
+      "char": "ソ",
+      "name": "katakana so",
+      "hint": "Pronounced “so”; one mora. Used for loanwords and foreign names.",
+      "example": "そ / ソ"
+    },
+    {
+      "char": "た",
+      "name": "hiragana ta",
+      "hint": "Pronounced “ta”; one mora. Used for native words and grammar.",
+      "example": "た / タ"
+    },
+    {
+      "char": "タ",
+      "name": "katakana ta",
+      "hint": "Pronounced “ta”; one mora. Used for loanwords and foreign names.",
+      "example": "た / タ"
+    },
+    {
+      "char": "ち",
+      "name": "hiragana chi",
+      "hint": "Pronounced “chi”; one mora. Used for native words and grammar.",
+      "example": "ち / チ"
+    },
+    {
+      "char": "チ",
+      "name": "katakana chi",
+      "hint": "Pronounced “chi”; one mora. Used for loanwords and foreign names.",
+      "example": "ち / チ"
+    },
+    {
+      "char": "つ",
+      "name": "hiragana tsu",
+      "hint": "Pronounced “tsu”; one mora. Used for native words and grammar.",
+      "example": "つ / ツ"
+    },
+    {
+      "char": "ツ",
+      "name": "katakana tsu",
+      "hint": "Pronounced “tsu”; one mora. Used for loanwords and foreign names.",
+      "example": "つ / ツ"
+    },
+    {
+      "char": "て",
+      "name": "hiragana te",
+      "hint": "Pronounced “te”; one mora. Used for native words and grammar.",
+      "example": "て / テ"
+    },
+    {
+      "char": "テ",
+      "name": "katakana te",
+      "hint": "Pronounced “te”; one mora. Used for loanwords and foreign names.",
+      "example": "て / テ"
+    },
+    {
+      "char": "と",
+      "name": "hiragana to",
+      "hint": "Pronounced “to”; one mora. Used for native words and grammar.",
+      "example": "と / ト"
+    },
+    {
+      "char": "ト",
+      "name": "katakana to",
+      "hint": "Pronounced “to”; one mora. Used for loanwords and foreign names.",
+      "example": "と / ト"
+    },
+    {
+      "char": "な",
+      "name": "hiragana na",
+      "hint": "Pronounced “na”; one mora. Used for native words and grammar.",
+      "example": "な / ナ"
+    },
+    {
+      "char": "ナ",
+      "name": "katakana na",
+      "hint": "Pronounced “na”; one mora. Used for loanwords and foreign names.",
+      "example": "な / ナ"
+    },
+    {
+      "char": "に",
+      "name": "hiragana ni",
+      "hint": "Pronounced “ni”; one mora. Used for native words and grammar.",
+      "example": "に / ニ"
+    },
+    {
+      "char": "ニ",
+      "name": "katakana ni",
+      "hint": "Pronounced “ni”; one mora. Used for loanwords and foreign names.",
+      "example": "に / ニ"
+    },
+    {
+      "char": "ぬ",
+      "name": "hiragana nu",
+      "hint": "Pronounced “nu”; one mora. Used for native words and grammar.",
+      "example": "ぬ / ヌ"
+    },
+    {
+      "char": "ヌ",
+      "name": "katakana nu",
+      "hint": "Pronounced “nu”; one mora. Used for loanwords and foreign names.",
+      "example": "ぬ / ヌ"
+    },
+    {
+      "char": "ね",
+      "name": "hiragana ne",
+      "hint": "Pronounced “ne”; one mora. Used for native words and grammar.",
+      "example": "ね / ネ"
+    },
+    {
+      "char": "ネ",
+      "name": "katakana ne",
+      "hint": "Pronounced “ne”; one mora. Used for loanwords and foreign names.",
+      "example": "ね / ネ"
+    },
+    {
+      "char": "の",
+      "name": "hiragana no",
+      "hint": "Pronounced “no”; one mora. Used for native words and grammar.",
+      "example": "の / ノ"
+    },
+    {
+      "char": "ノ",
+      "name": "katakana no",
+      "hint": "Pronounced “no”; one mora. Used for loanwords and foreign names.",
+      "example": "の / ノ"
+    },
+    {
+      "char": "は",
+      "name": "hiragana ha",
+      "hint": "Pronounced “ha”; one mora. Used for native words and grammar.",
+      "example": "は / ハ"
+    },
+    {
+      "char": "ハ",
+      "name": "katakana ha",
+      "hint": "Pronounced “ha”; one mora. Used for loanwords and foreign names.",
+      "example": "は / ハ"
+    },
+    {
+      "char": "ひ",
+      "name": "hiragana hi",
+      "hint": "Pronounced “hi”; one mora. Used for native words and grammar.",
+      "example": "ひ / ヒ"
+    },
+    {
+      "char": "ヒ",
+      "name": "katakana hi",
+      "hint": "Pronounced “hi”; one mora. Used for loanwords and foreign names.",
+      "example": "ひ / ヒ"
+    },
+    {
+      "char": "ふ",
+      "name": "hiragana fu",
+      "hint": "Pronounced “fu”; one mora. Used for native words and grammar.",
+      "example": "ふ / フ"
+    },
+    {
+      "char": "フ",
+      "name": "katakana fu",
+      "hint": "Pronounced “fu”; one mora. Used for loanwords and foreign names.",
+      "example": "ふ / フ"
+    },
+    {
+      "char": "へ",
+      "name": "hiragana he",
+      "hint": "Pronounced “he”; one mora. Used for native words and grammar.",
+      "example": "へ / ヘ"
+    },
+    {
+      "char": "ヘ",
+      "name": "katakana he",
+      "hint": "Pronounced “he”; one mora. Used for loanwords and foreign names.",
+      "example": "へ / ヘ"
+    },
+    {
+      "char": "ほ",
+      "name": "hiragana ho",
+      "hint": "Pronounced “ho”; one mora. Used for native words and grammar.",
+      "example": "ほ / ホ"
+    },
+    {
+      "char": "ホ",
+      "name": "katakana ho",
+      "hint": "Pronounced “ho”; one mora. Used for loanwords and foreign names.",
+      "example": "ほ / ホ"
+    },
+    {
+      "char": "ま",
+      "name": "hiragana ma",
+      "hint": "Pronounced “ma”; one mora. Used for native words and grammar.",
+      "example": "ま / マ"
+    },
+    {
+      "char": "マ",
+      "name": "katakana ma",
+      "hint": "Pronounced “ma”; one mora. Used for loanwords and foreign names.",
+      "example": "ま / マ"
+    },
+    {
+      "char": "み",
+      "name": "hiragana mi",
+      "hint": "Pronounced “mi”; one mora. Used for native words and grammar.",
+      "example": "み / ミ"
+    },
+    {
+      "char": "ミ",
+      "name": "katakana mi",
+      "hint": "Pronounced “mi”; one mora. Used for loanwords and foreign names.",
+      "example": "み / ミ"
+    },
+    {
+      "char": "む",
+      "name": "hiragana mu",
+      "hint": "Pronounced “mu”; one mora. Used for native words and grammar.",
+      "example": "む / ム"
+    },
+    {
+      "char": "ム",
+      "name": "katakana mu",
+      "hint": "Pronounced “mu”; one mora. Used for loanwords and foreign names.",
+      "example": "む / ム"
+    },
+    {
+      "char": "め",
+      "name": "hiragana me",
+      "hint": "Pronounced “me”; one mora. Used for native words and grammar.",
+      "example": "め / メ"
+    },
+    {
+      "char": "メ",
+      "name": "katakana me",
+      "hint": "Pronounced “me”; one mora. Used for loanwords and foreign names.",
+      "example": "め / メ"
+    },
+    {
+      "char": "も",
+      "name": "hiragana mo",
+      "hint": "Pronounced “mo”; one mora. Used for native words and grammar.",
+      "example": "も / モ"
+    },
+    {
+      "char": "モ",
+      "name": "katakana mo",
+      "hint": "Pronounced “mo”; one mora. Used for loanwords and foreign names.",
+      "example": "も / モ"
+    },
+    {
+      "char": "や",
+      "name": "hiragana ya",
+      "hint": "Pronounced “ya”; one mora. Used for native words and grammar.",
+      "example": "や / ヤ"
+    },
+    {
+      "char": "ヤ",
+      "name": "katakana ya",
+      "hint": "Pronounced “ya”; one mora. Used for loanwords and foreign names.",
+      "example": "や / ヤ"
+    },
+    {
+      "char": "ゆ",
+      "name": "hiragana yu",
+      "hint": "Pronounced “yu”; one mora. Used for native words and grammar.",
+      "example": "ゆ / ユ"
+    },
+    {
+      "char": "ユ",
+      "name": "katakana yu",
+      "hint": "Pronounced “yu”; one mora. Used for loanwords and foreign names.",
+      "example": "ゆ / ユ"
+    },
+    {
+      "char": "よ",
+      "name": "hiragana yo",
+      "hint": "Pronounced “yo”; one mora. Used for native words and grammar.",
+      "example": "よ / ヨ"
+    },
+    {
+      "char": "ヨ",
+      "name": "katakana yo",
+      "hint": "Pronounced “yo”; one mora. Used for loanwords and foreign names.",
+      "example": "よ / ヨ"
+    },
+    {
+      "char": "ら",
+      "name": "hiragana ra",
+      "hint": "Pronounced “ra”; one mora. Used for native words and grammar.",
+      "example": "ら / ラ"
+    },
+    {
+      "char": "ラ",
+      "name": "katakana ra",
+      "hint": "Pronounced “ra”; one mora. Used for loanwords and foreign names.",
+      "example": "ら / ラ"
+    },
+    {
+      "char": "り",
+      "name": "hiragana ri",
+      "hint": "Pronounced “ri”; one mora. Used for native words and grammar.",
+      "example": "り / リ"
+    },
+    {
+      "char": "リ",
+      "name": "katakana ri",
+      "hint": "Pronounced “ri”; one mora. Used for loanwords and foreign names.",
+      "example": "り / リ"
+    },
+    {
+      "char": "る",
+      "name": "hiragana ru",
+      "hint": "Pronounced “ru”; one mora. Used for native words and grammar.",
+      "example": "る / ル"
+    },
+    {
+      "char": "ル",
+      "name": "katakana ru",
+      "hint": "Pronounced “ru”; one mora. Used for loanwords and foreign names.",
+      "example": "る / ル"
+    },
+    {
+      "char": "れ",
+      "name": "hiragana re",
+      "hint": "Pronounced “re”; one mora. Used for native words and grammar.",
+      "example": "れ / レ"
+    },
+    {
+      "char": "レ",
+      "name": "katakana re",
+      "hint": "Pronounced “re”; one mora. Used for loanwords and foreign names.",
+      "example": "れ / レ"
+    },
+    {
+      "char": "ろ",
+      "name": "hiragana ro",
+      "hint": "Pronounced “ro”; one mora. Used for native words and grammar.",
+      "example": "ろ / ロ"
+    },
+    {
+      "char": "ロ",
+      "name": "katakana ro",
+      "hint": "Pronounced “ro”; one mora. Used for loanwords and foreign names.",
+      "example": "ろ / ロ"
+    },
+    {
+      "char": "わ",
+      "name": "hiragana wa",
+      "hint": "Pronounced “wa”; one mora. Used for native words and grammar.",
+      "example": "わ / ワ"
+    },
+    {
+      "char": "ワ",
+      "name": "katakana wa",
+      "hint": "Pronounced “wa”; one mora. Used for loanwords and foreign names.",
+      "example": "わ / ワ"
+    },
+    {
+      "char": "を",
+      "name": "hiragana o (particle: wo)",
+      "hint": "Pronounced “o (particle: wo)”; one mora. Used for native words and grammar.",
+      "example": "を / ヲ"
+    },
+    {
+      "char": "ヲ",
+      "name": "katakana o (particle: wo)",
+      "hint": "Pronounced “o (particle: wo)”; one mora. Used for loanwords and foreign names.",
+      "example": "を / ヲ"
+    },
+    {
+      "char": "ん",
+      "name": "hiragana n",
+      "hint": "Pronounced “n”; one mora. Used for native words and grammar.",
+      "example": "ん / ン"
+    },
+    {
+      "char": "ン",
+      "name": "katakana n",
+      "hint": "Pronounced “n”; one mora. Used for loanwords and foreign names.",
+      "example": "ん / ン"
+    }
+  ],
+  "pronunciationTips": [
+    {
+      "text": "Hiragana",
+      "en": "Hiragana is used for native words and grammatical endings.",
+      "example": "ありがとう"
+    },
+    {
+      "text": "Katakana",
+      "en": "Katakana is commonly used for loanwords, foreign names, and emphasis.",
+      "example": "コーヒー"
+    },
+    {
+      "text": "Kanji",
+      "en": "Kanji carry meaning and often have more than one reading depending on the word.",
+      "example": "山 やま / 火山 かざん"
+    },
+    {
+      "text": "Long vowels",
+      "en": "A long vowel can change a word; listen for the full length.",
+      "example": "おばさん / おばあさん"
+    },
+    {
+      "text": "Small っ",
+      "en": "A small っ marks a short pause or doubled consonant.",
+      "example": "きって"
+    },
+    {
+      "text": "Mora timing",
+      "en": "Japanese rhythm is counted in even mora units rather than English-style stress.",
+      "example": "に・ほ・ん"
+    },
+    {
+      "text": "Particles",
+      "en": "Particles follow the word they mark; は is written ha but pronounced wa as a topic marker.",
+      "example": "私は学生です。"
+    },
+    {
+      "text": "Polite style",
+      "en": "です and ます are useful polite endings for first conversations.",
+      "example": "行きます · 学生です"
+    },
+    {
+      "text": "Word order",
+      "en": "The main verb usually appears at the end of the sentence.",
+      "example": "水を飲みます。"
+    },
+    {
+      "text": "Romanization",
+      "en": "Romaji helps at first, but practise recognising kana directly.",
+      "example": "ありがとう arigatou"
+    }
+  ],
+  "categories": [
+    {
+      "id": "greetings",
+      "title": "Greetings & introductions",
+      "words": [
+        {
+          "text": "こんにちは",
+          "en": "hello / good afternoon",
+          "pronunciation": "konnichiwa",
+          "example": "こんにちは。",
+          "register": "neutral"
+        },
+        {
+          "text": "おはようございます",
+          "en": "good morning (polite)",
+          "pronunciation": "ohayou gozaimasu",
+          "example": "おはようございます。",
+          "register": "neutral"
+        },
+        {
+          "text": "こんばんは",
+          "en": "good evening",
+          "pronunciation": "konbanwa",
+          "example": "こんばんは。",
+          "register": "neutral"
+        },
+        {
+          "text": "さようなら",
+          "en": "goodbye",
+          "pronunciation": "sayounara",
+          "example": "さようなら。",
+          "register": "neutral"
+        },
+        {
+          "text": "またね",
+          "en": "see you (casual)",
+          "pronunciation": "mata ne",
+          "example": "またね。",
+          "register": "neutral"
+        },
+        {
+          "text": "ありがとうございます",
+          "en": "thank you (polite)",
+          "pronunciation": "arigatou gozaimasu",
+          "example": "ありがとうございます。",
+          "register": "neutral"
+        },
+        {
+          "text": "ありがとう",
+          "en": "thanks (casual)",
+          "pronunciation": "arigatou",
+          "example": "ありがとう。",
+          "register": "neutral"
+        },
+        {
+          "text": "すみません",
+          "en": "excuse me / sorry",
+          "pronunciation": "sumimasen",
+          "example": "すみません。",
+          "register": "neutral"
+        },
+        {
+          "text": "ごめんなさい",
+          "en": "I’m sorry",
+          "pronunciation": "gomen nasai",
+          "example": "ごめんなさい。",
+          "register": "neutral"
+        },
+        {
+          "text": "はじめまして",
+          "en": "nice to meet you",
+          "pronunciation": "hajimemashite",
+          "example": "はじめまして。",
+          "register": "neutral"
+        },
+        {
+          "text": "お元気ですか",
+          "en": "How are you?",
+          "pronunciation": "ogenki desu ka",
+          "example": "お元気ですか。",
+          "register": "neutral"
+        },
+        {
+          "text": "お願いします",
+          "en": "please / I request it",
+          "pronunciation": "onegaishimasu",
+          "example": "これをお願いします。",
+          "register": "neutral"
+        }
+      ]
+    },
+    {
+      "id": "food",
+      "title": "Food & cafés",
+      "words": [
+        {
+          "text": "ご飯",
+          "en": "cooked rice / meal",
+          "pronunciation": "gohan",
+          "example": "私はご飯が好きです。",
+          "register": "neutral"
+        },
+        {
+          "text": "水",
+          "en": "water",
+          "pronunciation": "mizu",
+          "example": "私は水が好きです。",
+          "register": "neutral"
+        },
+        {
+          "text": "コーヒー",
+          "en": "coffee",
+          "pronunciation": "koohii",
+          "example": "私はコーヒーが好きです。",
+          "register": "neutral"
+        },
+        {
+          "text": "お茶",
+          "en": "tea",
+          "pronunciation": "ocha",
+          "example": "私はお茶が好きです。",
+          "register": "neutral"
+        },
+        {
+          "text": "パン",
+          "en": "bread",
+          "pronunciation": "pan",
+          "example": "私はパンが好きです。",
+          "register": "neutral"
+        },
+        {
+          "text": "魚",
+          "en": "fish",
+          "pronunciation": "sakana",
+          "example": "私は魚が好きです。",
+          "register": "neutral"
+        },
+        {
+          "text": "肉",
+          "en": "meat",
+          "pronunciation": "niku",
+          "example": "私は肉が好きです。",
+          "register": "neutral"
+        },
+        {
+          "text": "野菜",
+          "en": "vegetables",
+          "pronunciation": "yasai",
+          "example": "私は野菜が好きです。",
+          "register": "neutral"
+        },
+        {
+          "text": "果物",
+          "en": "fruit",
+          "pronunciation": "kudamono",
+          "example": "私は果物が好きです。",
+          "register": "neutral"
+        },
+        {
+          "text": "メニュー",
+          "en": "menu",
+          "pronunciation": "menyuu",
+          "example": "私はメニューが好きです。",
+          "register": "neutral"
+        },
+        {
+          "text": "牛乳",
+          "en": "milk",
+          "pronunciation": "gyuunyuu",
+          "example": "牛乳を一つ買いました。",
+          "register": "neutral"
+        },
+        {
+          "text": "卵",
+          "en": "egg",
+          "pronunciation": "tamago",
+          "example": "卵を二つください。",
+          "register": "neutral"
+        }
+      ]
+    },
+    {
+      "id": "travel",
+      "title": "Travel & directions",
+      "words": [
+        {
+          "text": "旅行",
+          "en": "trip / travel",
+          "pronunciation": "ryokou",
+          "example": "日本へ旅行します。",
+          "register": "neutral"
+        },
+        {
+          "text": "切符",
+          "en": "ticket",
+          "pronunciation": "kippu",
+          "example": "切符を買いました。",
+          "register": "neutral"
+        },
+        {
+          "text": "パスポート",
+          "en": "passport",
+          "pronunciation": "pasupooto",
+          "example": "パスポートを見せてください。",
+          "register": "neutral"
+        },
+        {
+          "text": "荷物",
+          "en": "luggage",
+          "pronunciation": "nimotsu",
+          "example": "荷物を預けます。",
+          "register": "neutral"
+        },
+        {
+          "text": "ホテル",
+          "en": "hotel",
+          "pronunciation": "hoteru",
+          "example": "ホテルを予約しました。",
+          "register": "neutral"
+        },
+        {
+          "text": "予約",
+          "en": "reservation",
+          "pronunciation": "yoyaku",
+          "example": "予約があります。",
+          "register": "neutral"
+        },
+        {
+          "text": "空港",
+          "en": "airport",
+          "pronunciation": "kuukou",
+          "example": "空港へ行きます。",
+          "register": "neutral"
+        },
+        {
+          "text": "駅",
+          "en": "station",
+          "pronunciation": "eki",
+          "example": "駅はどこですか。",
+          "register": "neutral"
+        },
+        {
+          "text": "住所",
+          "en": "address",
+          "pronunciation": "juusho",
+          "example": "住所を書いてください。",
+          "register": "neutral"
+        },
+        {
+          "text": "観光客",
+          "en": "tourist",
+          "pronunciation": "kankoukyaku",
+          "example": "観光客が多いです。",
+          "register": "neutral"
+        },
+        {
+          "text": "地図",
+          "en": "map",
+          "pronunciation": "chizu",
+          "example": "地図を見て道を探します。",
+          "register": "neutral"
+        },
+        {
+          "text": "出口",
+          "en": "exit",
+          "pronunciation": "deguchi",
+          "example": "出口はどこですか。",
+          "register": "neutral"
+        }
+      ]
+    },
+    {
+      "id": "daily_verbs",
+      "title": "Everyday verbs",
+      "words": [
+        {
+          "text": "行く",
+          "en": "to go",
+          "pronunciation": "iku",
+          "example": "毎朝、学校へ行きます。",
+          "register": "neutral"
+        },
+        {
+          "text": "来る",
+          "en": "to come",
+          "pronunciation": "kuru",
+          "example": "友達が家に来ます。",
+          "register": "neutral"
+        },
+        {
+          "text": "食べる",
+          "en": "to eat",
+          "pronunciation": "taberu",
+          "example": "朝ご飯を食べます。",
+          "register": "neutral"
+        },
+        {
+          "text": "飲む",
+          "en": "to drink",
+          "pronunciation": "nomu",
+          "example": "水を飲みます。",
+          "register": "neutral"
+        },
+        {
+          "text": "見る",
+          "en": "to see / watch",
+          "pronunciation": "miru",
+          "example": "映画を見ます。",
+          "register": "neutral"
+        },
+        {
+          "text": "聞く",
+          "en": "to listen / hear",
+          "pronunciation": "kiku",
+          "example": "音楽を聞きます。",
+          "register": "neutral"
+        },
+        {
+          "text": "話す",
+          "en": "to speak",
+          "pronunciation": "hanasu",
+          "example": "日本語を話します。",
+          "register": "neutral"
+        },
+        {
+          "text": "読む",
+          "en": "to read",
+          "pronunciation": "yomu",
+          "example": "本を読みます。",
+          "register": "neutral"
+        },
+        {
+          "text": "書く",
+          "en": "to write",
+          "pronunciation": "kaku",
+          "example": "名前を書きます。",
+          "register": "neutral"
+        },
+        {
+          "text": "買う",
+          "en": "to buy",
+          "pronunciation": "kau",
+          "example": "駅で切符を買います。",
+          "register": "neutral"
+        },
+        {
+          "text": "待つ",
+          "en": "to wait",
+          "pronunciation": "matsu",
+          "example": "友達を駅で待ちます。",
+          "register": "neutral"
+        },
+        {
+          "text": "学ぶ",
+          "en": "to learn",
+          "pronunciation": "manabu",
+          "example": "日本語を学んでいます。",
+          "register": "neutral"
+        }
+      ]
+    },
+    {
+      "id": "family",
+      "title": "People & family",
+      "words": [
+        {
+          "text": "友達",
+          "en": "friend",
+          "pronunciation": "tomodachi",
+          "example": "私の友達は元気です。",
+          "register": "neutral"
+        },
+        {
+          "text": "家族",
+          "en": "family",
+          "pronunciation": "kazoku",
+          "example": "私の家族は元気です。",
+          "register": "neutral"
+        },
+        {
+          "text": "母",
+          "en": "mother (one’s own)",
+          "pronunciation": "haha",
+          "example": "私の母は元気です。",
+          "register": "neutral"
+        },
+        {
+          "text": "父",
+          "en": "father (one’s own)",
+          "pronunciation": "chichi",
+          "example": "私の父は元気です。",
+          "register": "neutral"
+        },
+        {
+          "text": "お母さん",
+          "en": "mother (polite / someone else’s)",
+          "pronunciation": "okaasan",
+          "example": "私のお母さんは元気です。",
+          "register": "neutral"
+        },
+        {
+          "text": "お父さん",
+          "en": "father (polite / someone else’s)",
+          "pronunciation": "otousan",
+          "example": "私のお父さんは元気です。",
+          "register": "neutral"
+        },
+        {
+          "text": "兄",
+          "en": "older brother (one’s own)",
+          "pronunciation": "ani",
+          "example": "私の兄は元気です。",
+          "register": "neutral"
+        },
+        {
+          "text": "姉",
+          "en": "older sister (one’s own)",
+          "pronunciation": "ane",
+          "example": "私の姉は元気です。",
+          "register": "neutral"
+        },
+        {
+          "text": "弟",
+          "en": "younger brother (one’s own)",
+          "pronunciation": "otouto",
+          "example": "私の弟は元気です。",
+          "register": "neutral"
+        },
+        {
+          "text": "子ども",
+          "en": "child",
+          "pronunciation": "kodomo",
+          "example": "私の子どもは元気です。",
+          "register": "neutral"
+        },
+        {
+          "text": "祖母",
+          "en": "grandmother (one’s own)",
+          "pronunciation": "sobo",
+          "example": "祖母に電話をします。",
+          "register": "neutral"
+        },
+        {
+          "text": "祖父",
+          "en": "grandfather (one’s own)",
+          "pronunciation": "sofu",
+          "example": "祖父は元気です。",
+          "register": "neutral"
+        }
+      ]
+    },
+    {
+      "id": "home",
+      "title": "At home",
+      "words": [
+        {
+          "text": "居間",
+          "en": "living room",
+          "pronunciation": "ima",
+          "example": "家に居間があります。",
+          "register": "neutral"
+        },
+        {
+          "text": "部屋",
+          "en": "room",
+          "pronunciation": "heya",
+          "example": "家に部屋があります。",
+          "register": "neutral"
+        },
+        {
+          "text": "ドア",
+          "en": "door",
+          "pronunciation": "doa",
+          "example": "家にドアがあります。",
+          "register": "neutral"
+        },
+        {
+          "text": "窓",
+          "en": "window",
+          "pronunciation": "mado",
+          "example": "家に窓があります。",
+          "register": "neutral"
+        },
+        {
+          "text": "鍵",
+          "en": "key",
+          "pronunciation": "kagi",
+          "example": "家に鍵があります。",
+          "register": "neutral"
+        },
+        {
+          "text": "ベッド",
+          "en": "bed",
+          "pronunciation": "beddo",
+          "example": "家にベッドがあります。",
+          "register": "neutral"
+        },
+        {
+          "text": "椅子",
+          "en": "chair",
+          "pronunciation": "isu",
+          "example": "家に椅子があります。",
+          "register": "neutral"
+        },
+        {
+          "text": "机",
+          "en": "desk",
+          "pronunciation": "tsukue",
+          "example": "家に机があります。",
+          "register": "neutral"
+        },
+        {
+          "text": "電話",
+          "en": "telephone",
+          "pronunciation": "denwa",
+          "example": "家に電話があります。",
+          "register": "neutral"
+        },
+        {
+          "text": "鞄",
+          "en": "bag",
+          "pronunciation": "kaban",
+          "example": "家に鞄があります。",
+          "register": "neutral"
+        },
+        {
+          "text": "冷蔵庫",
+          "en": "refrigerator",
+          "pronunciation": "reizouko",
+          "example": "牛乳を冷蔵庫に入れます。",
+          "register": "neutral"
+        },
+        {
+          "text": "台所",
+          "en": "kitchen",
+          "pronunciation": "daidokoro",
+          "example": "台所で料理をします。",
+          "register": "neutral"
+        }
+      ]
+    },
+    {
+      "id": "health",
+      "title": "Body & health",
+      "words": [
+        {
+          "text": "頭",
+          "en": "head",
+          "pronunciation": "atama",
+          "example": "頭が痛いです。",
+          "register": "neutral"
+        },
+        {
+          "text": "目",
+          "en": "eye",
+          "pronunciation": "me",
+          "example": "目が痛いです。",
+          "register": "neutral"
+        },
+        {
+          "text": "耳",
+          "en": "ear",
+          "pronunciation": "mimi",
+          "example": "耳が痛いです。",
+          "register": "neutral"
+        },
+        {
+          "text": "鼻",
+          "en": "nose",
+          "pronunciation": "hana",
+          "example": "鼻が痛いです。",
+          "register": "neutral"
+        },
+        {
+          "text": "口",
+          "en": "mouth",
+          "pronunciation": "kuchi",
+          "example": "口が痛いです。",
+          "register": "neutral"
+        },
+        {
+          "text": "手",
+          "en": "hand",
+          "pronunciation": "te",
+          "example": "手が痛いです。",
+          "register": "neutral"
+        },
+        {
+          "text": "足",
+          "en": "foot / leg",
+          "pronunciation": "ashi",
+          "example": "足が痛いです。",
+          "register": "neutral"
+        },
+        {
+          "text": "お腹",
+          "en": "stomach",
+          "pronunciation": "onaka",
+          "example": "お腹が痛いです。",
+          "register": "neutral"
+        },
+        {
+          "text": "病院",
+          "en": "hospital / clinic",
+          "pronunciation": "byouin",
+          "example": "病院に行きます。",
+          "register": "neutral"
+        },
+        {
+          "text": "薬",
+          "en": "medicine",
+          "pronunciation": "kusuri",
+          "example": "この薬を飲みます。",
+          "register": "neutral"
+        },
+        {
+          "text": "首",
+          "en": "neck",
+          "pronunciation": "kubi",
+          "example": "首が痛いです。",
+          "register": "neutral"
+        },
+        {
+          "text": "歯医者",
+          "en": "dentist",
+          "pronunciation": "haisha",
+          "example": "歯医者を予約しました。",
+          "register": "neutral"
+        }
+      ]
+    },
+    {
+      "id": "town",
+      "title": "Around town",
+      "words": [
+        {
+          "text": "店",
+          "en": "shop",
+          "pronunciation": "mise",
+          "example": "近くに店があります。",
+          "register": "neutral"
+        },
+        {
+          "text": "市場",
+          "en": "market",
+          "pronunciation": "ichiba",
+          "example": "近くに市場があります。",
+          "register": "neutral"
+        },
+        {
+          "text": "銀行",
+          "en": "bank",
+          "pronunciation": "ginkou",
+          "example": "近くに銀行があります。",
+          "register": "neutral"
+        },
+        {
+          "text": "薬局",
+          "en": "pharmacy",
+          "pronunciation": "yakkyoku",
+          "example": "近くに薬局があります。",
+          "register": "neutral"
+        },
+        {
+          "text": "レストラン",
+          "en": "restaurant",
+          "pronunciation": "resutoran",
+          "example": "近くにレストランがあります。",
+          "register": "neutral"
+        },
+        {
+          "text": "喫茶店",
+          "en": "café / coffee shop",
+          "pronunciation": "kissaten",
+          "example": "近くに喫茶店があります。",
+          "register": "neutral"
+        },
+        {
+          "text": "公園",
+          "en": "park",
+          "pronunciation": "kouen",
+          "example": "近くに公園があります。",
+          "register": "neutral"
+        },
+        {
+          "text": "図書館",
+          "en": "library",
+          "pronunciation": "toshokan",
+          "example": "近くに図書館があります。",
+          "register": "neutral"
+        },
+        {
+          "text": "トイレ",
+          "en": "toilet / restroom",
+          "pronunciation": "toire",
+          "example": "近くにトイレがあります。",
+          "register": "neutral"
+        },
+        {
+          "text": "会社",
+          "en": "company / office",
+          "pronunciation": "kaisha",
+          "example": "近くに会社があります。",
+          "register": "neutral"
+        },
+        {
+          "text": "郵便局",
+          "en": "post office",
+          "pronunciation": "yuubinkyoku",
+          "example": "郵便局で手紙を出します。",
+          "register": "neutral"
+        },
+        {
+          "text": "警察署",
+          "en": "police station",
+          "pronunciation": "keisatsusho",
+          "example": "警察署は駅の近くにあります。",
+          "register": "neutral"
+        }
+      ]
+    },
+    {
+      "id": "transport",
+      "title": "Transport",
+      "words": [
+        {
+          "text": "バス",
+          "en": "bus",
+          "pronunciation": "basu",
+          "example": "毎朝、バスで学校へ行きます。",
+          "register": "neutral"
+        },
+        {
+          "text": "地下鉄",
+          "en": "subway",
+          "pronunciation": "chikatetsu",
+          "example": "毎朝、地下鉄で学校へ行きます。",
+          "register": "neutral"
+        },
+        {
+          "text": "電車",
+          "en": "train",
+          "pronunciation": "densha",
+          "example": "毎朝、電車で学校へ行きます。",
+          "register": "neutral"
+        },
+        {
+          "text": "タクシー",
+          "en": "taxi",
+          "pronunciation": "takushii",
+          "example": "毎朝、タクシーで学校へ行きます。",
+          "register": "neutral"
+        },
+        {
+          "text": "車",
+          "en": "car",
+          "pronunciation": "kuruma",
+          "example": "毎朝、車で学校へ行きます。",
+          "register": "neutral"
+        },
+        {
+          "text": "自転車",
+          "en": "bicycle",
+          "pronunciation": "jitensha",
+          "example": "毎朝、自転車で学校へ行きます。",
+          "register": "neutral"
+        },
+        {
+          "text": "飛行機",
+          "en": "airplane",
+          "pronunciation": "hikouki",
+          "example": "毎朝、飛行機で学校へ行きます。",
+          "register": "neutral"
+        },
+        {
+          "text": "船",
+          "en": "boat / ship",
+          "pronunciation": "fune",
+          "example": "毎朝、船で学校へ行きます。",
+          "register": "neutral"
+        },
+        {
+          "text": "バス停",
+          "en": "bus stop",
+          "pronunciation": "basutei",
+          "example": "毎朝、バス停で学校へ行きます。",
+          "register": "neutral"
+        },
+        {
+          "text": "徒歩",
+          "en": "walking / on foot",
+          "pronunciation": "toho",
+          "example": "毎朝、徒歩で学校へ行きます。",
+          "register": "neutral"
+        },
+        {
+          "text": "道路",
+          "en": "road",
+          "pronunciation": "douro",
+          "example": "この道路をまっすぐ進んでください。",
+          "register": "neutral"
+        },
+        {
+          "text": "料金",
+          "en": "fare / fee",
+          "pronunciation": "ryoukin",
+          "example": "バスの料金を払います。",
+          "register": "neutral"
+        }
+      ]
+    },
+    {
+      "id": "work_study",
+      "title": "Work & study",
+      "words": [
+        {
+          "text": "仕事",
+          "en": "work / job",
+          "pronunciation": "shigoto",
+          "example": "今日は仕事があります。",
+          "register": "neutral"
+        },
+        {
+          "text": "職業",
+          "en": "occupation",
+          "pronunciation": "shokugyou",
+          "example": "職業は何ですか。",
+          "register": "neutral"
+        },
+        {
+          "text": "学校",
+          "en": "school",
+          "pronunciation": "gakkou",
+          "example": "学校へ行きます。",
+          "register": "neutral"
+        },
+        {
+          "text": "学生",
+          "en": "student",
+          "pronunciation": "gakusei",
+          "example": "私は学生です。",
+          "register": "neutral"
+        },
+        {
+          "text": "先生",
+          "en": "teacher",
+          "pronunciation": "sensei",
+          "example": "先生に質問します。",
+          "register": "neutral"
+        },
+        {
+          "text": "本",
+          "en": "book",
+          "pronunciation": "hon",
+          "example": "本を読みます。",
+          "register": "neutral"
+        },
+        {
+          "text": "授業",
+          "en": "class / lesson",
+          "pronunciation": "jugyou",
+          "example": "授業が始まります。",
+          "register": "neutral"
+        },
+        {
+          "text": "試験",
+          "en": "exam",
+          "pronunciation": "shiken",
+          "example": "明日は試験です。",
+          "register": "neutral"
+        },
+        {
+          "text": "会議",
+          "en": "meeting",
+          "pronunciation": "kaigi",
+          "example": "午後に会議があります。",
+          "register": "neutral"
+        },
+        {
+          "text": "予定",
+          "en": "plan / schedule",
+          "pronunciation": "yotei",
+          "example": "予定を確認します。",
+          "register": "neutral"
+        },
+        {
+          "text": "コンピューター",
+          "en": "computer",
+          "pronunciation": "konpyuutaa",
+          "example": "コンピューターを使って仕事をします。",
+          "register": "neutral"
+        },
+        {
+          "text": "勉強",
+          "en": "study",
+          "pronunciation": "benkyou",
+          "example": "毎日日本語を勉強します。",
+          "register": "neutral"
+        }
+      ]
+    },
+    {
+      "id": "shopping",
+      "title": "Shopping & money",
+      "words": [
+        {
+          "text": "お金",
+          "en": "money",
+          "pronunciation": "okane",
+          "example": "お金が足りません。",
+          "register": "neutral"
+        },
+        {
+          "text": "値段",
+          "en": "price",
+          "pronunciation": "nedan",
+          "example": "値段を教えてください。",
+          "register": "neutral"
+        },
+        {
+          "text": "現金",
+          "en": "cash",
+          "pronunciation": "genkin",
+          "example": "現金で払います。",
+          "register": "neutral"
+        },
+        {
+          "text": "カード",
+          "en": "card",
+          "pronunciation": "kaado",
+          "example": "カードで払えますか。",
+          "register": "neutral"
+        },
+        {
+          "text": "領収書",
+          "en": "receipt",
+          "pronunciation": "ryoushuusho",
+          "example": "領収書をください。",
+          "register": "neutral"
+        },
+        {
+          "text": "割引",
+          "en": "discount",
+          "pronunciation": "waribiki",
+          "example": "割引はありますか。",
+          "register": "neutral"
+        },
+        {
+          "text": "服",
+          "en": "clothes",
+          "pronunciation": "fuku",
+          "example": "この服はいくらですか。",
+          "register": "neutral"
+        },
+        {
+          "text": "靴",
+          "en": "shoes",
+          "pronunciation": "kutsu",
+          "example": "この靴を試したいです。",
+          "register": "neutral"
+        },
+        {
+          "text": "サイズ",
+          "en": "size",
+          "pronunciation": "saizu",
+          "example": "もう少し大きいサイズはありますか。",
+          "register": "neutral"
+        },
+        {
+          "text": "商品",
+          "en": "product",
+          "pronunciation": "shouhin",
+          "example": "商品を見せてください。",
+          "register": "neutral"
+        },
+        {
+          "text": "交換",
+          "en": "exchange / replacement",
+          "pronunciation": "koukan",
+          "example": "サイズを交換できますか。",
+          "register": "neutral"
+        },
+        {
+          "text": "着る",
+          "en": "to wear (clothes)",
+          "pronunciation": "kiru",
+          "example": "今日は新しい服を着ます。",
+          "register": "neutral"
+        }
+      ]
+    },
+    {
+      "id": "weather",
+      "title": "Weather & nature",
+      "words": [
+        {
+          "text": "天気",
+          "en": "weather",
+          "pronunciation": "tenki",
+          "example": "今日は天気がいいです。",
+          "register": "neutral"
+        },
+        {
+          "text": "雨",
+          "en": "rain",
+          "pronunciation": "ame",
+          "example": "雨が降っています。",
+          "register": "neutral"
+        },
+        {
+          "text": "雪",
+          "en": "snow",
+          "pronunciation": "yuki",
+          "example": "雪が降っています。",
+          "register": "neutral"
+        },
+        {
+          "text": "風",
+          "en": "wind",
+          "pronunciation": "kaze",
+          "example": "風が強いです。",
+          "register": "neutral"
+        },
+        {
+          "text": "太陽",
+          "en": "sun",
+          "pronunciation": "taiyou",
+          "example": "太陽が出ています。",
+          "register": "neutral"
+        },
+        {
+          "text": "空",
+          "en": "sky",
+          "pronunciation": "sora",
+          "example": "空がきれいです。",
+          "register": "neutral"
+        },
+        {
+          "text": "山",
+          "en": "mountain",
+          "pronunciation": "yama",
+          "example": "山に登ります。",
+          "register": "neutral"
+        },
+        {
+          "text": "海",
+          "en": "sea",
+          "pronunciation": "umi",
+          "example": "夏に海へ行きます。",
+          "register": "neutral"
+        },
+        {
+          "text": "木",
+          "en": "tree",
+          "pronunciation": "ki",
+          "example": "庭に木があります。",
+          "register": "neutral"
+        },
+        {
+          "text": "花",
+          "en": "flower",
+          "pronunciation": "hana",
+          "example": "花が咲いています。",
+          "register": "neutral"
+        },
+        {
+          "text": "雲",
+          "en": "cloud",
+          "pronunciation": "kumo",
+          "example": "空に雲がたくさんあります。",
+          "register": "neutral"
+        },
+        {
+          "text": "暑さ",
+          "en": "heat / hot weather",
+          "pronunciation": "atsusa",
+          "example": "今年の夏は暑さが厳しいです。",
+          "register": "neutral"
+        }
+      ]
+    },
+    {
+      "id": "feelings",
+      "title": "Descriptions & feelings",
+      "words": [
+        {
+          "text": "いい",
+          "en": "good",
+          "pronunciation": "ii",
+          "example": "この店はいいです。",
+          "register": "neutral"
+        },
+        {
+          "text": "悪い",
+          "en": "bad",
+          "pronunciation": "warui",
+          "example": "今日は天気が悪いです。",
+          "register": "neutral"
+        },
+        {
+          "text": "楽しい",
+          "en": "fun / enjoyable",
+          "pronunciation": "tanoshii",
+          "example": "旅行は楽しいです。",
+          "register": "neutral"
+        },
+        {
+          "text": "つまらない",
+          "en": "boring",
+          "pronunciation": "tsumaranai",
+          "example": "この本はつまらないです。",
+          "register": "neutral"
+        },
+        {
+          "text": "嬉しい",
+          "en": "happy / glad",
+          "pronunciation": "ureshii",
+          "example": "知らせを聞いて嬉しいです。",
+          "register": "neutral"
+        },
+        {
+          "text": "悲しい",
+          "en": "sad",
+          "pronunciation": "kanashii",
+          "example": "少し悲しいです。",
+          "register": "neutral"
+        },
+        {
+          "text": "疲れた",
+          "en": "tired",
+          "pronunciation": "tsukareta",
+          "example": "今日は少し疲れました。",
+          "register": "neutral"
+        },
+        {
+          "text": "忙しい",
+          "en": "busy",
+          "pronunciation": "isogashii",
+          "example": "今週は忙しいです。",
+          "register": "neutral"
+        },
+        {
+          "text": "簡単",
+          "en": "easy / simple",
+          "pronunciation": "kantan",
+          "example": "この問題は簡単です。",
+          "register": "neutral"
+        },
+        {
+          "text": "難しい",
+          "en": "difficult",
+          "pronunciation": "muzukashii",
+          "example": "日本語は難しいです。",
+          "register": "neutral"
+        },
+        {
+          "text": "心配",
+          "en": "worry / concern",
+          "pronunciation": "shinpai",
+          "example": "試験の結果が心配です。",
+          "register": "neutral"
+        },
+        {
+          "text": "落ち着く",
+          "en": "to calm down",
+          "pronunciation": "ochitsuku",
+          "example": "深呼吸をして落ち着きます。",
+          "register": "neutral"
+        }
+      ]
+    },
+    {
+      "id": "time",
+      "title": "Time & calendar",
+      "words": [
+        {
+          "text": "今日",
+          "en": "today",
+          "pronunciation": "kyou",
+          "example": "今日は家で勉強します。",
+          "register": "neutral"
+        },
+        {
+          "text": "明日",
+          "en": "tomorrow",
+          "pronunciation": "ashita",
+          "example": "明日会いましょう。",
+          "register": "neutral"
+        },
+        {
+          "text": "昨日",
+          "en": "yesterday",
+          "pronunciation": "kinou",
+          "example": "昨日友達に会いました。",
+          "register": "neutral"
+        },
+        {
+          "text": "今",
+          "en": "now",
+          "pronunciation": "ima",
+          "example": "今、出発します。",
+          "register": "neutral"
+        },
+        {
+          "text": "後で",
+          "en": "later",
+          "pronunciation": "atode",
+          "example": "後で電話します。",
+          "register": "neutral"
+        },
+        {
+          "text": "朝",
+          "en": "morning",
+          "pronunciation": "asa",
+          "example": "朝ご飯を食べます。",
+          "register": "neutral"
+        },
+        {
+          "text": "午後",
+          "en": "afternoon",
+          "pronunciation": "gogo",
+          "example": "午後に会議があります。",
+          "register": "neutral"
+        },
+        {
+          "text": "夜",
+          "en": "night / evening",
+          "pronunciation": "yoru",
+          "example": "夜に帰ります。",
+          "register": "neutral"
+        },
+        {
+          "text": "週末",
+          "en": "weekend",
+          "pronunciation": "shuumatsu",
+          "example": "週末は休みます。",
+          "register": "neutral"
+        },
+        {
+          "text": "月曜日",
+          "en": "Monday",
+          "pronunciation": "getsuyoubi",
+          "example": "月曜日に学校へ行きます。",
+          "register": "neutral"
+        },
+        {
+          "text": "分",
+          "en": "minute",
+          "pronunciation": "fun / pun",
+          "example": "五分待ってください。",
+          "register": "neutral"
+        },
+        {
+          "text": "来月",
+          "en": "next month",
+          "pronunciation": "raigetsu",
+          "example": "来月、日本へ行きます。",
+          "register": "neutral"
+        }
+      ]
+    },
+    {
+      "id": "questions",
+      "title": "Questions & polite words",
+      "words": [
+        {
+          "text": "誰",
+          "en": "who",
+          "pronunciation": "dare",
+          "example": "誰が来ますか。",
+          "register": "neutral"
+        },
+        {
+          "text": "何",
+          "en": "what",
+          "pronunciation": "nani",
+          "example": "何を食べますか。",
+          "register": "neutral"
+        },
+        {
+          "text": "どこ",
+          "en": "where",
+          "pronunciation": "doko",
+          "example": "どこへ行きますか。",
+          "register": "neutral"
+        },
+        {
+          "text": "いつ",
+          "en": "when",
+          "pronunciation": "itsu",
+          "example": "いつ始まりますか。",
+          "register": "neutral"
+        },
+        {
+          "text": "なぜ",
+          "en": "why",
+          "pronunciation": "naze",
+          "example": "なぜ遅れましたか。",
+          "register": "neutral"
+        },
+        {
+          "text": "どう",
+          "en": "how",
+          "pronunciation": "dou",
+          "example": "どうやって行きますか。",
+          "register": "neutral"
+        },
+        {
+          "text": "いくら",
+          "en": "how much",
+          "pronunciation": "ikura",
+          "example": "これはいくらですか。",
+          "register": "neutral"
+        },
+        {
+          "text": "いくつ",
+          "en": "how many / how old",
+          "pronunciation": "ikutsu",
+          "example": "りんごはいくつありますか。",
+          "register": "neutral"
+        },
+        {
+          "text": "そして",
+          "en": "and / then",
+          "pronunciation": "soshite",
+          "example": "そして、次の駅で降ります。",
+          "register": "neutral"
+        },
+        {
+          "text": "でも",
+          "en": "but",
+          "pronunciation": "demo",
+          "example": "でも、今日は時間がありません。",
+          "register": "neutral"
+        },
+        {
+          "text": "どれ",
+          "en": "which one",
+          "pronunciation": "dore",
+          "example": "どれが好きですか。",
+          "register": "neutral"
+        },
+        {
+          "text": "何時",
+          "en": "what time",
+          "pronunciation": "nanji",
+          "example": "今、何時ですか。",
+          "register": "neutral"
+        }
+      ]
+    },
+    {
+      "id": "colors",
+      "title": "Colors",
+      "words": [
+        {
+          "text": "赤",
+          "en": "red",
+          "pronunciation": "aka",
+          "example": "私は赤が好きです。",
+          "register": "neutral"
+        },
+        {
+          "text": "青",
+          "en": "blue",
+          "pronunciation": "ao",
+          "example": "私は青が好きです。",
+          "register": "neutral"
+        },
+        {
+          "text": "黄色",
+          "en": "yellow",
+          "pronunciation": "kiiro",
+          "example": "私は黄色が好きです。",
+          "register": "neutral"
+        },
+        {
+          "text": "緑",
+          "en": "green",
+          "pronunciation": "midori",
+          "example": "私は緑が好きです。",
+          "register": "neutral"
+        },
+        {
+          "text": "黒",
+          "en": "black",
+          "pronunciation": "kuro",
+          "example": "私は黒が好きです。",
+          "register": "neutral"
+        },
+        {
+          "text": "白",
+          "en": "white",
+          "pronunciation": "shiro",
+          "example": "私は白が好きです。",
+          "register": "neutral"
+        },
+        {
+          "text": "灰色",
+          "en": "gray",
+          "pronunciation": "haiiro",
+          "example": "私は灰色が好きです。",
+          "register": "neutral"
+        },
+        {
+          "text": "ピンク",
+          "en": "pink",
+          "pronunciation": "pinku",
+          "example": "私はピンクが好きです。",
+          "register": "neutral"
+        },
+        {
+          "text": "茶色",
+          "en": "brown",
+          "pronunciation": "chairo",
+          "example": "私は茶色が好きです。",
+          "register": "neutral"
+        },
+        {
+          "text": "色",
+          "en": "color",
+          "pronunciation": "iro",
+          "example": "私は色が好きです。",
+          "register": "neutral"
+        },
+        {
+          "text": "紫",
+          "en": "purple",
+          "pronunciation": "murasaki",
+          "example": "紫の花が好きです。",
+          "register": "neutral"
+        },
+        {
+          "text": "オレンジ",
+          "en": "orange",
+          "pronunciation": "orenji",
+          "example": "オレンジ色のシャツを買いました。",
+          "register": "neutral"
+        }
+      ]
+    },
+    {
+      "id": "directions",
+      "title": "Places & directions",
+      "words": [
+        {
+          "text": "左",
+          "en": "left",
+          "pronunciation": "hidari",
+          "example": "左へ行ってください。",
+          "register": "neutral"
+        },
+        {
+          "text": "右",
+          "en": "right",
+          "pronunciation": "migi",
+          "example": "右へ行ってください。",
+          "register": "neutral"
+        },
+        {
+          "text": "前",
+          "en": "front / in front",
+          "pronunciation": "mae",
+          "example": "前へ行ってください。",
+          "register": "neutral"
+        },
+        {
+          "text": "後ろ",
+          "en": "behind / back",
+          "pronunciation": "ushiro",
+          "example": "後ろへ行ってください。",
+          "register": "neutral"
+        },
+        {
+          "text": "中",
+          "en": "inside",
+          "pronunciation": "naka",
+          "example": "中へ行ってください。",
+          "register": "neutral"
+        },
+        {
+          "text": "外",
+          "en": "outside",
+          "pronunciation": "soto",
+          "example": "外へ行ってください。",
+          "register": "neutral"
+        },
+        {
+          "text": "上",
+          "en": "above / on top",
+          "pronunciation": "ue",
+          "example": "上へ行ってください。",
+          "register": "neutral"
+        },
+        {
+          "text": "下",
+          "en": "below / underneath",
+          "pronunciation": "shita",
+          "example": "下へ行ってください。",
+          "register": "neutral"
+        },
+        {
+          "text": "近く",
+          "en": "nearby",
+          "pronunciation": "chikaku",
+          "example": "近くへ行ってください。",
+          "register": "neutral"
+        },
+        {
+          "text": "遠く",
+          "en": "far away",
+          "pronunciation": "tooku",
+          "example": "遠くへ行ってください。",
+          "register": "neutral"
+        },
+        {
+          "text": "向こう",
+          "en": "over there / the other side",
+          "pronunciation": "mukou",
+          "example": "駅は橋の向こうにあります。",
+          "register": "neutral"
+        },
+        {
+          "text": "近所",
+          "en": "neighborhood",
+          "pronunciation": "kinjo",
+          "example": "近所に新しい店ができました。",
+          "register": "neutral"
+        }
+      ]
+    },
+    {
+      "id": "communication",
+      "title": "Everyday communication",
+      "words": [
+        {
+          "text": "はい",
+          "en": "yes",
+          "pronunciation": "hai",
+          "example": "はい。",
+          "register": "neutral"
+        },
+        {
+          "text": "いいえ",
+          "en": "no",
+          "pronunciation": "iie",
+          "example": "いいえ。",
+          "register": "neutral"
+        },
+        {
+          "text": "ください",
+          "en": "please give me",
+          "pronunciation": "kudasai",
+          "example": "ください。",
+          "register": "neutral"
+        },
+        {
+          "text": "助けてください",
+          "en": "please help me",
+          "pronunciation": "tasukete kudasai",
+          "example": "助けてください。",
+          "register": "neutral"
+        },
+        {
+          "text": "分かりません",
+          "en": "I don’t understand",
+          "pronunciation": "wakarimasen",
+          "example": "分かりません。",
+          "register": "neutral"
+        },
+        {
+          "text": "分かりました",
+          "en": "I understand",
+          "pronunciation": "wakarimashita",
+          "example": "分かりました。",
+          "register": "neutral"
+        },
+        {
+          "text": "ゆっくり",
+          "en": "slowly",
+          "pronunciation": "yukkuri",
+          "example": "ゆっくり。",
+          "register": "neutral"
+        },
+        {
+          "text": "もう一度",
+          "en": "once again",
+          "pronunciation": "mou ichido",
+          "example": "もう一度。",
+          "register": "neutral"
+        },
+        {
+          "text": "日本語",
+          "en": "Japanese language",
+          "pronunciation": "nihongo",
+          "example": "日本語。",
+          "register": "neutral"
+        },
+        {
+          "text": "英語",
+          "en": "English language",
+          "pronunciation": "eigo",
+          "example": "英語。",
+          "register": "neutral"
+        },
+        {
+          "text": "どういたしまして",
+          "en": "you’re welcome",
+          "pronunciation": "dou itashimashite",
+          "example": "ありがとうございます。どういたしまして。",
+          "register": "neutral"
+        },
+        {
+          "text": "少々お待ちください",
+          "en": "please wait a moment",
+          "pronunciation": "shoushou omachi kudasai",
+          "example": "少々お待ちください。確認します。",
+          "register": "neutral"
+        }
+      ]
+    },
+    {
+      "id": "numbers",
+      "title": "Numbers 0–100",
+      "words": [
+        {
+          "text": "零",
+          "en": "zero",
+          "pronunciation": "rei",
+          "example": "数字の0は「零」と読みます。",
+          "register": "neutral"
+        },
+        {
+          "text": "一",
+          "en": "one",
+          "pronunciation": "ichi",
+          "example": "数字の1は「一」と読みます。",
+          "register": "neutral"
+        },
+        {
+          "text": "二",
+          "en": "two",
+          "pronunciation": "ni",
+          "example": "数字の2は「二」と読みます。",
+          "register": "neutral"
+        },
+        {
+          "text": "三",
+          "en": "three",
+          "pronunciation": "san",
+          "example": "数字の3は「三」と読みます。",
+          "register": "neutral"
+        },
+        {
+          "text": "四",
+          "en": "four",
+          "pronunciation": "yon",
+          "example": "数字の4は「四」と読みます。",
+          "register": "neutral"
+        },
+        {
+          "text": "五",
+          "en": "five",
+          "pronunciation": "go",
+          "example": "数字の5は「五」と読みます。",
+          "register": "neutral"
+        },
+        {
+          "text": "六",
+          "en": "six",
+          "pronunciation": "roku",
+          "example": "数字の6は「六」と読みます。",
+          "register": "neutral"
+        },
+        {
+          "text": "七",
+          "en": "seven",
+          "pronunciation": "nana",
+          "example": "数字の7は「七」と読みます。",
+          "register": "neutral"
+        },
+        {
+          "text": "八",
+          "en": "eight",
+          "pronunciation": "hachi",
+          "example": "数字の8は「八」と読みます。",
+          "register": "neutral"
+        },
+        {
+          "text": "九",
+          "en": "nine",
+          "pronunciation": "kyuu",
+          "example": "数字の9は「九」と読みます。",
+          "register": "neutral"
+        },
+        {
+          "text": "十",
+          "en": "ten",
+          "pronunciation": "juu",
+          "example": "数字の10は「十」と読みます。",
+          "register": "neutral"
+        },
+        {
+          "text": "十一",
+          "en": "eleven",
+          "pronunciation": "juuichi",
+          "example": "数字の11は「十一」と読みます。",
+          "register": "neutral"
+        },
+        {
+          "text": "十二",
+          "en": "twelve",
+          "pronunciation": "juuni",
+          "example": "数字の12は「十二」と読みます。",
+          "register": "neutral"
+        },
+        {
+          "text": "十三",
+          "en": "thirteen",
+          "pronunciation": "juusan",
+          "example": "数字の13は「十三」と読みます。",
+          "register": "neutral"
+        },
+        {
+          "text": "十四",
+          "en": "fourteen",
+          "pronunciation": "juuyon",
+          "example": "数字の14は「十四」と読みます。",
+          "register": "neutral"
+        },
+        {
+          "text": "十五",
+          "en": "fifteen",
+          "pronunciation": "juugo",
+          "example": "数字の15は「十五」と読みます。",
+          "register": "neutral"
+        },
+        {
+          "text": "十六",
+          "en": "sixteen",
+          "pronunciation": "juuroku",
+          "example": "数字の16は「十六」と読みます。",
+          "register": "neutral"
+        },
+        {
+          "text": "十七",
+          "en": "seventeen",
+          "pronunciation": "juunana",
+          "example": "数字の17は「十七」と読みます。",
+          "register": "neutral"
+        },
+        {
+          "text": "十八",
+          "en": "eighteen",
+          "pronunciation": "juuhachi",
+          "example": "数字の18は「十八」と読みます。",
+          "register": "neutral"
+        },
+        {
+          "text": "十九",
+          "en": "nineteen",
+          "pronunciation": "juukyuu",
+          "example": "数字の19は「十九」と読みます。",
+          "register": "neutral"
+        },
+        {
+          "text": "二十",
+          "en": "twenty",
+          "pronunciation": "nijuu",
+          "example": "数字の20は「二十」と読みます。",
+          "register": "neutral"
+        },
+        {
+          "text": "二十一",
+          "en": "twenty-one",
+          "pronunciation": "nijuuichi",
+          "example": "数字の21は「二十一」と読みます。",
+          "register": "neutral"
+        },
+        {
+          "text": "二十二",
+          "en": "twenty-two",
+          "pronunciation": "nijuuni",
+          "example": "数字の22は「二十二」と読みます。",
+          "register": "neutral"
+        },
+        {
+          "text": "二十三",
+          "en": "twenty-three",
+          "pronunciation": "nijuusan",
+          "example": "数字の23は「二十三」と読みます。",
+          "register": "neutral"
+        },
+        {
+          "text": "二十四",
+          "en": "twenty-four",
+          "pronunciation": "nijuuyon",
+          "example": "数字の24は「二十四」と読みます。",
+          "register": "neutral"
+        },
+        {
+          "text": "二十五",
+          "en": "twenty-five",
+          "pronunciation": "nijuugo",
+          "example": "数字の25は「二十五」と読みます。",
+          "register": "neutral"
+        },
+        {
+          "text": "二十六",
+          "en": "twenty-six",
+          "pronunciation": "nijuuroku",
+          "example": "数字の26は「二十六」と読みます。",
+          "register": "neutral"
+        },
+        {
+          "text": "二十七",
+          "en": "twenty-seven",
+          "pronunciation": "nijuunana",
+          "example": "数字の27は「二十七」と読みます。",
+          "register": "neutral"
+        },
+        {
+          "text": "二十八",
+          "en": "twenty-eight",
+          "pronunciation": "nijuuhachi",
+          "example": "数字の28は「二十八」と読みます。",
+          "register": "neutral"
+        },
+        {
+          "text": "二十九",
+          "en": "twenty-nine",
+          "pronunciation": "nijuukyuu",
+          "example": "数字の29は「二十九」と読みます。",
+          "register": "neutral"
+        },
+        {
+          "text": "三十",
+          "en": "thirty",
+          "pronunciation": "sanjuu",
+          "example": "数字の30は「三十」と読みます。",
+          "register": "neutral"
+        },
+        {
+          "text": "三十一",
+          "en": "thirty-one",
+          "pronunciation": "sanjuuichi",
+          "example": "数字の31は「三十一」と読みます。",
+          "register": "neutral"
+        },
+        {
+          "text": "三十二",
+          "en": "thirty-two",
+          "pronunciation": "sanjuuni",
+          "example": "数字の32は「三十二」と読みます。",
+          "register": "neutral"
+        },
+        {
+          "text": "三十三",
+          "en": "thirty-three",
+          "pronunciation": "sanjuusan",
+          "example": "数字の33は「三十三」と読みます。",
+          "register": "neutral"
+        },
+        {
+          "text": "三十四",
+          "en": "thirty-four",
+          "pronunciation": "sanjuuyon",
+          "example": "数字の34は「三十四」と読みます。",
+          "register": "neutral"
+        },
+        {
+          "text": "三十五",
+          "en": "thirty-five",
+          "pronunciation": "sanjuugo",
+          "example": "数字の35は「三十五」と読みます。",
+          "register": "neutral"
+        },
+        {
+          "text": "三十六",
+          "en": "thirty-six",
+          "pronunciation": "sanjuuroku",
+          "example": "数字の36は「三十六」と読みます。",
+          "register": "neutral"
+        },
+        {
+          "text": "三十七",
+          "en": "thirty-seven",
+          "pronunciation": "sanjuunana",
+          "example": "数字の37は「三十七」と読みます。",
+          "register": "neutral"
+        },
+        {
+          "text": "三十八",
+          "en": "thirty-eight",
+          "pronunciation": "sanjuuhachi",
+          "example": "数字の38は「三十八」と読みます。",
+          "register": "neutral"
+        },
+        {
+          "text": "三十九",
+          "en": "thirty-nine",
+          "pronunciation": "sanjuukyuu",
+          "example": "数字の39は「三十九」と読みます。",
+          "register": "neutral"
+        },
+        {
+          "text": "四十",
+          "en": "forty",
+          "pronunciation": "yonjuu",
+          "example": "数字の40は「四十」と読みます。",
+          "register": "neutral"
+        },
+        {
+          "text": "四十一",
+          "en": "forty-one",
+          "pronunciation": "yonjuuichi",
+          "example": "数字の41は「四十一」と読みます。",
+          "register": "neutral"
+        },
+        {
+          "text": "四十二",
+          "en": "forty-two",
+          "pronunciation": "yonjuuni",
+          "example": "数字の42は「四十二」と読みます。",
+          "register": "neutral"
+        },
+        {
+          "text": "四十三",
+          "en": "forty-three",
+          "pronunciation": "yonjuusan",
+          "example": "数字の43は「四十三」と読みます。",
+          "register": "neutral"
+        },
+        {
+          "text": "四十四",
+          "en": "forty-four",
+          "pronunciation": "yonjuuyon",
+          "example": "数字の44は「四十四」と読みます。",
+          "register": "neutral"
+        },
+        {
+          "text": "四十五",
+          "en": "forty-five",
+          "pronunciation": "yonjuugo",
+          "example": "数字の45は「四十五」と読みます。",
+          "register": "neutral"
+        },
+        {
+          "text": "四十六",
+          "en": "forty-six",
+          "pronunciation": "yonjuuroku",
+          "example": "数字の46は「四十六」と読みます。",
+          "register": "neutral"
+        },
+        {
+          "text": "四十七",
+          "en": "forty-seven",
+          "pronunciation": "yonjuunana",
+          "example": "数字の47は「四十七」と読みます。",
+          "register": "neutral"
+        },
+        {
+          "text": "四十八",
+          "en": "forty-eight",
+          "pronunciation": "yonjuuhachi",
+          "example": "数字の48は「四十八」と読みます。",
+          "register": "neutral"
+        },
+        {
+          "text": "四十九",
+          "en": "forty-nine",
+          "pronunciation": "yonjuukyuu",
+          "example": "数字の49は「四十九」と読みます。",
+          "register": "neutral"
+        },
+        {
+          "text": "五十",
+          "en": "fifty",
+          "pronunciation": "gojuu",
+          "example": "数字の50は「五十」と読みます。",
+          "register": "neutral"
+        },
+        {
+          "text": "五十一",
+          "en": "fifty-one",
+          "pronunciation": "gojuuichi",
+          "example": "数字の51は「五十一」と読みます。",
+          "register": "neutral"
+        },
+        {
+          "text": "五十二",
+          "en": "fifty-two",
+          "pronunciation": "gojuuni",
+          "example": "数字の52は「五十二」と読みます。",
+          "register": "neutral"
+        },
+        {
+          "text": "五十三",
+          "en": "fifty-three",
+          "pronunciation": "gojuusan",
+          "example": "数字の53は「五十三」と読みます。",
+          "register": "neutral"
+        },
+        {
+          "text": "五十四",
+          "en": "fifty-four",
+          "pronunciation": "gojuuyon",
+          "example": "数字の54は「五十四」と読みます。",
+          "register": "neutral"
+        },
+        {
+          "text": "五十五",
+          "en": "fifty-five",
+          "pronunciation": "gojuugo",
+          "example": "数字の55は「五十五」と読みます。",
+          "register": "neutral"
+        },
+        {
+          "text": "五十六",
+          "en": "fifty-six",
+          "pronunciation": "gojuuroku",
+          "example": "数字の56は「五十六」と読みます。",
+          "register": "neutral"
+        },
+        {
+          "text": "五十七",
+          "en": "fifty-seven",
+          "pronunciation": "gojuunana",
+          "example": "数字の57は「五十七」と読みます。",
+          "register": "neutral"
+        },
+        {
+          "text": "五十八",
+          "en": "fifty-eight",
+          "pronunciation": "gojuuhachi",
+          "example": "数字の58は「五十八」と読みます。",
+          "register": "neutral"
+        },
+        {
+          "text": "五十九",
+          "en": "fifty-nine",
+          "pronunciation": "gojuukyuu",
+          "example": "数字の59は「五十九」と読みます。",
+          "register": "neutral"
+        },
+        {
+          "text": "六十",
+          "en": "sixty",
+          "pronunciation": "rokujuu",
+          "example": "数字の60は「六十」と読みます。",
+          "register": "neutral"
+        },
+        {
+          "text": "六十一",
+          "en": "sixty-one",
+          "pronunciation": "rokujuuichi",
+          "example": "数字の61は「六十一」と読みます。",
+          "register": "neutral"
+        },
+        {
+          "text": "六十二",
+          "en": "sixty-two",
+          "pronunciation": "rokujuuni",
+          "example": "数字の62は「六十二」と読みます。",
+          "register": "neutral"
+        },
+        {
+          "text": "六十三",
+          "en": "sixty-three",
+          "pronunciation": "rokujuusan",
+          "example": "数字の63は「六十三」と読みます。",
+          "register": "neutral"
+        },
+        {
+          "text": "六十四",
+          "en": "sixty-four",
+          "pronunciation": "rokujuuyon",
+          "example": "数字の64は「六十四」と読みます。",
+          "register": "neutral"
+        },
+        {
+          "text": "六十五",
+          "en": "sixty-five",
+          "pronunciation": "rokujuugo",
+          "example": "数字の65は「六十五」と読みます。",
+          "register": "neutral"
+        },
+        {
+          "text": "六十六",
+          "en": "sixty-six",
+          "pronunciation": "rokujuuroku",
+          "example": "数字の66は「六十六」と読みます。",
+          "register": "neutral"
+        },
+        {
+          "text": "六十七",
+          "en": "sixty-seven",
+          "pronunciation": "rokujuunana",
+          "example": "数字の67は「六十七」と読みます。",
+          "register": "neutral"
+        },
+        {
+          "text": "六十八",
+          "en": "sixty-eight",
+          "pronunciation": "rokujuuhachi",
+          "example": "数字の68は「六十八」と読みます。",
+          "register": "neutral"
+        },
+        {
+          "text": "六十九",
+          "en": "sixty-nine",
+          "pronunciation": "rokujuukyuu",
+          "example": "数字の69は「六十九」と読みます。",
+          "register": "neutral"
+        },
+        {
+          "text": "七十",
+          "en": "seventy",
+          "pronunciation": "nanajuu",
+          "example": "数字の70は「七十」と読みます。",
+          "register": "neutral"
+        },
+        {
+          "text": "七十一",
+          "en": "seventy-one",
+          "pronunciation": "nanajuuichi",
+          "example": "数字の71は「七十一」と読みます。",
+          "register": "neutral"
+        },
+        {
+          "text": "七十二",
+          "en": "seventy-two",
+          "pronunciation": "nanajuuni",
+          "example": "数字の72は「七十二」と読みます。",
+          "register": "neutral"
+        },
+        {
+          "text": "七十三",
+          "en": "seventy-three",
+          "pronunciation": "nanajuusan",
+          "example": "数字の73は「七十三」と読みます。",
+          "register": "neutral"
+        },
+        {
+          "text": "七十四",
+          "en": "seventy-four",
+          "pronunciation": "nanajuuyon",
+          "example": "数字の74は「七十四」と読みます。",
+          "register": "neutral"
+        },
+        {
+          "text": "七十五",
+          "en": "seventy-five",
+          "pronunciation": "nanajuugo",
+          "example": "数字の75は「七十五」と読みます。",
+          "register": "neutral"
+        },
+        {
+          "text": "七十六",
+          "en": "seventy-six",
+          "pronunciation": "nanajuuroku",
+          "example": "数字の76は「七十六」と読みます。",
+          "register": "neutral"
+        },
+        {
+          "text": "七十七",
+          "en": "seventy-seven",
+          "pronunciation": "nanajuunana",
+          "example": "数字の77は「七十七」と読みます。",
+          "register": "neutral"
+        },
+        {
+          "text": "七十八",
+          "en": "seventy-eight",
+          "pronunciation": "nanajuuhachi",
+          "example": "数字の78は「七十八」と読みます。",
+          "register": "neutral"
+        },
+        {
+          "text": "七十九",
+          "en": "seventy-nine",
+          "pronunciation": "nanajuukyuu",
+          "example": "数字の79は「七十九」と読みます。",
+          "register": "neutral"
+        },
+        {
+          "text": "八十",
+          "en": "eighty",
+          "pronunciation": "hachijuu",
+          "example": "数字の80は「八十」と読みます。",
+          "register": "neutral"
+        },
+        {
+          "text": "八十一",
+          "en": "eighty-one",
+          "pronunciation": "hachijuuichi",
+          "example": "数字の81は「八十一」と読みます。",
+          "register": "neutral"
+        },
+        {
+          "text": "八十二",
+          "en": "eighty-two",
+          "pronunciation": "hachijuuni",
+          "example": "数字の82は「八十二」と読みます。",
+          "register": "neutral"
+        },
+        {
+          "text": "八十三",
+          "en": "eighty-three",
+          "pronunciation": "hachijuusan",
+          "example": "数字の83は「八十三」と読みます。",
+          "register": "neutral"
+        },
+        {
+          "text": "八十四",
+          "en": "eighty-four",
+          "pronunciation": "hachijuuyon",
+          "example": "数字の84は「八十四」と読みます。",
+          "register": "neutral"
+        },
+        {
+          "text": "八十五",
+          "en": "eighty-five",
+          "pronunciation": "hachijuugo",
+          "example": "数字の85は「八十五」と読みます。",
+          "register": "neutral"
+        },
+        {
+          "text": "八十六",
+          "en": "eighty-six",
+          "pronunciation": "hachijuuroku",
+          "example": "数字の86は「八十六」と読みます。",
+          "register": "neutral"
+        },
+        {
+          "text": "八十七",
+          "en": "eighty-seven",
+          "pronunciation": "hachijuunana",
+          "example": "数字の87は「八十七」と読みます。",
+          "register": "neutral"
+        },
+        {
+          "text": "八十八",
+          "en": "eighty-eight",
+          "pronunciation": "hachijuuhachi",
+          "example": "数字の88は「八十八」と読みます。",
+          "register": "neutral"
+        },
+        {
+          "text": "八十九",
+          "en": "eighty-nine",
+          "pronunciation": "hachijuukyuu",
+          "example": "数字の89は「八十九」と読みます。",
+          "register": "neutral"
+        },
+        {
+          "text": "九十",
+          "en": "ninety",
+          "pronunciation": "kyuujuu",
+          "example": "数字の90は「九十」と読みます。",
+          "register": "neutral"
+        },
+        {
+          "text": "九十一",
+          "en": "ninety-one",
+          "pronunciation": "kyuujuuichi",
+          "example": "数字の91は「九十一」と読みます。",
+          "register": "neutral"
+        },
+        {
+          "text": "九十二",
+          "en": "ninety-two",
+          "pronunciation": "kyuujuuni",
+          "example": "数字の92は「九十二」と読みます。",
+          "register": "neutral"
+        },
+        {
+          "text": "九十三",
+          "en": "ninety-three",
+          "pronunciation": "kyuujuusan",
+          "example": "数字の93は「九十三」と読みます。",
+          "register": "neutral"
+        },
+        {
+          "text": "九十四",
+          "en": "ninety-four",
+          "pronunciation": "kyuujuuyon",
+          "example": "数字の94は「九十四」と読みます。",
+          "register": "neutral"
+        },
+        {
+          "text": "九十五",
+          "en": "ninety-five",
+          "pronunciation": "kyuujuugo",
+          "example": "数字の95は「九十五」と読みます。",
+          "register": "neutral"
+        },
+        {
+          "text": "九十六",
+          "en": "ninety-six",
+          "pronunciation": "kyuujuuroku",
+          "example": "数字の96は「九十六」と読みます。",
+          "register": "neutral"
+        },
+        {
+          "text": "九十七",
+          "en": "ninety-seven",
+          "pronunciation": "kyuujuunana",
+          "example": "数字の97は「九十七」と読みます。",
+          "register": "neutral"
+        },
+        {
+          "text": "九十八",
+          "en": "ninety-eight",
+          "pronunciation": "kyuujuuhachi",
+          "example": "数字の98は「九十八」と読みます。",
+          "register": "neutral"
+        },
+        {
+          "text": "九十九",
+          "en": "ninety-nine",
+          "pronunciation": "kyuujuukyuu",
+          "example": "数字の99は「九十九」と読みます。",
+          "register": "neutral"
+        },
+        {
+          "text": "百",
+          "en": "one hundred",
+          "pronunciation": "hyaku",
+          "example": "数字の100は「百」と読みます。",
+          "register": "neutral"
+        }
+      ]
+    }
+  ],
+  "phrases": [
+    {
+      "situation": "Meeting someone",
+      "text": "私は…です。",
+      "en": "I’m …",
+      "note": "A simple polite self-introduction; insert your name before です。",
+      "register": "polite",
+      "pronunciation": "watashi wa ... desu"
+    },
+    {
+      "situation": "Meeting someone",
+      "text": "どちらから来ましたか。",
+      "en": "Where are you from?",
+      "note": "A polite question about where someone came from.",
+      "register": "polite",
+      "pronunciation": "dochira kara kimashita ka"
+    },
+    {
+      "situation": "Meeting someone",
+      "text": "はじめまして。",
+      "en": "Nice to meet you.",
+      "note": "Often used at the start of a first meeting.",
+      "register": "polite",
+      "pronunciation": "hajimemashite"
+    },
+    {
+      "situation": "Meeting someone",
+      "text": "日本語を少し話せます。",
+      "en": "I can speak a little Japanese.",
+      "note": "少し means a little; 話せます expresses ability.",
+      "register": "polite",
+      "pronunciation": "nihongo o sukoshi hanasemasu"
+    },
+    {
+      "situation": "At a café",
+      "text": "コーヒーを一つください。",
+      "en": "One coffee, please.",
+      "note": "ください makes a polite request; 一つ is a general counter.",
+      "register": "polite",
+      "pronunciation": "koohii o hitotsu kudasai"
+    },
+    {
+      "situation": "At a café",
+      "text": "メニューを見せてください。",
+      "en": "Please show me the menu.",
+      "note": "見せてください means please show me.",
+      "register": "polite",
+      "pronunciation": "menyuu o misete kudasai"
+    },
+    {
+      "situation": "At a café",
+      "text": "水をお願いします。",
+      "en": "Water, please.",
+      "note": "お願いします is a courteous request.",
+      "register": "polite",
+      "pronunciation": "mizu o onegaishimasu"
+    },
+    {
+      "situation": "At a café",
+      "text": "お会計をお願いします。",
+      "en": "The bill, please.",
+      "note": "A common way to ask to pay.",
+      "register": "polite",
+      "pronunciation": "okaikei o onegaishimasu"
+    },
+    {
+      "situation": "Getting around",
+      "text": "駅はどこですか。",
+      "en": "Where is the station?",
+      "note": "は marks the topic; どこ asks where.",
+      "register": "polite",
+      "pronunciation": "eki wa doko desu ka"
+    },
+    {
+      "situation": "Getting around",
+      "text": "この住所までお願いします。",
+      "en": "Please take me to this address.",
+      "note": "Useful in a taxi.",
+      "register": "polite",
+      "pronunciation": "kono juusho made onegaishimasu"
+    },
+    {
+      "situation": "Getting around",
+      "text": "ここからどのくらいかかりますか。",
+      "en": "How long does it take from here?",
+      "note": "どのくらい asks how long or how much.",
+      "register": "polite",
+      "pronunciation": "koko kara dono kurai kakarimasu ka"
+    },
+    {
+      "situation": "Getting around",
+      "text": "左に曲がってください。",
+      "en": "Please turn left.",
+      "note": "曲がる means to turn.",
+      "register": "polite",
+      "pronunciation": "hidari ni magatte kudasai"
+    },
+    {
+      "situation": "Shopping",
+      "text": "これはいくらですか。",
+      "en": "How much is this?",
+      "note": "A standard question when shopping.",
+      "register": "polite",
+      "pronunciation": "kore wa ikura desu ka"
+    },
+    {
+      "situation": "Shopping",
+      "text": "カードで払えますか。",
+      "en": "Can I pay by card?",
+      "note": "払えますか asks whether payment is possible.",
+      "register": "polite",
+      "pronunciation": "kaado de haraemasu ka"
+    },
+    {
+      "situation": "Shopping",
+      "text": "もう少し小さいサイズはありますか。",
+      "en": "Do you have a slightly smaller size?",
+      "note": "もう少し means a little more.",
+      "register": "polite",
+      "pronunciation": "mou sukoshi chiisai saizu wa arimasu ka"
+    },
+    {
+      "situation": "Daily conversation",
+      "text": "ゆっくり話してください。",
+      "en": "Please speak slowly.",
+      "note": "ゆっくり means slowly.",
+      "register": "polite",
+      "pronunciation": "yukkuri hanashite kudasai"
+    },
+    {
+      "situation": "Daily conversation",
+      "text": "もう一度お願いします。",
+      "en": "One more time, please.",
+      "note": "A polite request for repetition.",
+      "register": "polite",
+      "pronunciation": "mou ichido onegaishimasu"
+    },
+    {
+      "situation": "Daily conversation",
+      "text": "どういう意味ですか。",
+      "en": "What does it mean?",
+      "note": "どういう means what kind of / what do you mean by.",
+      "register": "polite",
+      "pronunciation": "dou iu imi desu ka"
+    },
+    {
+      "situation": "Daily conversation",
+      "text": "日本語を勉強しています。",
+      "en": "I’m studying Japanese.",
+      "note": "-ています describes an ongoing activity.",
+      "register": "polite",
+      "pronunciation": "nihongo o benkyou shite imasu"
+    },
+    {
+      "situation": "Daily conversation",
+      "text": "大丈夫ですか。",
+      "en": "Are you okay?",
+      "note": "A common check on someone’s wellbeing.",
+      "register": "polite",
+      "pronunciation": "daijoubu desu ka"
+    },
+    {
+      "situation": "At a restaurant",
+      "text": "辛くしないでください。",
+      "en": "Please don’t make it spicy.",
+      "note": "しないでください asks someone not to do something.",
+      "register": "polite",
+      "pronunciation": "karaku shinaide kudasai"
+    },
+    {
+      "situation": "At a restaurant",
+      "text": "肉を抜いてください。",
+      "en": "Please leave out the meat.",
+      "note": "抜く means to remove or omit.",
+      "register": "polite",
+      "pronunciation": "niku o nuite kudasai"
+    },
+    {
+      "situation": "At a restaurant",
+      "text": "おすすめは何ですか。",
+      "en": "What do you recommend?",
+      "note": "おすすめ means recommendation.",
+      "register": "polite",
+      "pronunciation": "osusume wa nan desu ka"
+    },
+    {
+      "situation": "At a restaurant",
+      "text": "いただきます。",
+      "en": "Let’s eat / I gratefully receive this food.",
+      "note": "A set expression said before eating.",
+      "register": "polite",
+      "pronunciation": "itadakimasu"
+    },
+    {
+      "situation": "At home",
+      "text": "靴を脱ぎますか。",
+      "en": "Should I take off my shoes?",
+      "note": "靴 means shoes; 脱ぐ means to take off.",
+      "register": "polite",
+      "pronunciation": "kutsu o nugimasu ka"
+    },
+    {
+      "situation": "At home",
+      "text": "トイレを使ってもいいですか。",
+      "en": "May I use the restroom?",
+      "note": "-てもいいですか asks permission.",
+      "register": "polite",
+      "pronunciation": "toire o tsukatte mo ii desu ka"
+    },
+    {
+      "situation": "At work or school",
+      "text": "何時に始まりますか。",
+      "en": "What time does it start?",
+      "note": "何時 asks what time.",
+      "register": "polite",
+      "pronunciation": "nanji ni hajimarimasu ka"
+    },
+    {
+      "situation": "At work or school",
+      "text": "分かりました。ありがとうございます。",
+      "en": "I understand. Thank you.",
+      "note": "A polite response after an explanation.",
+      "register": "polite",
+      "pronunciation": "wakarimashita arigatou gozaimasu"
+    },
+    {
+      "situation": "Emergencies",
+      "text": "助けてください！",
+      "en": "Please help me!",
+      "note": "Use in an urgent situation.",
+      "register": "polite",
+      "pronunciation": "tasukete kudasai"
+    },
+    {
+      "situation": "Emergencies",
+      "text": "病院に行きたいです。",
+      "en": "I would like to go to a hospital.",
+      "note": "-たいです expresses a wish.",
+      "register": "polite",
+      "pronunciation": "byouin ni ikitai desu"
+    }
+  ]
+}

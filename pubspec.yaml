@@ -25,8 +25,8 @@ flutter_launcher_icons:
   web:
     generate: true
     image_path: assets/icon/app-icon.png
-    background_color: '#FFFFFF'
-    theme_color: '#3C5BDE'
+    background_color: "#FFFFFF"
+    theme_color: "#3C5BDE"
   windows:
     generate: true
     image_path: assets/icon/app-icon.png
@@ -40,8 +40,10 @@ flutter:
   assets:
     - assets/icon/app-icon.png
     - assets/languages/index.json
+    - assets/languages/ielts.json
     - assets/languages/de.json
     - assets/languages/fr.json
     - assets/languages/es.json
     - assets/languages/zh.json
-    - assets/languages/ielts.json
+    - assets/languages/ko.json
+    - assets/languages/ja.json

@@ -1,0 +1,2878 @@
+{
+  "id": "ko",
+  "name": "Korean",
+  "nativeName": "한국어",
+  "base": "en",
+  "ttsLocale": "ko-KR",
+  "alphabet": [
+    {
+      "char": "ㄱ",
+      "name": "giyeok",
+      "hint": "Usually g at the start and k at the end.",
+      "example": "가 / 국"
+    },
+    {
+      "char": "ㄴ",
+      "name": "nieun",
+      "hint": "Like n.",
+      "example": "나"
+    },
+    {
+      "char": "ㄷ",
+      "name": "digeut",
+      "hint": "Usually d at the start and t at the end.",
+      "example": "다 / 곧"
+    },
+    {
+      "char": "ㄹ",
+      "name": "rieul",
+      "hint": "A light r between vowels; l at the end.",
+      "example": "라 / 달"
+    },
+    {
+      "char": "ㅁ",
+      "name": "mieum",
+      "hint": "Like m.",
+      "example": "마"
+    },
+    {
+      "char": "ㅂ",
+      "name": "bieup",
+      "hint": "Usually b at the start and p at the end.",
+      "example": "바 / 밥"
+    },
+    {
+      "char": "ㅅ",
+      "name": "siot",
+      "hint": "Like s; often sounds sh before i.",
+      "example": "사 / 시"
+    },
+    {
+      "char": "ㅇ",
+      "name": "ieung",
+      "hint": "Silent at the start; ng at the end.",
+      "example": "아 / 강"
+    },
+    {
+      "char": "ㅈ",
+      "name": "jieut",
+      "hint": "Like j at the start and t at the end.",
+      "example": "자"
+    },
+    {
+      "char": "ㅊ",
+      "name": "chieut",
+      "hint": "A strongly aspirated ch.",
+      "example": "차"
+    },
+    {
+      "char": "ㅋ",
+      "name": "kieuk",
+      "hint": "A strongly aspirated k.",
+      "example": "카"
+    },
+    {
+      "char": "ㅌ",
+      "name": "tieut",
+      "hint": "A strongly aspirated t.",
+      "example": "타"
+    },
+    {
+      "char": "ㅍ",
+      "name": "pieup",
+      "hint": "A strongly aspirated p.",
+      "example": "파"
+    },
+    {
+      "char": "ㅎ",
+      "name": "hieut",
+      "hint": "Like h.",
+      "example": "하"
+    },
+    {
+      "char": "ㄲ",
+      "name": "ssanggiyeok",
+      "hint": "Tense, unaspirated k-like sound.",
+      "example": "까"
+    },
+    {
+      "char": "ㄸ",
+      "name": "ssangdigeut",
+      "hint": "Tense, unaspirated t-like sound.",
+      "example": "따"
+    },
+    {
+      "char": "ㅃ",
+      "name": "ssangbieup",
+      "hint": "Tense, unaspirated p-like sound.",
+      "example": "빠"
+    },
+    {
+      "char": "ㅆ",
+      "name": "ssangsiot",
+      "hint": "Tense s sound.",
+      "example": "싸"
+    },
+    {
+      "char": "ㅉ",
+      "name": "ssangjieut",
+      "hint": "Tense j-like sound.",
+      "example": "짜"
+    },
+    {
+      "char": "ㅏ",
+      "name": "a",
+      "hint": "Open vowel, like ah.",
+      "example": "아"
+    },
+    {
+      "char": "ㅑ",
+      "name": "ya",
+      "hint": "Like ya.",
+      "example": "야"
+    },
+    {
+      "char": "ㅓ",
+      "name": "eo",
+      "hint": "Open-mid vowel, somewhat like uh.",
+      "example": "어"
+    },
+    {
+      "char": "ㅕ",
+      "name": "yeo",
+      "hint": "Like yeo.",
+      "example": "여"
+    },
+    {
+      "char": "ㅗ",
+      "name": "o",
+      "hint": "Rounded o.",
+      "example": "오"
+    },
+    {
+      "char": "ㅛ",
+      "name": "yo",
+      "hint": "Like yo.",
+      "example": "요"
+    },
+    {
+      "char": "ㅜ",
+      "name": "u",
+      "hint": "Like oo in food.",
+      "example": "우"
+    },
+    {
+      "char": "ㅠ",
+      "name": "yu",
+      "hint": "Like you.",
+      "example": "유"
+    },
+    {
+      "char": "ㅡ",
+      "name": "eu",
+      "hint": "Unrounded vowel; keep the lips relaxed.",
+      "example": "으"
+    },
+    {
+      "char": "ㅣ",
+      "name": "i",
+      "hint": "Like ee in see.",
+      "example": "이"
+    },
+    {
+      "char": "ㅐ",
+      "name": "ae",
+      "hint": "Like a in cat for many speakers.",
+      "example": "애"
+    },
+    {
+      "char": "ㅒ",
+      "name": "yae",
+      "hint": "Like yae.",
+      "example": "얘"
+    },
+    {
+      "char": "ㅔ",
+      "name": "e",
+      "hint": "Like e in bed for many speakers.",
+      "example": "에"
+    },
+    {
+      "char": "ㅖ",
+      "name": "ye",
+      "hint": "Like ye.",
+      "example": "예"
+    },
+    {
+      "char": "ㅘ",
+      "name": "wa",
+      "hint": "A glide from wa.",
+      "example": "와"
+    },
+    {
+      "char": "ㅙ",
+      "name": "wae",
+      "hint": "A glide like wae.",
+      "example": "왜"
+    },
+    {
+      "char": "ㅚ",
+      "name": "oe",
+      "hint": "Often pronounced close to we.",
+      "example": "외"
+    },
+    {
+      "char": "ㅝ",
+      "name": "wo",
+      "hint": "A glide like wo.",
+      "example": "워"
+    },
+    {
+      "char": "ㅞ",
+      "name": "we",
+      "hint": "A glide like we.",
+      "example": "웨"
+    },
+    {
+      "char": "ㅟ",
+      "name": "wi",
+      "hint": "A glide like wee.",
+      "example": "위"
+    },
+    {
+      "char": "ㅢ",
+      "name": "ui",
+      "hint": "A combined vowel; pronunciation varies by position.",
+      "example": "의"
+    }
+  ],
+  "pronunciationTips": [
+    {
+      "text": "Hangul blocks",
+      "en": "Each written block combines an initial consonant, vowel, and sometimes a final consonant.",
+      "example": "한 + 국 → 한국"
+    },
+    {
+      "text": "Batchim",
+      "en": "A final consonant is called batchim; several different letters share a small set of final sounds.",
+      "example": "밥 / 책 / 꽃"
+    },
+    {
+      "text": "Tense consonants",
+      "en": "ㄲ, ㄸ, ㅃ, ㅆ, and ㅉ are tense sounds; keep them distinct from aspirated consonants.",
+      "example": "ㄱ / ㅋ / ㄲ"
+    },
+    {
+      "text": "Polite style",
+      "en": "-요 endings are a useful friendly-polite default in everyday conversation.",
+      "example": "가요 · 먹어요"
+    },
+    {
+      "text": "Honorifics",
+      "en": "Use respectful forms with people you do not know well or want to address politely.",
+      "example": "있어요 → 계세요"
+    },
+    {
+      "text": "Particles",
+      "en": "Particles mark roles such as topic, subject, and object; their form changes after a final consonant.",
+      "example": "은/는 · 이/가 · 을/를"
+    },
+    {
+      "text": "Word order",
+      "en": "A common Korean sentence places the verb at the end.",
+      "example": "저는 물을 마셔요."
+    },
+    {
+      "text": "Sino-Korean numbers",
+      "en": "Sino-Korean numbers are used for dates, money, phone numbers, and minutes; native numbers occur with many counters.",
+      "example": "삼월 · 십 분 · 사과 두 개"
+    },
+    {
+      "text": "Spacing",
+      "en": "Separate most words with spaces, while particles stay attached to the word before them.",
+      "example": "학교에 가요."
+    },
+    {
+      "text": "Romanization",
+      "en": "Romanization is a guide; learn to read Hangul directly as soon as you can.",
+      "example": "서울 Seoul"
+    }
+  ],
+  "categories": [
+    {
+      "id": "greetings",
+      "title": "Greetings & introductions",
+      "words": [
+        {
+          "text": "안녕하세요",
+          "en": "hello (polite)",
+          "pronunciation": "annyeonghaseyo",
+          "example": "안녕하세요.",
+          "register": "neutral"
+        },
+        {
+          "text": "안녕",
+          "en": "hi / bye (casual)",
+          "pronunciation": "annyeong",
+          "example": "안녕.",
+          "register": "neutral"
+        },
+        {
+          "text": "좋은 아침이에요",
+          "en": "good morning",
+          "pronunciation": "joeun achimieyo",
+          "example": "좋은 아침이에요.",
+          "register": "neutral"
+        },
+        {
+          "text": "안녕히 가세요",
+          "en": "goodbye (to someone leaving)",
+          "pronunciation": "annyeonghi gaseyo",
+          "example": "안녕히 가세요.",
+          "register": "neutral"
+        },
+        {
+          "text": "안녕히 계세요",
+          "en": "goodbye (to someone staying)",
+          "pronunciation": "annyeonghi gyeseyo",
+          "example": "안녕히 계세요.",
+          "register": "neutral"
+        },
+        {
+          "text": "감사합니다",
+          "en": "thank you (formal)",
+          "pronunciation": "gamsahamnida",
+          "example": "감사합니다.",
+          "register": "neutral"
+        },
+        {
+          "text": "고마워요",
+          "en": "thank you (friendly)",
+          "pronunciation": "gomawoyo",
+          "example": "고마워요.",
+          "register": "neutral"
+        },
+        {
+          "text": "죄송합니다",
+          "en": "I’m sorry (formal)",
+          "pronunciation": "joesonghamnida",
+          "example": "죄송합니다.",
+          "register": "neutral"
+        },
+        {
+          "text": "실례합니다",
+          "en": "excuse me",
+          "pronunciation": "sillyehamnida",
+          "example": "실례합니다.",
+          "register": "neutral"
+        },
+        {
+          "text": "괜찮아요",
+          "en": "it’s okay / I’m fine",
+          "pronunciation": "gwaenchanayo",
+          "example": "괜찮아요.",
+          "register": "neutral"
+        },
+        {
+          "text": "반갑습니다",
+          "en": "nice to meet you (polite)",
+          "pronunciation": "bangapseumnida",
+          "example": "처음 뵙겠습니다. 반갑습니다.",
+          "register": "neutral"
+        },
+        {
+          "text": "다녀오세요",
+          "en": "have a good trip / see you later",
+          "pronunciation": "danyeo oseyo",
+          "example": "네, 다녀오겠습니다.",
+          "register": "neutral"
+        }
+      ]
+    },
+    {
+      "id": "food",
+      "title": "Food & cafés",
+      "words": [
+        {
+          "text": "밥",
+          "en": "cooked rice / meal",
+          "pronunciation": "bap",
+          "example": "저는 밥을 좋아해요.",
+          "register": "neutral"
+        },
+        {
+          "text": "물",
+          "en": "water",
+          "pronunciation": "mul",
+          "example": "저는 물을 좋아해요.",
+          "register": "neutral"
+        },
+        {
+          "text": "커피",
+          "en": "coffee",
+          "pronunciation": "keopi",
+          "example": "저는 커피를 좋아해요.",
+          "register": "neutral"
+        },
+        {
+          "text": "차",
+          "en": "tea",
+          "pronunciation": "cha",
+          "example": "저는 차를 좋아해요.",
+          "register": "neutral"
+        },
+        {
+          "text": "빵",
+          "en": "bread",
+          "pronunciation": "ppang",
+          "example": "저는 빵을 좋아해요.",
+          "register": "neutral"
+        },
+        {
+          "text": "김치",
+          "en": "kimchi",
+          "pronunciation": "gimchi",
+          "example": "저는 김치를 좋아해요.",
+          "register": "neutral"
+        },
+        {
+          "text": "고기",
+          "en": "meat",
+          "pronunciation": "gogi",
+          "example": "저는 고기를 좋아해요.",
+          "register": "neutral"
+        },
+        {
+          "text": "생선",
+          "en": "fish",
+          "pronunciation": "saengseon",
+          "example": "저는 생선을 좋아해요.",
+          "register": "neutral"
+        },
+        {
+          "text": "과일",
+          "en": "fruit",
+          "pronunciation": "gwail",
+          "example": "저는 과일을 좋아해요.",
+          "register": "neutral"
+        },
+        {
+          "text": "메뉴",
+          "en": "menu",
+          "pronunciation": "menyu",
+          "example": "저는 메뉴를 좋아해요.",
+          "register": "neutral"
+        },
+        {
+          "text": "우유",
+          "en": "milk",
+          "pronunciation": "uyu",
+          "example": "우유 한 잔 주세요.",
+          "register": "neutral"
+        },
+        {
+          "text": "계란",
+          "en": "egg",
+          "pronunciation": "gyeran",
+          "example": "계란을 두 개 샀어요.",
+          "register": "neutral"
+        }
+      ]
+    },
+    {
+      "id": "travel",
+      "title": "Travel & directions",
+      "words": [
+        {
+          "text": "여행",
+          "en": "trip / travel",
+          "pronunciation": "yeohaeng",
+          "example": "한국에 여행 가고 싶어요.",
+          "register": "neutral"
+        },
+        {
+          "text": "표",
+          "en": "ticket",
+          "pronunciation": "pyo",
+          "example": "표를 샀어요.",
+          "register": "neutral"
+        },
+        {
+          "text": "여권",
+          "en": "passport",
+          "pronunciation": "yeogwon",
+          "example": "여권을 보여 주세요.",
+          "register": "neutral"
+        },
+        {
+          "text": "짐",
+          "en": "luggage",
+          "pronunciation": "jim",
+          "example": "짐을 맡길게요.",
+          "register": "neutral"
+        },
+        {
+          "text": "호텔",
+          "en": "hotel",
+          "pronunciation": "hotel",
+          "example": "호텔을 예약했어요.",
+          "register": "neutral"
+        },
+        {
+          "text": "예약",
+          "en": "reservation",
+          "pronunciation": "yeyak",
+          "example": "예약이 있어요.",
+          "register": "neutral"
+        },
+        {
+          "text": "공항",
+          "en": "airport",
+          "pronunciation": "gonghang",
+          "example": "공항에 가요.",
+          "register": "neutral"
+        },
+        {
+          "text": "역",
+          "en": "station",
+          "pronunciation": "yeok",
+          "example": "역이 어디예요?",
+          "register": "neutral"
+        },
+        {
+          "text": "주소",
+          "en": "address",
+          "pronunciation": "juso",
+          "example": "주소를 써 주세요.",
+          "register": "neutral"
+        },
+        {
+          "text": "관광객",
+          "en": "tourist",
+          "pronunciation": "gwangwanggaek",
+          "example": "관광객이 많아요.",
+          "register": "neutral"
+        },
+        {
+          "text": "지도",
+          "en": "map",
+          "pronunciation": "jido",
+          "example": "지도를 보고 길을 찾아요.",
+          "register": "neutral"
+        },
+        {
+          "text": "출구",
+          "en": "exit",
+          "pronunciation": "chulgu",
+          "example": "출구가 어디예요?",
+          "register": "neutral"
+        }
+      ]
+    },
+    {
+      "id": "daily_verbs",
+      "title": "Everyday verbs",
+      "words": [
+        {
+          "text": "가다",
+          "en": "to go",
+          "pronunciation": "gada",
+          "example": "저는 매일 학교에 가요.",
+          "register": "neutral"
+        },
+        {
+          "text": "오다",
+          "en": "to come",
+          "pronunciation": "oda",
+          "example": "친구가 집에 와요.",
+          "register": "neutral"
+        },
+        {
+          "text": "먹다",
+          "en": "to eat",
+          "pronunciation": "meokda",
+          "example": "아침을 먹어요.",
+          "register": "neutral"
+        },
+        {
+          "text": "마시다",
+          "en": "to drink",
+          "pronunciation": "masida",
+          "example": "물을 마셔요.",
+          "register": "neutral"
+        },
+        {
+          "text": "보다",
+          "en": "to see / watch",
+          "pronunciation": "boda",
+          "example": "영화를 봐요.",
+          "register": "neutral"
+        },
+        {
+          "text": "듣다",
+          "en": "to listen / hear",
+          "pronunciation": "deutda",
+          "example": "음악을 들어요.",
+          "register": "neutral"
+        },
+        {
+          "text": "말하다",
+          "en": "to speak",
+          "pronunciation": "malhada",
+          "example": "한국어를 말해요.",
+          "register": "neutral"
+        },
+        {
+          "text": "읽다",
+          "en": "to read",
+          "pronunciation": "ikda",
+          "example": "책을 읽어요.",
+          "register": "neutral"
+        },
+        {
+          "text": "쓰다",
+          "en": "to write / use",
+          "pronunciation": "sseuda",
+          "example": "이름을 써요.",
+          "register": "neutral"
+        },
+        {
+          "text": "사다",
+          "en": "to buy",
+          "pronunciation": "sada",
+          "example": "표를 사요.",
+          "register": "neutral"
+        },
+        {
+          "text": "배우다",
+          "en": "to learn",
+          "pronunciation": "baeuda",
+          "example": "저는 한국어를 배워요.",
+          "register": "neutral"
+        },
+        {
+          "text": "기다리다",
+          "en": "to wait",
+          "pronunciation": "gidarida",
+          "example": "버스를 기다려요.",
+          "register": "neutral"
+        }
+      ]
+    },
+    {
+      "id": "family",
+      "title": "People & family",
+      "words": [
+        {
+          "text": "사람",
+          "en": "person",
+          "pronunciation": "saram",
+          "example": "우리 사람은 지금 집에 있어요.",
+          "register": "neutral"
+        },
+        {
+          "text": "친구",
+          "en": "friend",
+          "pronunciation": "chingu",
+          "example": "우리 친구는 지금 집에 있어요.",
+          "register": "neutral"
+        },
+        {
+          "text": "가족",
+          "en": "family",
+          "pronunciation": "gajok",
+          "example": "우리 가족은 지금 집에 있어요.",
+          "register": "neutral"
+        },
+        {
+          "text": "어머니",
+          "en": "mother",
+          "pronunciation": "eomeoni",
+          "example": "우리 어머니는 지금 집에 있어요.",
+          "register": "neutral"
+        },
+        {
+          "text": "아버지",
+          "en": "father",
+          "pronunciation": "abeoji",
+          "example": "우리 아버지는 지금 집에 있어요.",
+          "register": "neutral"
+        },
+        {
+          "text": "형",
+          "en": "older brother (said by a man)",
+          "pronunciation": "hyeong",
+          "example": "우리 형은 지금 집에 있어요.",
+          "register": "neutral"
+        },
+        {
+          "text": "누나",
+          "en": "older sister (said by a man)",
+          "pronunciation": "nuna",
+          "example": "우리 누나는 지금 집에 있어요.",
+          "register": "neutral"
+        },
+        {
+          "text": "언니",
+          "en": "older sister (said by a woman)",
+          "pronunciation": "eonni",
+          "example": "우리 언니는 지금 집에 있어요.",
+          "register": "neutral"
+        },
+        {
+          "text": "오빠",
+          "en": "older brother (said by a woman)",
+          "pronunciation": "oppa",
+          "example": "우리 오빠는 지금 집에 있어요.",
+          "register": "neutral"
+        },
+        {
+          "text": "아이",
+          "en": "child",
+          "pronunciation": "ai",
+          "example": "우리 아이는 지금 집에 있어요.",
+          "register": "neutral"
+        },
+        {
+          "text": "동생",
+          "en": "younger sibling",
+          "pronunciation": "dongsaeng",
+          "example": "동생과 같이 살아요.",
+          "register": "neutral"
+        },
+        {
+          "text": "할머니",
+          "en": "grandmother",
+          "pronunciation": "halmeoni",
+          "example": "할머니께 전화를 드려요.",
+          "register": "neutral"
+        }
+      ]
+    },
+    {
+      "id": "home",
+      "title": "At home",
+      "words": [
+        {
+          "text": "거실",
+          "en": "living room",
+          "pronunciation": "geosil",
+          "example": "집에 거실이 있어요.",
+          "register": "neutral"
+        },
+        {
+          "text": "방",
+          "en": "room",
+          "pronunciation": "bang",
+          "example": "집에 방이 있어요.",
+          "register": "neutral"
+        },
+        {
+          "text": "문",
+          "en": "door",
+          "pronunciation": "mun",
+          "example": "집에 문이 있어요.",
+          "register": "neutral"
+        },
+        {
+          "text": "창문",
+          "en": "window",
+          "pronunciation": "changmun",
+          "example": "집에 창문이 있어요.",
+          "register": "neutral"
+        },
+        {
+          "text": "열쇠",
+          "en": "key",
+          "pronunciation": "yeolsoe",
+          "example": "집에 열쇠가 있어요.",
+          "register": "neutral"
+        },
+        {
+          "text": "침대",
+          "en": "bed",
+          "pronunciation": "chimdae",
+          "example": "집에 침대가 있어요.",
+          "register": "neutral"
+        },
+        {
+          "text": "의자",
+          "en": "chair",
+          "pronunciation": "uija",
+          "example": "집에 의자가 있어요.",
+          "register": "neutral"
+        },
+        {
+          "text": "탁자",
+          "en": "table",
+          "pronunciation": "takja",
+          "example": "집에 탁자가 있어요.",
+          "register": "neutral"
+        },
+        {
+          "text": "전화기",
+          "en": "telephone",
+          "pronunciation": "jeonhwagi",
+          "example": "집에 전화기가 있어요.",
+          "register": "neutral"
+        },
+        {
+          "text": "가방",
+          "en": "bag",
+          "pronunciation": "gabang",
+          "example": "집에 가방이 있어요.",
+          "register": "neutral"
+        },
+        {
+          "text": "냉장고",
+          "en": "refrigerator",
+          "pronunciation": "naengjanggo",
+          "example": "우유를 냉장고에 넣어요.",
+          "register": "neutral"
+        },
+        {
+          "text": "부엌",
+          "en": "kitchen",
+          "pronunciation": "bueok",
+          "example": "부엌에서 저녁을 만들어요.",
+          "register": "neutral"
+        }
+      ]
+    },
+    {
+      "id": "health",
+      "title": "Body & health",
+      "words": [
+        {
+          "text": "머리",
+          "en": "head",
+          "pronunciation": "meori",
+          "example": "머리가 아파요.",
+          "register": "neutral"
+        },
+        {
+          "text": "눈",
+          "en": "eye",
+          "pronunciation": "nun",
+          "example": "눈이 아파요.",
+          "register": "neutral"
+        },
+        {
+          "text": "귀",
+          "en": "ear",
+          "pronunciation": "gwi",
+          "example": "귀가 아파요.",
+          "register": "neutral"
+        },
+        {
+          "text": "코",
+          "en": "nose",
+          "pronunciation": "ko",
+          "example": "코가 아파요.",
+          "register": "neutral"
+        },
+        {
+          "text": "입",
+          "en": "mouth",
+          "pronunciation": "ip",
+          "example": "입이 아파요.",
+          "register": "neutral"
+        },
+        {
+          "text": "손",
+          "en": "hand",
+          "pronunciation": "son",
+          "example": "손이 아파요.",
+          "register": "neutral"
+        },
+        {
+          "text": "발",
+          "en": "foot",
+          "pronunciation": "bal",
+          "example": "발이 아파요.",
+          "register": "neutral"
+        },
+        {
+          "text": "배",
+          "en": "stomach",
+          "pronunciation": "bae",
+          "example": "배가 아파요.",
+          "register": "neutral"
+        },
+        {
+          "text": "병원",
+          "en": "hospital / clinic",
+          "pronunciation": "byeongwon",
+          "example": "병원에 가야 해요.",
+          "register": "neutral"
+        },
+        {
+          "text": "약",
+          "en": "medicine",
+          "pronunciation": "yak",
+          "example": "약을 먹어야 해요.",
+          "register": "neutral"
+        },
+        {
+          "text": "목",
+          "en": "neck / throat",
+          "pronunciation": "mok",
+          "example": "목이 아파요.",
+          "register": "neutral"
+        },
+        {
+          "text": "치과",
+          "en": "dentist / dental clinic",
+          "pronunciation": "chigwa",
+          "example": "다음 주에 치과에 가요.",
+          "register": "neutral"
+        }
+      ]
+    },
+    {
+      "id": "town",
+      "title": "Around town",
+      "words": [
+        {
+          "text": "가게",
+          "en": "shop",
+          "pronunciation": "gage",
+          "example": "근처에 가게가 있어요.",
+          "register": "neutral"
+        },
+        {
+          "text": "시장",
+          "en": "market",
+          "pronunciation": "sijang",
+          "example": "근처에 시장이 있어요.",
+          "register": "neutral"
+        },
+        {
+          "text": "은행",
+          "en": "bank",
+          "pronunciation": "eunhaeng",
+          "example": "근처에 은행이 있어요.",
+          "register": "neutral"
+        },
+        {
+          "text": "약국",
+          "en": "pharmacy",
+          "pronunciation": "yakguk",
+          "example": "근처에 약국이 있어요.",
+          "register": "neutral"
+        },
+        {
+          "text": "식당",
+          "en": "restaurant",
+          "pronunciation": "sikdang",
+          "example": "근처에 식당이 있어요.",
+          "register": "neutral"
+        },
+        {
+          "text": "카페",
+          "en": "café",
+          "pronunciation": "kape",
+          "example": "근처에 카페가 있어요.",
+          "register": "neutral"
+        },
+        {
+          "text": "공원",
+          "en": "park",
+          "pronunciation": "gongwon",
+          "example": "근처에 공원이 있어요.",
+          "register": "neutral"
+        },
+        {
+          "text": "도서관",
+          "en": "library",
+          "pronunciation": "doseogwan",
+          "example": "근처에 도서관이 있어요.",
+          "register": "neutral"
+        },
+        {
+          "text": "화장실",
+          "en": "toilet / restroom",
+          "pronunciation": "hwajangsil",
+          "example": "근처에 화장실이 있어요.",
+          "register": "neutral"
+        },
+        {
+          "text": "회사",
+          "en": "company / office",
+          "pronunciation": "hoesa",
+          "example": "근처에 회사가 있어요.",
+          "register": "neutral"
+        },
+        {
+          "text": "우체국",
+          "en": "post office",
+          "pronunciation": "ucheguk",
+          "example": "우체국에서 소포를 보내요.",
+          "register": "neutral"
+        },
+        {
+          "text": "경찰서",
+          "en": "police station",
+          "pronunciation": "gyeongchalseo",
+          "example": "경찰서가 어디에 있어요?",
+          "register": "neutral"
+        }
+      ]
+    },
+    {
+      "id": "transport",
+      "title": "Transport",
+      "words": [
+        {
+          "text": "버스",
+          "en": "bus",
+          "pronunciation": "beoseu",
+          "example": "저는 매일 버스로 학교에 가요.",
+          "register": "neutral"
+        },
+        {
+          "text": "지하철",
+          "en": "subway",
+          "pronunciation": "jihacheol",
+          "example": "저는 매일 지하철으로 학교에 가요.",
+          "register": "neutral"
+        },
+        {
+          "text": "기차",
+          "en": "train",
+          "pronunciation": "gicha",
+          "example": "저는 매일 기차로 학교에 가요.",
+          "register": "neutral"
+        },
+        {
+          "text": "택시",
+          "en": "taxi",
+          "pronunciation": "taeksi",
+          "example": "저는 매일 택시로 학교에 가요.",
+          "register": "neutral"
+        },
+        {
+          "text": "자동차",
+          "en": "car",
+          "pronunciation": "jadongcha",
+          "example": "저는 매일 자동차로 학교에 가요.",
+          "register": "neutral"
+        },
+        {
+          "text": "자전거",
+          "en": "bicycle",
+          "pronunciation": "jajeongeo",
+          "example": "저는 매일 자전거로 학교에 가요.",
+          "register": "neutral"
+        },
+        {
+          "text": "비행기",
+          "en": "airplane",
+          "pronunciation": "bihaenggi",
+          "example": "저는 매일 비행기로 학교에 가요.",
+          "register": "neutral"
+        },
+        {
+          "text": "배",
+          "en": "boat / ship",
+          "pronunciation": "bae",
+          "example": "저는 매일 배로 학교에 가요.",
+          "register": "neutral"
+        },
+        {
+          "text": "정류장",
+          "en": "bus stop",
+          "pronunciation": "jeongnyujang",
+          "example": "저는 매일 정류장으로 학교에 가요.",
+          "register": "neutral"
+        },
+        {
+          "text": "교통",
+          "en": "traffic / transport",
+          "pronunciation": "gyotong",
+          "example": "저는 매일 교통으로 학교에 가요.",
+          "register": "neutral"
+        },
+        {
+          "text": "길",
+          "en": "road / way",
+          "pronunciation": "gil",
+          "example": "이 길로 쭉 가세요.",
+          "register": "neutral"
+        },
+        {
+          "text": "요금",
+          "en": "fare / fee",
+          "pronunciation": "yogeum",
+          "example": "버스 요금은 얼마예요?",
+          "register": "neutral"
+        }
+      ]
+    },
+    {
+      "id": "work_study",
+      "title": "Work & study",
+      "words": [
+        {
+          "text": "일",
+          "en": "work / task",
+          "pronunciation": "il",
+          "example": "오늘 일이 많아요.",
+          "register": "neutral"
+        },
+        {
+          "text": "직업",
+          "en": "job / occupation",
+          "pronunciation": "jigeop",
+          "example": "어떤 직업을 가지고 있어요?",
+          "register": "neutral"
+        },
+        {
+          "text": "학교",
+          "en": "school",
+          "pronunciation": "hakgyo",
+          "example": "학교에 가요.",
+          "register": "neutral"
+        },
+        {
+          "text": "학생",
+          "en": "student",
+          "pronunciation": "haksaeng",
+          "example": "저는 학생이에요.",
+          "register": "neutral"
+        },
+        {
+          "text": "선생님",
+          "en": "teacher",
+          "pronunciation": "seonsaengnim",
+          "example": "선생님께 질문해요.",
+          "register": "neutral"
+        },
+        {
+          "text": "책",
+          "en": "book",
+          "pronunciation": "chaek",
+          "example": "책을 읽어요.",
+          "register": "neutral"
+        },
+        {
+          "text": "수업",
+          "en": "class / lesson",
+          "pronunciation": "sueop",
+          "example": "수업이 시작돼요.",
+          "register": "neutral"
+        },
+        {
+          "text": "시험",
+          "en": "exam",
+          "pronunciation": "siheom",
+          "example": "내일 시험이 있어요.",
+          "register": "neutral"
+        },
+        {
+          "text": "회의",
+          "en": "meeting",
+          "pronunciation": "hoeui",
+          "example": "오후에 회의가 있어요.",
+          "register": "neutral"
+        },
+        {
+          "text": "시간표",
+          "en": "schedule",
+          "pronunciation": "siganpyo",
+          "example": "시간표를 확인해요.",
+          "register": "neutral"
+        },
+        {
+          "text": "컴퓨터",
+          "en": "computer",
+          "pronunciation": "keompyuteo",
+          "example": "컴퓨터를 켜고 일을 시작해요.",
+          "register": "neutral"
+        },
+        {
+          "text": "공부",
+          "en": "study",
+          "pronunciation": "gongbu",
+          "example": "도서관에서 한국어를 공부해요.",
+          "register": "neutral"
+        }
+      ]
+    },
+    {
+      "id": "shopping",
+      "title": "Shopping & money",
+      "words": [
+        {
+          "text": "돈",
+          "en": "money",
+          "pronunciation": "don",
+          "example": "돈이 부족해요.",
+          "register": "neutral"
+        },
+        {
+          "text": "가격",
+          "en": "price",
+          "pronunciation": "gagyeok",
+          "example": "가격을 알려 주세요.",
+          "register": "neutral"
+        },
+        {
+          "text": "현금",
+          "en": "cash",
+          "pronunciation": "hyeongeum",
+          "example": "현금으로 계산할게요.",
+          "register": "neutral"
+        },
+        {
+          "text": "카드",
+          "en": "card",
+          "pronunciation": "kadeu",
+          "example": "카드로 결제할 수 있어요?",
+          "register": "neutral"
+        },
+        {
+          "text": "영수증",
+          "en": "receipt",
+          "pronunciation": "yeongsujeung",
+          "example": "영수증 주세요.",
+          "register": "neutral"
+        },
+        {
+          "text": "할인",
+          "en": "discount",
+          "pronunciation": "harin",
+          "example": "할인 있어요?",
+          "register": "neutral"
+        },
+        {
+          "text": "옷",
+          "en": "clothes",
+          "pronunciation": "ot",
+          "example": "이 옷 얼마예요?",
+          "register": "neutral"
+        },
+        {
+          "text": "신발",
+          "en": "shoes",
+          "pronunciation": "sinbal",
+          "example": "이 신발을 신어 봐도 돼요?",
+          "register": "neutral"
+        },
+        {
+          "text": "사이즈",
+          "en": "size",
+          "pronunciation": "saijeu",
+          "example": "더 큰 사이즈 있어요?",
+          "register": "neutral"
+        },
+        {
+          "text": "상품",
+          "en": "product",
+          "pronunciation": "sangpum",
+          "example": "이 상품을 보여 주세요.",
+          "register": "neutral"
+        },
+        {
+          "text": "바꾸다",
+          "en": "to exchange / change",
+          "pronunciation": "bakkuda",
+          "example": "이 옷을 다른 사이즈로 바꾸고 싶어요.",
+          "register": "neutral"
+        },
+        {
+          "text": "입다",
+          "en": "to wear (clothes)",
+          "pronunciation": "ipda",
+          "example": "오늘 새 옷을 입어요.",
+          "register": "neutral"
+        }
+      ]
+    },
+    {
+      "id": "weather",
+      "title": "Weather & nature",
+      "words": [
+        {
+          "text": "날씨",
+          "en": "weather",
+          "pronunciation": "nalssi",
+          "example": "오늘 날씨가 좋아요.",
+          "register": "neutral"
+        },
+        {
+          "text": "비",
+          "en": "rain",
+          "pronunciation": "bi",
+          "example": "비가 와요.",
+          "register": "neutral"
+        },
+        {
+          "text": "눈",
+          "en": "snow",
+          "pronunciation": "nun",
+          "example": "눈이 와요.",
+          "register": "neutral"
+        },
+        {
+          "text": "바람",
+          "en": "wind",
+          "pronunciation": "baram",
+          "example": "바람이 불어요.",
+          "register": "neutral"
+        },
+        {
+          "text": "해",
+          "en": "sun",
+          "pronunciation": "hae",
+          "example": "해가 떴어요.",
+          "register": "neutral"
+        },
+        {
+          "text": "하늘",
+          "en": "sky",
+          "pronunciation": "haneul",
+          "example": "하늘이 맑아요.",
+          "register": "neutral"
+        },
+        {
+          "text": "산",
+          "en": "mountain",
+          "pronunciation": "san",
+          "example": "저 산이 보여요.",
+          "register": "neutral"
+        },
+        {
+          "text": "바다",
+          "en": "sea",
+          "pronunciation": "bada",
+          "example": "바다가 정말 넓어요.",
+          "register": "neutral"
+        },
+        {
+          "text": "나무",
+          "en": "tree",
+          "pronunciation": "namu",
+          "example": "나무가 많아요.",
+          "register": "neutral"
+        },
+        {
+          "text": "꽃",
+          "en": "flower",
+          "pronunciation": "kkot",
+          "example": "꽃이 예쁘게 피었어요.",
+          "register": "neutral"
+        },
+        {
+          "text": "구름",
+          "en": "cloud",
+          "pronunciation": "gureum",
+          "example": "오늘은 구름이 많아요.",
+          "register": "neutral"
+        },
+        {
+          "text": "더위",
+          "en": "heat / hot weather",
+          "pronunciation": "deowi",
+          "example": "여름 더위가 심해요.",
+          "register": "neutral"
+        }
+      ]
+    },
+    {
+      "id": "feelings",
+      "title": "Descriptions & feelings",
+      "words": [
+        {
+          "text": "좋다",
+          "en": "to be good",
+          "pronunciation": "jota",
+          "example": "오늘 기분이 좋아요.",
+          "register": "neutral"
+        },
+        {
+          "text": "나쁘다",
+          "en": "to be bad",
+          "pronunciation": "nappeuda",
+          "example": "오늘 날씨가 나빠요.",
+          "register": "neutral"
+        },
+        {
+          "text": "재미있다",
+          "en": "to be interesting / fun",
+          "pronunciation": "jaemiitda",
+          "example": "그 영화는 재미있어요.",
+          "register": "neutral"
+        },
+        {
+          "text": "재미없다",
+          "en": "to be boring",
+          "pronunciation": "jaemieopda",
+          "example": "이 책은 재미없어요.",
+          "register": "neutral"
+        },
+        {
+          "text": "행복하다",
+          "en": "to be happy",
+          "pronunciation": "haengbokhada",
+          "example": "가족과 있으면 행복해요.",
+          "register": "neutral"
+        },
+        {
+          "text": "슬프다",
+          "en": "to be sad",
+          "pronunciation": "seulpeuda",
+          "example": "그 소식을 듣고 슬퍼요.",
+          "register": "neutral"
+        },
+        {
+          "text": "피곤하다",
+          "en": "to be tired",
+          "pronunciation": "pigonhada",
+          "example": "오늘 조금 피곤해요.",
+          "register": "neutral"
+        },
+        {
+          "text": "바쁘다",
+          "en": "to be busy",
+          "pronunciation": "bappeuda",
+          "example": "이번 주는 바빠요.",
+          "register": "neutral"
+        },
+        {
+          "text": "쉽다",
+          "en": "to be easy",
+          "pronunciation": "swipda",
+          "example": "이 문제는 쉬워요.",
+          "register": "neutral"
+        },
+        {
+          "text": "어렵다",
+          "en": "to be difficult",
+          "pronunciation": "eoryeopda",
+          "example": "한국어는 어렵지만 재미있어요.",
+          "register": "neutral"
+        },
+        {
+          "text": "걱정하다",
+          "en": "to worry",
+          "pronunciation": "geokjeonghada",
+          "example": "시험 결과가 걱정돼요.",
+          "register": "neutral"
+        },
+        {
+          "text": "차분하다",
+          "en": "to be calm",
+          "pronunciation": "chabunhada",
+          "example": "그 사람은 항상 차분해요.",
+          "register": "neutral"
+        }
+      ]
+    },
+    {
+      "id": "time",
+      "title": "Time & calendar",
+      "words": [
+        {
+          "text": "오늘",
+          "en": "today",
+          "pronunciation": "oneul",
+          "example": "오늘 만나요.",
+          "register": "neutral"
+        },
+        {
+          "text": "내일",
+          "en": "tomorrow",
+          "pronunciation": "naeil",
+          "example": "내일 만나요.",
+          "register": "neutral"
+        },
+        {
+          "text": "어제",
+          "en": "yesterday",
+          "pronunciation": "eoje",
+          "example": "어제 만났어요.",
+          "register": "neutral"
+        },
+        {
+          "text": "지금",
+          "en": "now",
+          "pronunciation": "jigeum",
+          "example": "지금 출발해요.",
+          "register": "neutral"
+        },
+        {
+          "text": "나중에",
+          "en": "later",
+          "pronunciation": "najunge",
+          "example": "나중에 전화할게요.",
+          "register": "neutral"
+        },
+        {
+          "text": "아침",
+          "en": "morning",
+          "pronunciation": "achim",
+          "example": "아침에 만나요.",
+          "register": "neutral"
+        },
+        {
+          "text": "오후",
+          "en": "afternoon",
+          "pronunciation": "ohu",
+          "example": "오후에 만나요.",
+          "register": "neutral"
+        },
+        {
+          "text": "저녁",
+          "en": "evening",
+          "pronunciation": "jeonyeok",
+          "example": "저녁에 만나요.",
+          "register": "neutral"
+        },
+        {
+          "text": "주말",
+          "en": "weekend",
+          "pronunciation": "jumal",
+          "example": "주말에 만나요.",
+          "register": "neutral"
+        },
+        {
+          "text": "월요일",
+          "en": "Monday",
+          "pronunciation": "woryoil",
+          "example": "월요일에 만나요.",
+          "register": "neutral"
+        },
+        {
+          "text": "분",
+          "en": "minute",
+          "pronunciation": "bun",
+          "example": "오 분만 기다려 주세요.",
+          "register": "neutral"
+        },
+        {
+          "text": "달",
+          "en": "month",
+          "pronunciation": "dal",
+          "example": "다음 달에 다시 만나요.",
+          "register": "neutral"
+        }
+      ]
+    },
+    {
+      "id": "questions",
+      "title": "Questions & polite words",
+      "words": [
+        {
+          "text": "누구",
+          "en": "who",
+          "pronunciation": "nugu",
+          "example": "누구를 만나요?",
+          "register": "neutral"
+        },
+        {
+          "text": "무엇",
+          "en": "what",
+          "pronunciation": "mueot",
+          "example": "무엇을 먹어요?",
+          "register": "neutral"
+        },
+        {
+          "text": "어디",
+          "en": "where",
+          "pronunciation": "eodi",
+          "example": "어디에 가요?",
+          "register": "neutral"
+        },
+        {
+          "text": "언제",
+          "en": "when",
+          "pronunciation": "eonje",
+          "example": "언제 시작해요?",
+          "register": "neutral"
+        },
+        {
+          "text": "왜",
+          "en": "why",
+          "pronunciation": "wae",
+          "example": "왜 늦었어요?",
+          "register": "neutral"
+        },
+        {
+          "text": "어떻게",
+          "en": "how",
+          "pronunciation": "eotteoke",
+          "example": "어떻게 가요?",
+          "register": "neutral"
+        },
+        {
+          "text": "얼마",
+          "en": "how much",
+          "pronunciation": "eolma",
+          "example": "이거 얼마예요?",
+          "register": "neutral"
+        },
+        {
+          "text": "얼마나",
+          "en": "how many / how much",
+          "pronunciation": "eolmana",
+          "example": "얼마나 걸려요?",
+          "register": "neutral"
+        },
+        {
+          "text": "그리고",
+          "en": "and / then",
+          "pronunciation": "geurigo",
+          "example": "그리고 다음 역에서 내려요.",
+          "register": "neutral"
+        },
+        {
+          "text": "하지만",
+          "en": "but",
+          "pronunciation": "hajiman",
+          "example": "하지만 오늘은 시간이 없어요.",
+          "register": "neutral"
+        },
+        {
+          "text": "어느",
+          "en": "which",
+          "pronunciation": "eoneu",
+          "example": "어느 버스를 타야 해요?",
+          "register": "neutral"
+        },
+        {
+          "text": "몇 시",
+          "en": "what time",
+          "pronunciation": "myeot si",
+          "example": "지금 몇 시예요?",
+          "register": "neutral"
+        }
+      ]
+    },
+    {
+      "id": "colors",
+      "title": "Colors",
+      "words": [
+        {
+          "text": "빨간색",
+          "en": "red",
+          "pronunciation": "ppalgansaek",
+          "example": "저는 빨간색을 좋아해요.",
+          "register": "neutral"
+        },
+        {
+          "text": "파란색",
+          "en": "blue",
+          "pronunciation": "paransaek",
+          "example": "저는 파란색을 좋아해요.",
+          "register": "neutral"
+        },
+        {
+          "text": "노란색",
+          "en": "yellow",
+          "pronunciation": "noransaek",
+          "example": "저는 노란색을 좋아해요.",
+          "register": "neutral"
+        },
+        {
+          "text": "초록색",
+          "en": "green",
+          "pronunciation": "choroksaek",
+          "example": "저는 초록색을 좋아해요.",
+          "register": "neutral"
+        },
+        {
+          "text": "검은색",
+          "en": "black",
+          "pronunciation": "geomeunsaek",
+          "example": "저는 검은색을 좋아해요.",
+          "register": "neutral"
+        },
+        {
+          "text": "흰색",
+          "en": "white",
+          "pronunciation": "huinsaek",
+          "example": "저는 흰색을 좋아해요.",
+          "register": "neutral"
+        },
+        {
+          "text": "회색",
+          "en": "gray",
+          "pronunciation": "hoesaek",
+          "example": "저는 회색을 좋아해요.",
+          "register": "neutral"
+        },
+        {
+          "text": "분홍색",
+          "en": "pink",
+          "pronunciation": "bunhongsaek",
+          "example": "저는 분홍색을 좋아해요.",
+          "register": "neutral"
+        },
+        {
+          "text": "갈색",
+          "en": "brown",
+          "pronunciation": "galsaek",
+          "example": "저는 갈색을 좋아해요.",
+          "register": "neutral"
+        },
+        {
+          "text": "색깔",
+          "en": "color",
+          "pronunciation": "saekkkal",
+          "example": "저는 색깔을 좋아해요.",
+          "register": "neutral"
+        },
+        {
+          "text": "보라색",
+          "en": "purple",
+          "pronunciation": "borasaek",
+          "example": "보라색 꽃을 좋아해요.",
+          "register": "neutral"
+        },
+        {
+          "text": "주황색",
+          "en": "orange",
+          "pronunciation": "juhwangsaek",
+          "example": "주황색 가방을 샀어요.",
+          "register": "neutral"
+        }
+      ]
+    },
+    {
+      "id": "directions",
+      "title": "Places & directions",
+      "words": [
+        {
+          "text": "왼쪽",
+          "en": "left",
+          "pronunciation": "oenjjok",
+          "example": "왼쪽으로 가세요.",
+          "register": "neutral"
+        },
+        {
+          "text": "오른쪽",
+          "en": "right",
+          "pronunciation": "oreunjjok",
+          "example": "오른쪽으로 가세요.",
+          "register": "neutral"
+        },
+        {
+          "text": "앞",
+          "en": "front / in front",
+          "pronunciation": "ap",
+          "example": "앞으로 가세요.",
+          "register": "neutral"
+        },
+        {
+          "text": "뒤",
+          "en": "behind / back",
+          "pronunciation": "dwi",
+          "example": "뒤로 가세요.",
+          "register": "neutral"
+        },
+        {
+          "text": "안",
+          "en": "inside",
+          "pronunciation": "an",
+          "example": "안으로 들어오세요.",
+          "register": "neutral"
+        },
+        {
+          "text": "밖",
+          "en": "outside",
+          "pronunciation": " bak",
+          "example": "밖으로 나가세요.",
+          "register": "neutral"
+        },
+        {
+          "text": "위",
+          "en": "above / on top",
+          "pronunciation": "wi",
+          "example": "위로 올라가세요.",
+          "register": "neutral"
+        },
+        {
+          "text": "아래",
+          "en": "below / underneath",
+          "pronunciation": "arae",
+          "example": "아래로 내려가세요.",
+          "register": "neutral"
+        },
+        {
+          "text": "가까이",
+          "en": "nearby",
+          "pronunciation": "gakkai",
+          "example": "조금 더 가까이 오세요.",
+          "register": "neutral"
+        },
+        {
+          "text": "멀리",
+          "en": "far away",
+          "pronunciation": "meolli",
+          "example": "너무 멀리 가지 마세요.",
+          "register": "neutral"
+        },
+        {
+          "text": "건너편",
+          "en": "across the street / opposite side",
+          "pronunciation": "geonneopyeon",
+          "example": "은행은 길 건너편에 있어요.",
+          "register": "neutral"
+        },
+        {
+          "text": "근처",
+          "en": "nearby / vicinity",
+          "pronunciation": "geuncheo",
+          "example": "근처에 지하철역이 있어요.",
+          "register": "neutral"
+        }
+      ]
+    },
+    {
+      "id": "communication",
+      "title": "Everyday communication",
+      "words": [
+        {
+          "text": "네",
+          "en": "yes",
+          "pronunciation": "ne",
+          "example": "네.",
+          "register": "neutral"
+        },
+        {
+          "text": "아니요",
+          "en": "no",
+          "pronunciation": "aniyo",
+          "example": "아니요.",
+          "register": "neutral"
+        },
+        {
+          "text": "주세요",
+          "en": "please give me",
+          "pronunciation": "juseyo",
+          "example": "주세요.",
+          "register": "neutral"
+        },
+        {
+          "text": "도와주세요",
+          "en": "please help me",
+          "pronunciation": "dowajuseyo",
+          "example": "도와주세요.",
+          "register": "neutral"
+        },
+        {
+          "text": "모르겠어요",
+          "en": "I don’t know",
+          "pronunciation": "moreugesseoyo",
+          "example": "모르겠어요.",
+          "register": "neutral"
+        },
+        {
+          "text": "알겠어요",
+          "en": "I understand",
+          "pronunciation": "algesseoyo",
+          "example": "알겠어요.",
+          "register": "neutral"
+        },
+        {
+          "text": "천천히",
+          "en": "slowly",
+          "pronunciation": "cheoncheonhi",
+          "example": "천천히.",
+          "register": "neutral"
+        },
+        {
+          "text": "다시",
+          "en": "again",
+          "pronunciation": "dasi",
+          "example": "다시.",
+          "register": "neutral"
+        },
+        {
+          "text": "한국어",
+          "en": "Korean language",
+          "pronunciation": "hangugeo",
+          "example": "한국어.",
+          "register": "neutral"
+        },
+        {
+          "text": "영어",
+          "en": "English language",
+          "pronunciation": "yeongeo",
+          "example": "영어.",
+          "register": "neutral"
+        },
+        {
+          "text": "잠깐만요",
+          "en": "just a moment, please",
+          "pronunciation": "jamkkanmanyo",
+          "example": "잠깐만요, 지금 확인할게요.",
+          "register": "neutral"
+        },
+        {
+          "text": "천만에요",
+          "en": "you’re welcome",
+          "pronunciation": "cheonmaneyo",
+          "example": "도움이 되었으면 좋겠어요. 천만에요.",
+          "register": "neutral"
+        }
+      ]
+    },
+    {
+      "id": "numbers",
+      "title": "Sino-Korean numbers 0–100",
+      "words": [
+        {
+          "text": "영",
+          "en": "zero",
+          "pronunciation": "yeong",
+          "example": "숫자 0은 한국어로 영입니다.",
+          "register": "neutral"
+        },
+        {
+          "text": "일",
+          "en": "one",
+          "pronunciation": "il",
+          "example": "숫자 1은 한국어로 일입니다.",
+          "register": "neutral"
+        },
+        {
+          "text": "이",
+          "en": "two",
+          "pronunciation": "i",
+          "example": "숫자 2은 한국어로 이입니다.",
+          "register": "neutral"
+        },
+        {
+          "text": "삼",
+          "en": "three",
+          "pronunciation": "sam",
+          "example": "숫자 3은 한국어로 삼입니다.",
+          "register": "neutral"
+        },
+        {
+          "text": "사",
+          "en": "four",
+          "pronunciation": "sa",
+          "example": "숫자 4은 한국어로 사입니다.",
+          "register": "neutral"
+        },
+        {
+          "text": "오",
+          "en": "five",
+          "pronunciation": "o",
+          "example": "숫자 5은 한국어로 오입니다.",
+          "register": "neutral"
+        },
+        {
+          "text": "육",
+          "en": "six",
+          "pronunciation": "yuk",
+          "example": "숫자 6은 한국어로 육입니다.",
+          "register": "neutral"
+        },
+        {
+          "text": "칠",
+          "en": "seven",
+          "pronunciation": "chil",
+          "example": "숫자 7은 한국어로 칠입니다.",
+          "register": "neutral"
+        },
+        {
+          "text": "팔",
+          "en": "eight",
+          "pronunciation": "pal",
+          "example": "숫자 8은 한국어로 팔입니다.",
+          "register": "neutral"
+        },
+        {
+          "text": "구",
+          "en": "nine",
+          "pronunciation": "gu",
+          "example": "숫자 9은 한국어로 구입니다.",
+          "register": "neutral"
+        },
+        {
+          "text": "십",
+          "en": "ten",
+          "pronunciation": "sip",
+          "example": "숫자 10은 한국어로 십입니다.",
+          "register": "neutral"
+        },
+        {
+          "text": "십일",
+          "en": "eleven",
+          "pronunciation": "sipil",
+          "example": "숫자 11은 한국어로 십일입니다.",
+          "register": "neutral"
+        },
+        {
+          "text": "십이",
+          "en": "twelve",
+          "pronunciation": "sipi",
+          "example": "숫자 12은 한국어로 십이입니다.",
+          "register": "neutral"
+        },
+        {
+          "text": "십삼",
+          "en": "thirteen",
+          "pronunciation": "sipsam",
+          "example": "숫자 13은 한국어로 십삼입니다.",
+          "register": "neutral"
+        },
+        {
+          "text": "십사",
+          "en": "fourteen",
+          "pronunciation": "sipsa",
+          "example": "숫자 14은 한국어로 십사입니다.",
+          "register": "neutral"
+        },
+        {
+          "text": "십오",
+          "en": "fifteen",
+          "pronunciation": "sipo",
+          "example": "숫자 15은 한국어로 십오입니다.",
+          "register": "neutral"
+        },
+        {
+          "text": "십육",
+          "en": "sixteen",
+          "pronunciation": "sipyuk",
+          "example": "숫자 16은 한국어로 십육입니다.",
+          "register": "neutral"
+        },
+        {
+          "text": "십칠",
+          "en": "seventeen",
+          "pronunciation": "sipchil",
+          "example": "숫자 17은 한국어로 십칠입니다.",
+          "register": "neutral"
+        },
+        {
+          "text": "십팔",
+          "en": "eighteen",
+          "pronunciation": "sippal",
+          "example": "숫자 18은 한국어로 십팔입니다.",
+          "register": "neutral"
+        },
+        {
+          "text": "십구",
+          "en": "nineteen",
+          "pronunciation": "sipgu",
+          "example": "숫자 19은 한국어로 십구입니다.",
+          "register": "neutral"
+        },
+        {
+          "text": "이십",
+          "en": "twenty",
+          "pronunciation": "isip",
+          "example": "숫자 20은 한국어로 이십입니다.",
+          "register": "neutral"
+        },
+        {
+          "text": "이십일",
+          "en": "twenty-one",
+          "pronunciation": "isipil",
+          "example": "숫자 21은 한국어로 이십일입니다.",
+          "register": "neutral"
+        },
+        {
+          "text": "이십이",
+          "en": "twenty-two",
+          "pronunciation": "isipi",
+          "example": "숫자 22은 한국어로 이십이입니다.",
+          "register": "neutral"
+        },
+        {
+          "text": "이십삼",
+          "en": "twenty-three",
+          "pronunciation": "isipsam",
+          "example": "숫자 23은 한국어로 이십삼입니다.",
+          "register": "neutral"
+        },
+        {
+          "text": "이십사",
+          "en": "twenty-four",
+          "pronunciation": "isipsa",
+          "example": "숫자 24은 한국어로 이십사입니다.",
+          "register": "neutral"
+        },
+        {
+          "text": "이십오",
+          "en": "twenty-five",
+          "pronunciation": "isipo",
+          "example": "숫자 25은 한국어로 이십오입니다.",
+          "register": "neutral"
+        },
+        {
+          "text": "이십육",
+          "en": "twenty-six",
+          "pronunciation": "isipyuk",
+          "example": "숫자 26은 한국어로 이십육입니다.",
+          "register": "neutral"
+        },
+        {
+          "text": "이십칠",
+          "en": "twenty-seven",
+          "pronunciation": "isipchil",
+          "example": "숫자 27은 한국어로 이십칠입니다.",
+          "register": "neutral"
+        },
+        {
+          "text": "이십팔",
+          "en": "twenty-eight",
+          "pronunciation": "isippal",
+          "example": "숫자 28은 한국어로 이십팔입니다.",
+          "register": "neutral"
+        },
+        {
+          "text": "이십구",
+          "en": "twenty-nine",
+          "pronunciation": "isipgu",
+          "example": "숫자 29은 한국어로 이십구입니다.",
+          "register": "neutral"
+        },
+        {
+          "text": "삼십",
+          "en": "thirty",
+          "pronunciation": "samsip",
+          "example": "숫자 30은 한국어로 삼십입니다.",
+          "register": "neutral"
+        },
+        {
+          "text": "삼십일",
+          "en": "thirty-one",
+          "pronunciation": "samsipil",
+          "example": "숫자 31은 한국어로 삼십일입니다.",
+          "register": "neutral"
+        },
+        {
+          "text": "삼십이",
+          "en": "thirty-two",
+          "pronunciation": "samsipi",
+          "example": "숫자 32은 한국어로 삼십이입니다.",
+          "register": "neutral"
+        },
+        {
+          "text": "삼십삼",
+          "en": "thirty-three",
+          "pronunciation": "samsipsam",
+          "example": "숫자 33은 한국어로 삼십삼입니다.",
+          "register": "neutral"
+        },
+        {
+          "text": "삼십사",
+          "en": "thirty-four",
+          "pronunciation": "samsipsa",
+          "example": "숫자 34은 한국어로 삼십사입니다.",
+          "register": "neutral"
+        },
+        {
+          "text": "삼십오",
+          "en": "thirty-five",
+          "pronunciation": "samsipo",
+          "example": "숫자 35은 한국어로 삼십오입니다.",
+          "register": "neutral"
+        },
+        {
+          "text": "삼십육",
+          "en": "thirty-six",
+          "pronunciation": "samsipyuk",
+          "example": "숫자 36은 한국어로 삼십육입니다.",
+          "register": "neutral"
+        },
+        {
+          "text": "삼십칠",
+          "en": "thirty-seven",
+          "pronunciation": "samsipchil",
+          "example": "숫자 37은 한국어로 삼십칠입니다.",
+          "register": "neutral"
+        },
+        {
+          "text": "삼십팔",
+          "en": "thirty-eight",
+          "pronunciation": "samsippal",
+          "example": "숫자 38은 한국어로 삼십팔입니다.",
+          "register": "neutral"
+        },
+        {
+          "text": "삼십구",
+          "en": "thirty-nine",
+          "pronunciation": "samsipgu",
+          "example": "숫자 39은 한국어로 삼십구입니다.",
+          "register": "neutral"
+        },
+        {
+          "text": "사십",
+          "en": "forty",
+          "pronunciation": "sasip",
+          "example": "숫자 40은 한국어로 사십입니다.",
+          "register": "neutral"
+        },
+        {
+          "text": "사십일",
+          "en": "forty-one",
+          "pronunciation": "sasipil",
+          "example": "숫자 41은 한국어로 사십일입니다.",
+          "register": "neutral"
+        },
+        {
+          "text": "사십이",
+          "en": "forty-two",
+          "pronunciation": "sasipi",
+          "example": "숫자 42은 한국어로 사십이입니다.",
+          "register": "neutral"
+        },
+        {
+          "text": "사십삼",
+          "en": "forty-three",
+          "pronunciation": "sasipsam",
+          "example": "숫자 43은 한국어로 사십삼입니다.",
+          "register": "neutral"
+        },
+        {
+          "text": "사십사",
+          "en": "forty-four",
+          "pronunciation": "sasipsa",
+          "example": "숫자 44은 한국어로 사십사입니다.",
+          "register": "neutral"
+        },
+        {
+          "text": "사십오",
+          "en": "forty-five",
+          "pronunciation": "sasipo",
+          "example": "숫자 45은 한국어로 사십오입니다.",
+          "register": "neutral"
+        },
+        {
+          "text": "사십육",
+          "en": "forty-six",
+          "pronunciation": "sasipyuk",
+          "example": "숫자 46은 한국어로 사십육입니다.",
+          "register": "neutral"
+        },
+        {
+          "text": "사십칠",
+          "en": "forty-seven",
+          "pronunciation": "sasipchil",
+          "example": "숫자 47은 한국어로 사십칠입니다.",
+          "register": "neutral"
+        },
+        {
+          "text": "사십팔",
+          "en": "forty-eight",
+          "pronunciation": "sasippal",
+          "example": "숫자 48은 한국어로 사십팔입니다.",
+          "register": "neutral"
+        },
+        {
+          "text": "사십구",
+          "en": "forty-nine",
+          "pronunciation": "sasipgu",
+          "example": "숫자 49은 한국어로 사십구입니다.",
+          "register": "neutral"
+        },
+        {
+          "text": "오십",
+          "en": "fifty",
+          "pronunciation": "osip",
+          "example": "숫자 50은 한국어로 오십입니다.",
+          "register": "neutral"
+        },
+        {
+          "text": "오십일",
+          "en": "fifty-one",
+          "pronunciation": "osipil",
+          "example": "숫자 51은 한국어로 오십일입니다.",
+          "register": "neutral"
+        },
+        {
+          "text": "오십이",
+          "en": "fifty-two",
+          "pronunciation": "osipi",
+          "example": "숫자 52은 한국어로 오십이입니다.",
+          "register": "neutral"
+        },
+        {
+          "text": "오십삼",
+          "en": "fifty-three",
+          "pronunciation": "osipsam",
+          "example": "숫자 53은 한국어로 오십삼입니다.",
+          "register": "neutral"
+        },
+        {
+          "text": "오십사",
+          "en": "fifty-four",
+          "pronunciation": "osipsa",
+          "example": "숫자 54은 한국어로 오십사입니다.",
+          "register": "neutral"
+        },
+        {
+          "text": "오십오",
+          "en": "fifty-five",
+          "pronunciation": "osipo",
+          "example": "숫자 55은 한국어로 오십오입니다.",
+          "register": "neutral"
+        },
+        {
+          "text": "오십육",
+          "en": "fifty-six",
+          "pronunciation": "osipyuk",
+          "example": "숫자 56은 한국어로 오십육입니다.",
+          "register": "neutral"
+        },
+        {
+          "text": "오십칠",
+          "en": "fifty-seven",
+          "pronunciation": "osipchil",
+          "example": "숫자 57은 한국어로 오십칠입니다.",
+          "register": "neutral"
+        },
+        {
+          "text": "오십팔",
+          "en": "fifty-eight",
+          "pronunciation": "osippal",
+          "example": "숫자 58은 한국어로 오십팔입니다.",
+          "register": "neutral"
+        },
+        {
+          "text": "오십구",
+          "en": "fifty-nine",
+          "pronunciation": "osipgu",
+          "example": "숫자 59은 한국어로 오십구입니다.",
+          "register": "neutral"
+        },
+        {
+          "text": "육십",
+          "en": "sixty",
+          "pronunciation": "yuksip",
+          "example": "숫자 60은 한국어로 육십입니다.",
+          "register": "neutral"
+        },
+        {
+          "text": "육십일",
+          "en": "sixty-one",
+          "pronunciation": "yuksipil",
+          "example": "숫자 61은 한국어로 육십일입니다.",
+          "register": "neutral"
+        },
+        {
+          "text": "육십이",
+          "en": "sixty-two",
+          "pronunciation": "yuksipi",
+          "example": "숫자 62은 한국어로 육십이입니다.",
+          "register": "neutral"
+        },
+        {
+          "text": "육십삼",
+          "en": "sixty-three",
+          "pronunciation": "yuksipsam",
+          "example": "숫자 63은 한국어로 육십삼입니다.",
+          "register": "neutral"
+        },
+        {
+          "text": "육십사",
+          "en": "sixty-four",
+          "pronunciation": "yuksipsa",
+          "example": "숫자 64은 한국어로 육십사입니다.",
+          "register": "neutral"
+        },
+        {
+          "text": "육십오",
+          "en": "sixty-five",
+          "pronunciation": "yuksipo",
+          "example": "숫자 65은 한국어로 육십오입니다.",
+          "register": "neutral"
+        },
+        {
+          "text": "육십육",
+          "en": "sixty-six",
+          "pronunciation": "yuksipyuk",
+          "example": "숫자 66은 한국어로 육십육입니다.",
+          "register": "neutral"
+        },
+        {
+          "text": "육십칠",
+          "en": "sixty-seven",
+          "pronunciation": "yuksipchil",
+          "example": "숫자 67은 한국어로 육십칠입니다.",
+          "register": "neutral"
+        },
+        {
+          "text": "육십팔",
+          "en": "sixty-eight",
+          "pronunciation": "yuksippal",
+          "example": "숫자 68은 한국어로 육십팔입니다.",
+          "register": "neutral"
+        },
+        {
+          "text": "육십구",
+          "en": "sixty-nine",
+          "pronunciation": "yuksipgu",
+          "example": "숫자 69은 한국어로 육십구입니다.",
+          "register": "neutral"
+        },
+        {
+          "text": "칠십",
+          "en": "seventy",
+          "pronunciation": "chilsip",
+          "example": "숫자 70은 한국어로 칠십입니다.",
+          "register": "neutral"
+        },
+        {
+          "text": "칠십일",
+          "en": "seventy-one",
+          "pronunciation": "chilsipil",
+          "example": "숫자 71은 한국어로 칠십일입니다.",
+          "register": "neutral"
+        },
+        {
+          "text": "칠십이",
+          "en": "seventy-two",
+          "pronunciation": "chilsipi",
+          "example": "숫자 72은 한국어로 칠십이입니다.",
+          "register": "neutral"
+        },
+        {
+          "text": "칠십삼",
+          "en": "seventy-three",
+          "pronunciation": "chilsipsam",
+          "example": "숫자 73은 한국어로 칠십삼입니다.",
+          "register": "neutral"
+        },
+        {
+          "text": "칠십사",
+          "en": "seventy-four",
+          "pronunciation": "chilsipsa",
+          "example": "숫자 74은 한국어로 칠십사입니다.",
+          "register": "neutral"
+        },
+        {
+          "text": "칠십오",
+          "en": "seventy-five",
+          "pronunciation": "chilsipo",
+          "example": "숫자 75은 한국어로 칠십오입니다.",
+          "register": "neutral"
+        },
+        {
+          "text": "칠십육",
+          "en": "seventy-six",
+          "pronunciation": "chilsipyuk",
+          "example": "숫자 76은 한국어로 칠십육입니다.",
+          "register": "neutral"
+        },
+        {
+          "text": "칠십칠",
+          "en": "seventy-seven",
+          "pronunciation": "chilsipchil",
+          "example": "숫자 77은 한국어로 칠십칠입니다.",
+          "register": "neutral"
+        },
+        {
+          "text": "칠십팔",
+          "en": "seventy-eight",
+          "pronunciation": "chilsippal",
+          "example": "숫자 78은 한국어로 칠십팔입니다.",
+          "register": "neutral"
+        },
+        {
+          "text": "칠십구",
+          "en": "seventy-nine",
+          "pronunciation": "chilsipgu",
+          "example": "숫자 79은 한국어로 칠십구입니다.",
+          "register": "neutral"
+        },
+        {
+          "text": "팔십",
+          "en": "eighty",
+          "pronunciation": "palsip",
+          "example": "숫자 80은 한국어로 팔십입니다.",
+          "register": "neutral"
+        },
+        {
+          "text": "팔십일",
+          "en": "eighty-one",
+          "pronunciation": "palsipil",
+          "example": "숫자 81은 한국어로 팔십일입니다.",
+          "register": "neutral"
+        },
+        {
+          "text": "팔십이",
+          "en": "eighty-two",
+          "pronunciation": "palsipi",
+          "example": "숫자 82은 한국어로 팔십이입니다.",
+          "register": "neutral"
+        },
+        {
+          "text": "팔십삼",
+          "en": "eighty-three",
+          "pronunciation": "palsipsam",
+          "example": "숫자 83은 한국어로 팔십삼입니다.",
+          "register": "neutral"
+        },
+        {
+          "text": "팔십사",
+          "en": "eighty-four",
+          "pronunciation": "palsipsa",
+          "example": "숫자 84은 한국어로 팔십사입니다.",
+          "register": "neutral"
+        },
+        {
+          "text": "팔십오",
+          "en": "eighty-five",
+          "pronunciation": "palsipo",
+          "example": "숫자 85은 한국어로 팔십오입니다.",
+          "register": "neutral"
+        },
+        {
+          "text": "팔십육",
+          "en": "eighty-six",
+          "pronunciation": "palsipyuk",
+          "example": "숫자 86은 한국어로 팔십육입니다.",
+          "register": "neutral"
+        },
+        {
+          "text": "팔십칠",
+          "en": "eighty-seven",
+          "pronunciation": "palsipchil",
+          "example": "숫자 87은 한국어로 팔십칠입니다.",
+          "register": "neutral"
+        },
+        {
+          "text": "팔십팔",
+          "en": "eighty-eight",
+          "pronunciation": "palsippal",
+          "example": "숫자 88은 한국어로 팔십팔입니다.",
+          "register": "neutral"
+        },
+        {
+          "text": "팔십구",
+          "en": "eighty-nine",
+          "pronunciation": "palsipgu",
+          "example": "숫자 89은 한국어로 팔십구입니다.",
+          "register": "neutral"
+        },
+        {
+          "text": "구십",
+          "en": "ninety",
+          "pronunciation": "gusip",
+          "example": "숫자 90은 한국어로 구십입니다.",
+          "register": "neutral"
+        },
+        {
+          "text": "구십일",
+          "en": "ninety-one",
+          "pronunciation": "gusipil",
+          "example": "숫자 91은 한국어로 구십일입니다.",
+          "register": "neutral"
+        },
+        {
+          "text": "구십이",
+          "en": "ninety-two",
+          "pronunciation": "gusipi",
+          "example": "숫자 92은 한국어로 구십이입니다.",
+          "register": "neutral"
+        },
+        {
+          "text": "구십삼",
+          "en": "ninety-three",
+          "pronunciation": "gusipsam",
+          "example": "숫자 93은 한국어로 구십삼입니다.",
+          "register": "neutral"
+        },
+        {
+          "text": "구십사",
+          "en": "ninety-four",
+          "pronunciation": "gusipsa",
+          "example": "숫자 94은 한국어로 구십사입니다.",
+          "register": "neutral"
+        },
+        {
+          "text": "구십오",
+          "en": "ninety-five",
+          "pronunciation": "gusipo",
+          "example": "숫자 95은 한국어로 구십오입니다.",
+          "register": "neutral"
+        },
+        {
+          "text": "구십육",
+          "en": "ninety-six",
+          "pronunciation": "gusipyuk",
+          "example": "숫자 96은 한국어로 구십육입니다.",
+          "register": "neutral"
+        },
+        {
+          "text": "구십칠",
+          "en": "ninety-seven",
+          "pronunciation": "gusipchil",
+          "example": "숫자 97은 한국어로 구십칠입니다.",
+          "register": "neutral"
+        },
+        {
+          "text": "구십팔",
+          "en": "ninety-eight",
+          "pronunciation": "gusippal",
+          "example": "숫자 98은 한국어로 구십팔입니다.",
+          "register": "neutral"
+        },
+        {
+          "text": "구십구",
+          "en": "ninety-nine",
+          "pronunciation": "gusipgu",
+          "example": "숫자 99은 한국어로 구십구입니다.",
+          "register": "neutral"
+        },
+        {
+          "text": "백",
+          "en": "one hundred",
+          "pronunciation": "baek",
+          "example": "숫자 100은 한국어로 백입니다.",
+          "register": "neutral"
+        }
+      ]
+    }
+  ],
+  "phrases": [
+    {
+      "situation": "Meeting someone",
+      "text": "저는 …예요.",
+      "en": "I’m …",
+      "note": "A simple polite self-introduction; use 이에요 after a consonant-ending name and 예요 after a vowel-ending name.",
+      "register": "polite",
+      "pronunciation": "jeoneun ...yeyo"
+    },
+    {
+      "situation": "Meeting someone",
+      "text": "어디에서 오셨어요?",
+      "en": "Where are you from?",
+      "note": "A polite way to ask where someone came from.",
+      "register": "polite",
+      "pronunciation": "eodieseo osyeosseoyo"
+    },
+    {
+      "situation": "Meeting someone",
+      "text": "만나서 반가워요.",
+      "en": "Nice to meet you.",
+      "note": "Friendly polite greeting when introduced.",
+      "register": "polite",
+      "pronunciation": "mannaseo bangawoyo"
+    },
+    {
+      "situation": "Meeting someone",
+      "text": "한국어를 조금 할 수 있어요.",
+      "en": "I can speak a little Korean.",
+      "note": "조금 means a little; 수 있어요 expresses ability.",
+      "register": "polite",
+      "pronunciation": "hangugeoreul jogeum hal su isseoyo"
+    },
+    {
+      "situation": "At a café",
+      "text": "아메리카노 한 잔 주세요.",
+      "en": "An Americano, please.",
+      "note": "Use 잔 as the counter for a cup or glass.",
+      "register": "polite",
+      "pronunciation": "amerikano han jan juseyo"
+    },
+    {
+      "situation": "At a café",
+      "text": "메뉴판을 볼 수 있을까요?",
+      "en": "Could I see the menu?",
+      "note": "A courteous request using -(으)ㄹ까요?",
+      "register": "polite",
+      "pronunciation": "menyupaneul bol su isseulkkayo"
+    },
+    {
+      "situation": "At a café",
+      "text": "물 좀 주세요.",
+      "en": "Some water, please.",
+      "note": "좀 softens the request.",
+      "register": "polite",
+      "pronunciation": "mul jom juseyo"
+    },
+    {
+      "situation": "At a café",
+      "text": "계산해 주세요.",
+      "en": "Could I have the bill, please?",
+      "note": "A common request to pay.",
+      "register": "polite",
+      "pronunciation": "gyesanhae juseyo"
+    },
+    {
+      "situation": "Getting around",
+      "text": "지하철역이 어디예요?",
+      "en": "Where is the subway station?",
+      "note": "이/가 marks the subject; 어디예요 asks where it is.",
+      "register": "polite",
+      "pronunciation": "jihacheolyeogi eodiyeyo"
+    },
+    {
+      "situation": "Getting around",
+      "text": "이 주소로 가 주세요.",
+      "en": "Please go to this address.",
+      "note": "Useful in a taxi; 로 means to/toward.",
+      "register": "polite",
+      "pronunciation": "i jusoro ga juseyo"
+    },
+    {
+      "situation": "Getting around",
+      "text": "여기서 얼마나 걸려요?",
+      "en": "How long does it take from here?",
+      "note": "걸리다 means to take time.",
+      "register": "polite",
+      "pronunciation": "yeogiseo eolmana geollyeoyo"
+    },
+    {
+      "situation": "Getting around",
+      "text": "왼쪽으로 가세요.",
+      "en": "Please go left.",
+      "note": "-(으)세요 is a polite instruction.",
+      "register": "polite",
+      "pronunciation": "oenjjogeuro gaseyo"
+    },
+    {
+      "situation": "Shopping",
+      "text": "이거 얼마예요?",
+      "en": "How much is this?",
+      "note": "A natural question when asking a price.",
+      "register": "polite",
+      "pronunciation": "igeo eolmayeyo"
+    },
+    {
+      "situation": "Shopping",
+      "text": "카드로 결제할 수 있어요?",
+      "en": "Can I pay by card?",
+      "note": "-(으)ㄹ 수 있어요 asks whether something is possible.",
+      "register": "polite",
+      "pronunciation": "kadeuro gyeoljehal su isseoyo"
+    },
+    {
+      "situation": "Shopping",
+      "text": "더 작은 사이즈 있어요?",
+      "en": "Do you have a smaller size?",
+      "note": "사이즈 is a common loanword for size.",
+      "register": "polite",
+      "pronunciation": "deo jageun saijeu isseoyo"
+    },
+    {
+      "situation": "Daily conversation",
+      "text": "천천히 말씀해 주세요.",
+      "en": "Please speak slowly.",
+      "note": "A polite way to ask someone to slow down.",
+      "register": "polite",
+      "pronunciation": "cheoncheonhi malsseumhae juseyo"
+    },
+    {
+      "situation": "Daily conversation",
+      "text": "다시 한 번 말해 주세요.",
+      "en": "Please say that one more time.",
+      "note": "다시 한 번 means one more time.",
+      "register": "polite",
+      "pronunciation": "dasi han beon malhae juseyo"
+    },
+    {
+      "situation": "Daily conversation",
+      "text": "무슨 뜻이에요?",
+      "en": "What does it mean?",
+      "note": "뜻 means meaning.",
+      "register": "polite",
+      "pronunciation": "museun tteusieyo"
+    },
+    {
+      "situation": "Daily conversation",
+      "text": "한국어를 배우고 있어요.",
+      "en": "I’m learning Korean.",
+      "note": "-고 있어요 describes an action in progress.",
+      "register": "polite",
+      "pronunciation": "hangugeoreul baeugo isseoyo"
+    },
+    {
+      "situation": "Daily conversation",
+      "text": "괜찮으세요?",
+      "en": "Are you okay?",
+      "note": "A polite check on someone’s wellbeing.",
+      "register": "polite",
+      "pronunciation": "gwaenchan-euseyo"
+    },
+    {
+      "situation": "At a restaurant",
+      "text": "맵지 않게 해 주세요.",
+      "en": "Please make it not spicy.",
+      "note": "-지 않게 means so that it is not.",
+      "register": "polite",
+      "pronunciation": "maepji anke hae juseyo"
+    },
+    {
+      "situation": "At a restaurant",
+      "text": "고기를 빼 주세요.",
+      "en": "Please leave out the meat.",
+      "note": "빼다 means to remove or leave out.",
+      "register": "polite",
+      "pronunciation": "gogireul ppae juseyo"
+    },
+    {
+      "situation": "At a restaurant",
+      "text": "추천 메뉴가 뭐예요?",
+      "en": "What dish do you recommend?",
+      "note": "추천 means recommendation.",
+      "register": "polite",
+      "pronunciation": "chucheon menyuga mwoyeyo"
+    },
+    {
+      "situation": "At a restaurant",
+      "text": "맛있게 잘 먹겠습니다.",
+      "en": "I’ll enjoy the meal.",
+      "note": "A set phrase said before eating.",
+      "register": "polite",
+      "pronunciation": "masitge jal meokgetseumnida"
+    },
+    {
+      "situation": "At home",
+      "text": "신발을 벗어야 해요?",
+      "en": "Should I take off my shoes?",
+      "note": "-아/어야 해요 asks about obligation.",
+      "register": "polite",
+      "pronunciation": "sinbareul beoseoya haeyo"
+    },
+    {
+      "situation": "At home",
+      "text": "화장실을 써도 돼요?",
+      "en": "May I use the restroom?",
+      "note": "-아/어도 돼요 asks permission.",
+      "register": "polite",
+      "pronunciation": "hwajangsireul sseodo dwaeyo"
+    },
+    {
+      "situation": "At work or school",
+      "text": "몇 시에 시작해요?",
+      "en": "What time does it start?",
+      "note": "몇 시 asks what time.",
+      "register": "polite",
+      "pronunciation": "myeot sie sijakhaeyo"
+    },
+    {
+      "situation": "At work or school",
+      "text": "이해했어요. 감사합니다.",
+      "en": "I understand. Thank you.",
+      "note": "A clear polite response after an explanation.",
+      "register": "polite",
+      "pronunciation": "ihaehaesseoyo gamsahamnida"
+    },
+    {
+      "situation": "Emergencies",
+      "text": "도와주세요!",
+      "en": "Please help me!",
+      "note": "Use in an urgent situation.",
+      "register": "polite",
+      "pronunciation": "dowajuseyo"
+    },
+    {
+      "situation": "Emergencies",
+      "text": "병원에 가고 싶어요.",
+      "en": "I would like to go to a hospital.",
+      "note": "-고 싶어요 expresses a wish.",
+      "register": "polite",
+      "pronunciation": "byeongwone gago sipeoyo"
+    }
+  ]
+}

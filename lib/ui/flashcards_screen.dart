@@ -435,8 +435,8 @@ class _DeckStats extends StatelessWidget {
           label: 'Learned', value: learned, color: const Color(0xFF237A4B)),
     ];
     return Card(
-        child: Padding(
-          padding: const EdgeInsets.symmetric(vertical: 20, horizontal: 10),
+      child: Padding(
+        padding: const EdgeInsets.symmetric(vertical: 20, horizontal: 10),
         child: Column(
           children: [
             Row(
@@ -607,6 +607,15 @@ class _FlashcardFace extends StatelessWidget {
             height: 1.15,
           ),
         ),
+        if (card.word.pronunciation.isNotEmpty) ...[
+          const SizedBox(height: 6),
+          Text(
+            card.word.pronunciation,
+            style: theme.textTheme.bodyMedium?.copyWith(
+              color: theme.colorScheme.onSurfaceVariant,
+            ),
+          ),
+        ],
         const SizedBox(height: 24),
         const SectionLabel('Example'),
         Text(

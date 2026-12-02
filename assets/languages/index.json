@@ -33,5 +33,19 @@
     "nativeName": "English for IELTS",
     "base": "en",
     "ttsLocale": "en-GB"
+  },
+  {
+    "id": "ko",
+    "name": "Korean",
+    "nativeName": "한국어",
+    "base": "en",
+    "ttsLocale": "ko-KR"
+  },
+  {
+    "id": "ja",
+    "name": "Japanese",
+    "nativeName": "日本語",
+    "base": "en",
+    "ttsLocale": "ja-JP"
   }
 ]

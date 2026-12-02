@@ -471,6 +471,1722 @@
           "register": "neutral"
         }
       ]
+    },
+    {
+      "id": "numbers_0_100",
+      "title": "Numbers 0–100",
+      "words": [
+        {
+          "text": "zéro",
+          "en": "zero",
+          "example": "Le nombre 0 s’écrit « zéro » en français.",
+          "register": "neutral"
+        },
+        {
+          "text": "un",
+          "en": "one",
+          "example": "Le nombre 1 s’écrit « un » en français.",
+          "register": "neutral"
+        },
+        {
+          "text": "deux",
+          "en": "two",
+          "example": "Le nombre 2 s’écrit « deux » en français.",
+          "register": "neutral"
+        },
+        {
+          "text": "trois",
+          "en": "three",
+          "example": "Le nombre 3 s’écrit « trois » en français.",
+          "register": "neutral"
+        },
+        {
+          "text": "quatre",
+          "en": "four",
+          "example": "Le nombre 4 s’écrit « quatre » en français.",
+          "register": "neutral"
+        },
+        {
+          "text": "cinq",
+          "en": "five",
+          "example": "Le nombre 5 s’écrit « cinq » en français.",
+          "register": "neutral"
+        },
+        {
+          "text": "six",
+          "en": "six",
+          "example": "Le nombre 6 s’écrit « six » en français.",
+          "register": "neutral"
+        },
+        {
+          "text": "sept",
+          "en": "seven",
+          "example": "Le nombre 7 s’écrit « sept » en français.",
+          "register": "neutral"
+        },
+        {
+          "text": "huit",
+          "en": "eight",
+          "example": "Le nombre 8 s’écrit « huit » en français.",
+          "register": "neutral"
+        },
+        {
+          "text": "neuf",
+          "en": "nine",
+          "example": "Le nombre 9 s’écrit « neuf » en français.",
+          "register": "neutral"
+        },
+        {
+          "text": "dix",
+          "en": "ten",
+          "example": "Le nombre 10 s’écrit « dix » en français.",
+          "register": "neutral"
+        },
+        {
+          "text": "onze",
+          "en": "eleven",
+          "example": "Le nombre 11 s’écrit « onze » en français.",
+          "register": "neutral"
+        },
+        {
+          "text": "douze",
+          "en": "twelve",
+          "example": "Le nombre 12 s’écrit « douze » en français.",
+          "register": "neutral"
+        },
+        {
+          "text": "treize",
+          "en": "thirteen",
+          "example": "Le nombre 13 s’écrit « treize » en français.",
+          "register": "neutral"
+        },
+        {
+          "text": "quatorze",
+          "en": "fourteen",
+          "example": "Le nombre 14 s’écrit « quatorze » en français.",
+          "register": "neutral"
+        },
+        {
+          "text": "quinze",
+          "en": "fifteen",
+          "example": "Le nombre 15 s’écrit « quinze » en français.",
+          "register": "neutral"
+        },
+        {
+          "text": "seize",
+          "en": "sixteen",
+          "example": "Le nombre 16 s’écrit « seize » en français.",
+          "register": "neutral"
+        },
+        {
+          "text": "dix-sept",
+          "en": "seventeen",
+          "example": "Le nombre 17 s’écrit « dix-sept » en français.",
+          "register": "neutral"
+        },
+        {
+          "text": "dix-huit",
+          "en": "eighteen",
+          "example": "Le nombre 18 s’écrit « dix-huit » en français.",
+          "register": "neutral"
+        },
+        {
+          "text": "dix-neuf",
+          "en": "nineteen",
+          "example": "Le nombre 19 s’écrit « dix-neuf » en français.",
+          "register": "neutral"
+        },
+        {
+          "text": "vingt",
+          "en": "twenty",
+          "example": "Le nombre 20 s’écrit « vingt » en français.",
+          "register": "neutral"
+        },
+        {
+          "text": "vingt et un",
+          "en": "twenty-one",
+          "example": "Le nombre 21 s’écrit « vingt et un » en français.",
+          "register": "neutral"
+        },
+        {
+          "text": "vingt-deux",
+          "en": "twenty-two",
+          "example": "Le nombre 22 s’écrit « vingt-deux » en français.",
+          "register": "neutral"
+        },
+        {
+          "text": "vingt-trois",
+          "en": "twenty-three",
+          "example": "Le nombre 23 s’écrit « vingt-trois » en français.",
+          "register": "neutral"
+        },
+        {
+          "text": "vingt-quatre",
+          "en": "twenty-four",
+          "example": "Le nombre 24 s’écrit « vingt-quatre » en français.",
+          "register": "neutral"
+        },
+        {
+          "text": "vingt-cinq",
+          "en": "twenty-five",
+          "example": "Le nombre 25 s’écrit « vingt-cinq » en français.",
+          "register": "neutral"
+        },
+        {
+          "text": "vingt-six",
+          "en": "twenty-six",
+          "example": "Le nombre 26 s’écrit « vingt-six » en français.",
+          "register": "neutral"
+        },
+        {
+          "text": "vingt-sept",
+          "en": "twenty-seven",
+          "example": "Le nombre 27 s’écrit « vingt-sept » en français.",
+          "register": "neutral"
+        },
+        {
+          "text": "vingt-huit",
+          "en": "twenty-eight",
+          "example": "Le nombre 28 s’écrit « vingt-huit » en français.",
+          "register": "neutral"
+        },
+        {
+          "text": "vingt-neuf",
+          "en": "twenty-nine",
+          "example": "Le nombre 29 s’écrit « vingt-neuf » en français.",
+          "register": "neutral"
+        },
+        {
+          "text": "trente",
+          "en": "thirty",
+          "example": "Le nombre 30 s’écrit « trente » en français.",
+          "register": "neutral"
+        },
+        {
+          "text": "trente et un",
+          "en": "thirty-one",
+          "example": "Le nombre 31 s’écrit « trente et un » en français.",
+          "register": "neutral"
+        },
+        {
+          "text": "trente-deux",
+          "en": "thirty-two",
+          "example": "Le nombre 32 s’écrit « trente-deux » en français.",
+          "register": "neutral"
+        },
+        {
+          "text": "trente-trois",
+          "en": "thirty-three",
+          "example": "Le nombre 33 s’écrit « trente-trois » en français.",
+          "register": "neutral"
+        },
+        {
+          "text": "trente-quatre",
+          "en": "thirty-four",
+          "example": "Le nombre 34 s’écrit « trente-quatre » en français.",
+          "register": "neutral"
+        },
+        {
+          "text": "trente-cinq",
+          "en": "thirty-five",
+          "example": "Le nombre 35 s’écrit « trente-cinq » en français.",
+          "register": "neutral"
+        },
+        {
+          "text": "trente-six",
+          "en": "thirty-six",
+          "example": "Le nombre 36 s’écrit « trente-six » en français.",
+          "register": "neutral"
+        },
+        {
+          "text": "trente-sept",
+          "en": "thirty-seven",
+          "example": "Le nombre 37 s’écrit « trente-sept » en français.",
+          "register": "neutral"
+        },
+        {
+          "text": "trente-huit",
+          "en": "thirty-eight",
+          "example": "Le nombre 38 s’écrit « trente-huit » en français.",
+          "register": "neutral"
+        },
+        {
+          "text": "trente-neuf",
+          "en": "thirty-nine",
+          "example": "Le nombre 39 s’écrit « trente-neuf » en français.",
+          "register": "neutral"
+        },
+        {
+          "text": "quarante",
+          "en": "forty",
+          "example": "Le nombre 40 s’écrit « quarante » en français.",
+          "register": "neutral"
+        },
+        {
+          "text": "quarante et un",
+          "en": "forty-one",
+          "example": "Le nombre 41 s’écrit « quarante et un » en français.",
+          "register": "neutral"
+        },
+        {
+          "text": "quarante-deux",
+          "en": "forty-two",
+          "example": "Le nombre 42 s’écrit « quarante-deux » en français.",
+          "register": "neutral"
+        },
+        {
+          "text": "quarante-trois",
+          "en": "forty-three",
+          "example": "Le nombre 43 s’écrit « quarante-trois » en français.",
+          "register": "neutral"
+        },
+        {
+          "text": "quarante-quatre",
+          "en": "forty-four",
+          "example": "Le nombre 44 s’écrit « quarante-quatre » en français.",
+          "register": "neutral"
+        },
+        {
+          "text": "quarante-cinq",
+          "en": "forty-five",
+          "example": "Le nombre 45 s’écrit « quarante-cinq » en français.",
+          "register": "neutral"
+        },
+        {
+          "text": "quarante-six",
+          "en": "forty-six",
+          "example": "Le nombre 46 s’écrit « quarante-six » en français.",
+          "register": "neutral"
+        },
+        {
+          "text": "quarante-sept",
+          "en": "forty-seven",
+          "example": "Le nombre 47 s’écrit « quarante-sept » en français.",
+          "register": "neutral"
+        },
+        {
+          "text": "quarante-huit",
+          "en": "forty-eight",
+          "example": "Le nombre 48 s’écrit « quarante-huit » en français.",
+          "register": "neutral"
+        },
+        {
+          "text": "quarante-neuf",
+          "en": "forty-nine",
+          "example": "Le nombre 49 s’écrit « quarante-neuf » en français.",
+          "register": "neutral"
+        },
+        {
+          "text": "cinquante",
+          "en": "fifty",
+          "example": "Le nombre 50 s’écrit « cinquante » en français.",
+          "register": "neutral"
+        },
+        {
+          "text": "cinquante et un",
+          "en": "fifty-one",
+          "example": "Le nombre 51 s’écrit « cinquante et un » en français.",
+          "register": "neutral"
+        },
+        {
+          "text": "cinquante-deux",
+          "en": "fifty-two",
+          "example": "Le nombre 52 s’écrit « cinquante-deux » en français.",
+          "register": "neutral"
+        },
+        {
+          "text": "cinquante-trois",
+          "en": "fifty-three",
+          "example": "Le nombre 53 s’écrit « cinquante-trois » en français.",
+          "register": "neutral"
+        },
+        {
+          "text": "cinquante-quatre",
+          "en": "fifty-four",
+          "example": "Le nombre 54 s’écrit « cinquante-quatre » en français.",
+          "register": "neutral"
+        },
+        {
+          "text": "cinquante-cinq",
+          "en": "fifty-five",
+          "example": "Le nombre 55 s’écrit « cinquante-cinq » en français.",
+          "register": "neutral"
+        },
+        {
+          "text": "cinquante-six",
+          "en": "fifty-six",
+          "example": "Le nombre 56 s’écrit « cinquante-six » en français.",
+          "register": "neutral"
+        },
+        {
+          "text": "cinquante-sept",
+          "en": "fifty-seven",
+          "example": "Le nombre 57 s’écrit « cinquante-sept » en français.",
+          "register": "neutral"
+        },
+        {
+          "text": "cinquante-huit",
+          "en": "fifty-eight",
+          "example": "Le nombre 58 s’écrit « cinquante-huit » en français.",
+          "register": "neutral"
+        },
+        {
+          "text": "cinquante-neuf",
+          "en": "fifty-nine",
+          "example": "Le nombre 59 s’écrit « cinquante-neuf » en français.",
+          "register": "neutral"
+        },
+        {
+          "text": "soixante",
+          "en": "sixty",
+          "example": "Le nombre 60 s’écrit « soixante » en français.",
+          "register": "neutral"
+        },
+        {
+          "text": "soixante et un",
+          "en": "sixty-one",
+          "example": "Le nombre 61 s’écrit « soixante et un » en français.",
+          "register": "neutral"
+        },
+        {
+          "text": "soixante-deux",
+          "en": "sixty-two",
+          "example": "Le nombre 62 s’écrit « soixante-deux » en français.",
+          "register": "neutral"
+        },
+        {
+          "text": "soixante-trois",
+          "en": "sixty-three",
+          "example": "Le nombre 63 s’écrit « soixante-trois » en français.",
+          "register": "neutral"
+        },
+        {
+          "text": "soixante-quatre",
+          "en": "sixty-four",
+          "example": "Le nombre 64 s’écrit « soixante-quatre » en français.",
+          "register": "neutral"
+        },
+        {
+          "text": "soixante-cinq",
+          "en": "sixty-five",
+          "example": "Le nombre 65 s’écrit « soixante-cinq » en français.",
+          "register": "neutral"
+        },
+        {
+          "text": "soixante-six",
+          "en": "sixty-six",
+          "example": "Le nombre 66 s’écrit « soixante-six » en français.",
+          "register": "neutral"
+        },
+        {
+          "text": "soixante-sept",
+          "en": "sixty-seven",
+          "example": "Le nombre 67 s’écrit « soixante-sept » en français.",
+          "register": "neutral"
+        },
+        {
+          "text": "soixante-huit",
+          "en": "sixty-eight",
+          "example": "Le nombre 68 s’écrit « soixante-huit » en français.",
+          "register": "neutral"
+        },
+        {
+          "text": "soixante-neuf",
+          "en": "sixty-nine",
+          "example": "Le nombre 69 s’écrit « soixante-neuf » en français.",
+          "register": "neutral"
+        },
+        {
+          "text": "soixante-dix",
+          "en": "seventy",
+          "example": "Le nombre 70 s’écrit « soixante-dix » en français.",
+          "register": "neutral"
+        },
+        {
+          "text": "soixante et onze",
+          "en": "seventy-one",
+          "example": "Le nombre 71 s’écrit « soixante et onze » en français.",
+          "register": "neutral"
+        },
+        {
+          "text": "soixante-douze",
+          "en": "seventy-two",
+          "example": "Le nombre 72 s’écrit « soixante-douze » en français.",
+          "register": "neutral"
+        },
+        {
+          "text": "soixante-treize",
+          "en": "seventy-three",
+          "example": "Le nombre 73 s’écrit « soixante-treize » en français.",
+          "register": "neutral"
+        },
+        {
+          "text": "soixante-quatorze",
+          "en": "seventy-four",
+          "example": "Le nombre 74 s’écrit « soixante-quatorze » en français.",
+          "register": "neutral"
+        },
+        {
+          "text": "soixante-quinze",
+          "en": "seventy-five",
+          "example": "Le nombre 75 s’écrit « soixante-quinze » en français.",
+          "register": "neutral"
+        },
+        {
+          "text": "soixante-seize",
+          "en": "seventy-six",
+          "example": "Le nombre 76 s’écrit « soixante-seize » en français.",
+          "register": "neutral"
+        },
+        {
+          "text": "soixante-dix-sept",
+          "en": "seventy-seven",
+          "example": "Le nombre 77 s’écrit « soixante-dix-sept » en français.",
+          "register": "neutral"
+        },
+        {
+          "text": "soixante-dix-huit",
+          "en": "seventy-eight",
+          "example": "Le nombre 78 s’écrit « soixante-dix-huit » en français.",
+          "register": "neutral"
+        },
+        {
+          "text": "soixante-dix-neuf",
+          "en": "seventy-nine",
+          "example": "Le nombre 79 s’écrit « soixante-dix-neuf » en français.",
+          "register": "neutral"
+        },
+        {
+          "text": "quatre-vingts",
+          "en": "eighty",
+          "example": "Le nombre 80 s’écrit « quatre-vingts » en français.",
+          "register": "neutral"
+        },
+        {
+          "text": "quatre-vingt-un",
+          "en": "eighty-one",
+          "example": "Le nombre 81 s’écrit « quatre-vingt-un » en français.",
+          "register": "neutral"
+        },
+        {
+          "text": "quatre-vingt-deux",
+          "en": "eighty-two",
+          "example": "Le nombre 82 s’écrit « quatre-vingt-deux » en français.",
+          "register": "neutral"
+        },
+        {
+          "text": "quatre-vingt-trois",
+          "en": "eighty-three",
+          "example": "Le nombre 83 s’écrit « quatre-vingt-trois » en français.",
+          "register": "neutral"
+        },
+        {
+          "text": "quatre-vingt-quatre",
+          "en": "eighty-four",
+          "example": "Le nombre 84 s’écrit « quatre-vingt-quatre » en français.",
+          "register": "neutral"
+        },
+        {
+          "text": "quatre-vingt-cinq",
+          "en": "eighty-five",
+          "example": "Le nombre 85 s’écrit « quatre-vingt-cinq » en français.",
+          "register": "neutral"
+        },
+        {
+          "text": "quatre-vingt-six",
+          "en": "eighty-six",
+          "example": "Le nombre 86 s’écrit « quatre-vingt-six » en français.",
+          "register": "neutral"
+        },
+        {
+          "text": "quatre-vingt-sept",
+          "en": "eighty-seven",
+          "example": "Le nombre 87 s’écrit « quatre-vingt-sept » en français.",
+          "register": "neutral"
+        },
+        {
+          "text": "quatre-vingt-huit",
+          "en": "eighty-eight",
+          "example": "Le nombre 88 s’écrit « quatre-vingt-huit » en français.",
+          "register": "neutral"
+        },
+        {
+          "text": "quatre-vingt-neuf",
+          "en": "eighty-nine",
+          "example": "Le nombre 89 s’écrit « quatre-vingt-neuf » en français.",
+          "register": "neutral"
+        },
+        {
+          "text": "quatre-vingt-dix",
+          "en": "ninety",
+          "example": "Le nombre 90 s’écrit « quatre-vingt-dix » en français.",
+          "register": "neutral"
+        },
+        {
+          "text": "quatre-vingt-onze",
+          "en": "ninety-one",
+          "example": "Le nombre 91 s’écrit « quatre-vingt-onze » en français.",
+          "register": "neutral"
+        },
+        {
+          "text": "quatre-vingt-douze",
+          "en": "ninety-two",
+          "example": "Le nombre 92 s’écrit « quatre-vingt-douze » en français.",
+          "register": "neutral"
+        },
+        {
+          "text": "quatre-vingt-treize",
+          "en": "ninety-three",
+          "example": "Le nombre 93 s’écrit « quatre-vingt-treize » en français.",
+          "register": "neutral"
+        },
+        {
+          "text": "quatre-vingt-quatorze",
+          "en": "ninety-four",
+          "example": "Le nombre 94 s’écrit « quatre-vingt-quatorze » en français.",
+          "register": "neutral"
+        },
+        {
+          "text": "quatre-vingt-quinze",
+          "en": "ninety-five",
+          "example": "Le nombre 95 s’écrit « quatre-vingt-quinze » en français.",
+          "register": "neutral"
+        },
+        {
+          "text": "quatre-vingt-seize",
+          "en": "ninety-six",
+          "example": "Le nombre 96 s’écrit « quatre-vingt-seize » en français.",
+          "register": "neutral"
+        },
+        {
+          "text": "quatre-vingt-dix-sept",
+          "en": "ninety-seven",
+          "example": "Le nombre 97 s’écrit « quatre-vingt-dix-sept » en français.",
+          "register": "neutral"
+        },
+        {
+          "text": "quatre-vingt-dix-huit",
+          "en": "ninety-eight",
+          "example": "Le nombre 98 s’écrit « quatre-vingt-dix-huit » en français.",
+          "register": "neutral"
+        },
+        {
+          "text": "quatre-vingt-dix-neuf",
+          "en": "ninety-nine",
+          "example": "Le nombre 99 s’écrit « quatre-vingt-dix-neuf » en français.",
+          "register": "neutral"
+        },
+        {
+          "text": "cent",
+          "en": "one hundred",
+          "example": "Le nombre 100 s’écrit « cent » en français.",
+          "register": "neutral"
+        }
+      ]
+    },
+    {
+      "id": "everyday_01_fr",
+      "title": "People & family",
+      "words": [
+        {
+          "text": "la mère",
+          "en": "mother",
+          "example": "J’aime la mère.",
+          "register": "neutral"
+        },
+        {
+          "text": "le père",
+          "en": "father",
+          "example": "J’aime le père.",
+          "register": "neutral"
+        },
+        {
+          "text": "le parent",
+          "en": "parent",
+          "example": "J’aime le parent.",
+          "register": "neutral"
+        },
+        {
+          "text": "l’enfant",
+          "en": "child",
+          "example": "J’aime l’enfant.",
+          "register": "neutral"
+        },
+        {
+          "text": "la sœur",
+          "en": "sister",
+          "example": "J’aime la sœur.",
+          "register": "neutral"
+        },
+        {
+          "text": "le frère",
+          "en": "brother",
+          "example": "J’aime le frère.",
+          "register": "neutral"
+        },
+        {
+          "text": "l’ami / l’amie",
+          "en": "friend",
+          "example": "J’aime l’ami / l’amie.",
+          "register": "neutral"
+        },
+        {
+          "text": "le voisin / la voisine",
+          "en": "neighbor",
+          "example": "J’aime le voisin / la voisine.",
+          "register": "neutral"
+        },
+        {
+          "text": "le professeur",
+          "en": "teacher",
+          "example": "J’aime le professeur.",
+          "register": "neutral"
+        },
+        {
+          "text": "l’étudiant / l’étudiante",
+          "en": "student",
+          "example": "J’aime l’étudiant / l’étudiante.",
+          "register": "neutral"
+        },
+        {
+          "text": "le médecin",
+          "en": "doctor",
+          "example": "J’aime le médecin.",
+          "register": "neutral"
+        },
+        {
+          "text": "le nom",
+          "en": "name",
+          "example": "J’aime le nom.",
+          "register": "neutral"
+        }
+      ]
+    },
+    {
+      "id": "everyday_02_fr",
+      "title": "At home",
+      "words": [
+        {
+          "text": "la maison",
+          "en": "house",
+          "example": "J’aime la maison.",
+          "register": "neutral"
+        },
+        {
+          "text": "l’appartement",
+          "en": "apartment",
+          "example": "J’aime l’appartement.",
+          "register": "neutral"
+        },
+        {
+          "text": "la pièce",
+          "en": "room",
+          "example": "J’aime la pièce.",
+          "register": "neutral"
+        },
+        {
+          "text": "la cuisine",
+          "en": "kitchen",
+          "example": "J’aime la cuisine.",
+          "register": "neutral"
+        },
+        {
+          "text": "la salle de bains",
+          "en": "bathroom",
+          "example": "J’aime la salle de bains.",
+          "register": "neutral"
+        },
+        {
+          "text": "la chambre",
+          "en": "bedroom",
+          "example": "J’aime la chambre.",
+          "register": "neutral"
+        },
+        {
+          "text": "la porte",
+          "en": "door",
+          "example": "J’aime la porte.",
+          "register": "neutral"
+        },
+        {
+          "text": "la fenêtre",
+          "en": "window",
+          "example": "J’aime la fenêtre.",
+          "register": "neutral"
+        },
+        {
+          "text": "la table",
+          "en": "table",
+          "example": "J’aime la table.",
+          "register": "neutral"
+        },
+        {
+          "text": "la chaise",
+          "en": "chair",
+          "example": "J’aime la chaise.",
+          "register": "neutral"
+        },
+        {
+          "text": "le lit",
+          "en": "bed",
+          "example": "J’aime le lit.",
+          "register": "neutral"
+        },
+        {
+          "text": "la clé",
+          "en": "key",
+          "example": "J’aime la clé.",
+          "register": "neutral"
+        }
+      ]
+    },
+    {
+      "id": "everyday_03_fr",
+      "title": "Food & meals",
+      "words": [
+        {
+          "text": "le petit-déjeuner",
+          "en": "breakfast",
+          "example": "J’aime le petit-déjeuner.",
+          "register": "neutral"
+        },
+        {
+          "text": "le déjeuner",
+          "en": "lunch",
+          "example": "J’aime le déjeuner.",
+          "register": "neutral"
+        },
+        {
+          "text": "le dîner",
+          "en": "dinner",
+          "example": "J’aime le dîner.",
+          "register": "neutral"
+        },
+        {
+          "text": "l’œuf",
+          "en": "egg",
+          "example": "J’aime l’œuf.",
+          "register": "neutral"
+        },
+        {
+          "text": "le lait",
+          "en": "milk",
+          "example": "J’aime le lait.",
+          "register": "neutral"
+        },
+        {
+          "text": "le riz",
+          "en": "rice",
+          "example": "J’aime le riz.",
+          "register": "neutral"
+        },
+        {
+          "text": "le poulet",
+          "en": "chicken",
+          "example": "J’aime le poulet.",
+          "register": "neutral"
+        },
+        {
+          "text": "le poisson",
+          "en": "fish",
+          "example": "J’aime le poisson.",
+          "register": "neutral"
+        },
+        {
+          "text": "le fruit",
+          "en": "fruit",
+          "example": "J’aime le fruit.",
+          "register": "neutral"
+        },
+        {
+          "text": "le légume",
+          "en": "vegetable",
+          "example": "J’aime le légume.",
+          "register": "neutral"
+        },
+        {
+          "text": "la pomme",
+          "en": "apple",
+          "example": "J’aime la pomme.",
+          "register": "neutral"
+        },
+        {
+          "text": "le sel",
+          "en": "salt",
+          "example": "J’aime le sel.",
+          "register": "neutral"
+        }
+      ]
+    },
+    {
+      "id": "everyday_04_fr",
+      "title": "Body & health",
+      "words": [
+        {
+          "text": "la tête",
+          "en": "head",
+          "example": "J’aime la tête.",
+          "register": "neutral"
+        },
+        {
+          "text": "l’œil",
+          "en": "eye",
+          "example": "J’aime l’œil.",
+          "register": "neutral"
+        },
+        {
+          "text": "la main",
+          "en": "hand",
+          "example": "J’aime la main.",
+          "register": "neutral"
+        },
+        {
+          "text": "le pied",
+          "en": "foot",
+          "example": "J’aime le pied.",
+          "register": "neutral"
+        },
+        {
+          "text": "la bouche",
+          "en": "mouth",
+          "example": "J’aime la bouche.",
+          "register": "neutral"
+        },
+        {
+          "text": "le cœur",
+          "en": "heart",
+          "example": "J’aime le cœur.",
+          "register": "neutral"
+        },
+        {
+          "text": "la douleur",
+          "en": "pain",
+          "example": "J’aime la douleur.",
+          "register": "neutral"
+        },
+        {
+          "text": "la fièvre",
+          "en": "fever",
+          "example": "J’aime la fièvre.",
+          "register": "neutral"
+        },
+        {
+          "text": "le médicament",
+          "en": "medicine",
+          "example": "J’aime le médicament.",
+          "register": "neutral"
+        },
+        {
+          "text": "l’hôpital",
+          "en": "hospital",
+          "example": "J’aime l’hôpital.",
+          "register": "neutral"
+        },
+        {
+          "text": "fatigué / fatiguée",
+          "en": "tired",
+          "example": "C’est très fatigué / fatiguée.",
+          "register": "neutral"
+        },
+        {
+          "text": "malade",
+          "en": "sick",
+          "example": "C’est très malade.",
+          "register": "neutral"
+        }
+      ]
+    },
+    {
+      "id": "everyday_05_fr",
+      "title": "Around town",
+      "words": [
+        {
+          "text": "la rue",
+          "en": "street",
+          "example": "J’aime la rue.",
+          "register": "neutral"
+        },
+        {
+          "text": "le marché",
+          "en": "market",
+          "example": "J’aime le marché.",
+          "register": "neutral"
+        },
+        {
+          "text": "la banque",
+          "en": "bank",
+          "example": "J’aime la banque.",
+          "register": "neutral"
+        },
+        {
+          "text": "le magasin",
+          "en": "store",
+          "example": "J’aime le magasin.",
+          "register": "neutral"
+        },
+        {
+          "text": "la bibliothèque",
+          "en": "library",
+          "example": "J’aime la bibliothèque.",
+          "register": "neutral"
+        },
+        {
+          "text": "l’école",
+          "en": "school",
+          "example": "J’aime l’école.",
+          "register": "neutral"
+        },
+        {
+          "text": "le parc",
+          "en": "park",
+          "example": "J’aime le parc.",
+          "register": "neutral"
+        },
+        {
+          "text": "l’hôtel",
+          "en": "hotel",
+          "example": "J’aime l’hôtel.",
+          "register": "neutral"
+        },
+        {
+          "text": "le restaurant",
+          "en": "restaurant",
+          "example": "J’aime le restaurant.",
+          "register": "neutral"
+        },
+        {
+          "text": "les toilettes",
+          "en": "toilet",
+          "example": "J’aime les toilettes.",
+          "register": "neutral"
+        },
+        {
+          "text": "le coin",
+          "en": "corner",
+          "example": "J’aime le coin.",
+          "register": "neutral"
+        },
+        {
+          "text": "l’adresse",
+          "en": "address",
+          "example": "J’aime l’adresse.",
+          "register": "neutral"
+        }
+      ]
+    },
+    {
+      "id": "everyday_06_fr",
+      "title": "Travel & transport",
+      "words": [
+        {
+          "text": "la voiture",
+          "en": "car",
+          "example": "J’aime la voiture.",
+          "register": "neutral"
+        },
+        {
+          "text": "le vélo",
+          "en": "bicycle",
+          "example": "J’aime le vélo.",
+          "register": "neutral"
+        },
+        {
+          "text": "l’avion",
+          "en": "airplane",
+          "example": "J’aime l’avion.",
+          "register": "neutral"
+        },
+        {
+          "text": "la route",
+          "en": "road",
+          "example": "J’aime la route.",
+          "register": "neutral"
+        },
+        {
+          "text": "la carte",
+          "en": "map",
+          "example": "J’aime la carte.",
+          "register": "neutral"
+        },
+        {
+          "text": "les bagages",
+          "en": "luggage",
+          "example": "J’aime les bagages.",
+          "register": "neutral"
+        },
+        {
+          "text": "le passeport",
+          "en": "passport",
+          "example": "J’aime le passeport.",
+          "register": "neutral"
+        },
+        {
+          "text": "la réservation",
+          "en": "reservation",
+          "example": "J’aime la réservation.",
+          "register": "neutral"
+        },
+        {
+          "text": "arriver",
+          "en": "arrive",
+          "example": "Je peux arriver.",
+          "register": "neutral"
+        },
+        {
+          "text": "partir",
+          "en": "leave",
+          "example": "Je peux partir.",
+          "register": "neutral"
+        },
+        {
+          "text": "tourner",
+          "en": "turn",
+          "example": "Je peux tourner.",
+          "register": "neutral"
+        },
+        {
+          "text": "perdu / perdue",
+          "en": "lost",
+          "example": "C’est très perdu / perdue.",
+          "register": "neutral"
+        }
+      ]
+    },
+    {
+      "id": "everyday_07_fr",
+      "title": "Work & study",
+      "words": [
+        {
+          "text": "le travail",
+          "en": "job",
+          "example": "J’aime le travail.",
+          "register": "neutral"
+        },
+        {
+          "text": "le bureau",
+          "en": "office",
+          "example": "J’aime le bureau.",
+          "register": "neutral"
+        },
+        {
+          "text": "la réunion",
+          "en": "meeting",
+          "example": "J’aime la réunion.",
+          "register": "neutral"
+        },
+        {
+          "text": "la question",
+          "en": "question",
+          "example": "J’aime la question.",
+          "register": "neutral"
+        },
+        {
+          "text": "la réponse",
+          "en": "answer",
+          "example": "J’aime la réponse.",
+          "register": "neutral"
+        },
+        {
+          "text": "le livre",
+          "en": "book",
+          "example": "J’aime le livre.",
+          "register": "neutral"
+        },
+        {
+          "text": "le papier",
+          "en": "paper",
+          "example": "J’aime le papier.",
+          "register": "neutral"
+        },
+        {
+          "text": "le stylo",
+          "en": "pen",
+          "example": "J’aime le stylo.",
+          "register": "neutral"
+        },
+        {
+          "text": "l’ordinateur",
+          "en": "computer",
+          "example": "J’aime l’ordinateur.",
+          "register": "neutral"
+        },
+        {
+          "text": "la langue",
+          "en": "language",
+          "example": "J’aime la langue.",
+          "register": "neutral"
+        },
+        {
+          "text": "apprendre",
+          "en": "learn",
+          "example": "Je peux apprendre.",
+          "register": "neutral"
+        },
+        {
+          "text": "travailler",
+          "en": "work",
+          "example": "Je peux travailler.",
+          "register": "neutral"
+        }
+      ]
+    },
+    {
+      "id": "everyday_08_fr",
+      "title": "Clothes & shopping",
+      "words": [
+        {
+          "text": "la chemise",
+          "en": "shirt",
+          "example": "J’aime la chemise.",
+          "register": "neutral"
+        },
+        {
+          "text": "le pantalon",
+          "en": "trousers",
+          "example": "J’aime le pantalon.",
+          "register": "neutral"
+        },
+        {
+          "text": "les chaussures",
+          "en": "shoes",
+          "example": "J’aime les chaussures.",
+          "register": "neutral"
+        },
+        {
+          "text": "le manteau",
+          "en": "coat",
+          "example": "J’aime le manteau.",
+          "register": "neutral"
+        },
+        {
+          "text": "la robe",
+          "en": "dress",
+          "example": "J’aime la robe.",
+          "register": "neutral"
+        },
+        {
+          "text": "le chapeau",
+          "en": "hat",
+          "example": "J’aime le chapeau.",
+          "register": "neutral"
+        },
+        {
+          "text": "les chaussettes",
+          "en": "socks",
+          "example": "J’aime les chaussettes.",
+          "register": "neutral"
+        },
+        {
+          "text": "la taille",
+          "en": "size",
+          "example": "J’aime la taille.",
+          "register": "neutral"
+        },
+        {
+          "text": "la couleur",
+          "en": "color",
+          "example": "J’aime la couleur.",
+          "register": "neutral"
+        },
+        {
+          "text": "porter",
+          "en": "wear",
+          "example": "Je peux porter.",
+          "register": "neutral"
+        },
+        {
+          "text": "acheter",
+          "en": "buy",
+          "example": "Je peux acheter.",
+          "register": "neutral"
+        },
+        {
+          "text": "coûter",
+          "en": "cost",
+          "example": "Je peux coûter.",
+          "register": "neutral"
+        }
+      ]
+    },
+    {
+      "id": "everyday_09_fr",
+      "title": "Weather & nature",
+      "words": [
+        {
+          "text": "le soleil",
+          "en": "sun",
+          "example": "J’aime le soleil.",
+          "register": "neutral"
+        },
+        {
+          "text": "la pluie",
+          "en": "rain",
+          "example": "J’aime la pluie.",
+          "register": "neutral"
+        },
+        {
+          "text": "le vent",
+          "en": "wind",
+          "example": "J’aime le vent.",
+          "register": "neutral"
+        },
+        {
+          "text": "la neige",
+          "en": "snow",
+          "example": "J’aime la neige.",
+          "register": "neutral"
+        },
+        {
+          "text": "chaud / chaude",
+          "en": "hot",
+          "example": "C’est très chaud / chaude.",
+          "register": "neutral"
+        },
+        {
+          "text": "froid / froide",
+          "en": "cold",
+          "example": "C’est très froid / froide.",
+          "register": "neutral"
+        },
+        {
+          "text": "le ciel",
+          "en": "sky",
+          "example": "J’aime le ciel.",
+          "register": "neutral"
+        },
+        {
+          "text": "l’arbre",
+          "en": "tree",
+          "example": "J’aime l’arbre.",
+          "register": "neutral"
+        },
+        {
+          "text": "la fleur",
+          "en": "flower",
+          "example": "J’aime la fleur.",
+          "register": "neutral"
+        },
+        {
+          "text": "l’animal",
+          "en": "animal",
+          "example": "J’aime l’animal.",
+          "register": "neutral"
+        },
+        {
+          "text": "la mer",
+          "en": "sea",
+          "example": "J’aime la mer.",
+          "register": "neutral"
+        },
+        {
+          "text": "la montagne",
+          "en": "mountain",
+          "example": "J’aime la montagne.",
+          "register": "neutral"
+        }
+      ]
+    },
+    {
+      "id": "everyday_10_fr",
+      "title": "Everyday actions",
+      "words": [
+        {
+          "text": "cuisiner",
+          "en": "cook",
+          "example": "Je peux cuisiner.",
+          "register": "neutral"
+        },
+        {
+          "text": "manger",
+          "en": "eat",
+          "example": "Je peux manger.",
+          "register": "neutral"
+        },
+        {
+          "text": "boire",
+          "en": "drink",
+          "example": "Je peux boire.",
+          "register": "neutral"
+        },
+        {
+          "text": "dormir",
+          "en": "sleep",
+          "example": "Je peux dormir.",
+          "register": "neutral"
+        },
+        {
+          "text": "se réveiller",
+          "en": "wake up",
+          "example": "En contexte, on peut dire « se réveiller ».",
+          "register": "neutral"
+        },
+        {
+          "text": "ouvrir",
+          "en": "open",
+          "example": "Je peux ouvrir.",
+          "register": "neutral"
+        },
+        {
+          "text": "fermer",
+          "en": "close",
+          "example": "Je peux fermer.",
+          "register": "neutral"
+        },
+        {
+          "text": "aider",
+          "en": "help",
+          "example": "Je peux aider.",
+          "register": "neutral"
+        },
+        {
+          "text": "attendre",
+          "en": "wait",
+          "example": "Je peux attendre.",
+          "register": "neutral"
+        },
+        {
+          "text": "donner",
+          "en": "give",
+          "example": "Je peux donner.",
+          "register": "neutral"
+        },
+        {
+          "text": "prendre",
+          "en": "take",
+          "example": "Je peux prendre.",
+          "register": "neutral"
+        }
+      ]
+    },
+    {
+      "id": "everyday_11_fr",
+      "title": "Descriptions & feelings",
+      "words": [
+        {
+          "text": "heureux / heureuse",
+          "en": "happy",
+          "example": "C’est très heureux / heureuse.",
+          "register": "neutral"
+        },
+        {
+          "text": "triste",
+          "en": "sad",
+          "example": "C’est très triste.",
+          "register": "neutral"
+        },
+        {
+          "text": "en colère",
+          "en": "angry",
+          "example": "En contexte, on peut dire « en colère ».",
+          "register": "neutral"
+        },
+        {
+          "text": "effrayé / effrayée",
+          "en": "afraid",
+          "example": "C’est très effrayé / effrayée.",
+          "register": "neutral"
+        },
+        {
+          "text": "facile",
+          "en": "easy",
+          "example": "C’est très facile.",
+          "register": "neutral"
+        },
+        {
+          "text": "difficile",
+          "en": "difficult",
+          "example": "C’est très difficile.",
+          "register": "neutral"
+        },
+        {
+          "text": "important / importante",
+          "en": "important",
+          "example": "C’est très important / importante.",
+          "register": "neutral"
+        },
+        {
+          "text": "prêt / prête",
+          "en": "ready",
+          "example": "C’est très prêt / prête.",
+          "register": "neutral"
+        },
+        {
+          "text": "nouveau / nouvelle",
+          "en": "new",
+          "example": "C’est très nouveau / nouvelle.",
+          "register": "neutral"
+        },
+        {
+          "text": "vieux / vieille",
+          "en": "old",
+          "example": "C’est très vieux / vieille.",
+          "register": "neutral"
+        },
+        {
+          "text": "grand / grande",
+          "en": "big",
+          "example": "C’est très grand / grande.",
+          "register": "neutral"
+        },
+        {
+          "text": "petit / petite",
+          "en": "small",
+          "example": "C’est très petit / petite.",
+          "register": "neutral"
+        }
+      ]
+    },
+    {
+      "id": "everyday_12_fr",
+      "title": "Time & calendar",
+      "words": [
+        {
+          "text": "lundi",
+          "en": "Monday",
+          "example": "En contexte, on peut dire « lundi ».",
+          "register": "neutral"
+        },
+        {
+          "text": "mardi",
+          "en": "Tuesday",
+          "example": "En contexte, on peut dire « mardi ».",
+          "register": "neutral"
+        },
+        {
+          "text": "mercredi",
+          "en": "Wednesday",
+          "example": "En contexte, on peut dire « mercredi ».",
+          "register": "neutral"
+        },
+        {
+          "text": "jeudi",
+          "en": "Thursday",
+          "example": "En contexte, on peut dire « jeudi ».",
+          "register": "neutral"
+        },
+        {
+          "text": "vendredi",
+          "en": "Friday",
+          "example": "En contexte, on peut dire « vendredi ».",
+          "register": "neutral"
+        },
+        {
+          "text": "samedi",
+          "en": "Saturday",
+          "example": "En contexte, on peut dire « samedi ».",
+          "register": "neutral"
+        },
+        {
+          "text": "dimanche",
+          "en": "Sunday",
+          "example": "En contexte, on peut dire « dimanche ».",
+          "register": "neutral"
+        },
+        {
+          "text": "janvier",
+          "en": "January",
+          "example": "En contexte, on peut dire « janvier ».",
+          "register": "neutral"
+        },
+        {
+          "text": "février",
+          "en": "February",
+          "example": "En contexte, on peut dire « février ».",
+          "register": "neutral"
+        },
+        {
+          "text": "mars",
+          "en": "March",
+          "example": "En contexte, on peut dire « mars ».",
+          "register": "neutral"
+        },
+        {
+          "text": "avril",
+          "en": "April",
+          "example": "En contexte, on peut dire « avril ».",
+          "register": "neutral"
+        },
+        {
+          "text": "mai",
+          "en": "May",
+          "example": "En contexte, on peut dire « mai ».",
+          "register": "neutral"
+        },
+        {
+          "text": "juin",
+          "en": "June",
+          "example": "En contexte, on peut dire « juin ».",
+          "register": "neutral"
+        },
+        {
+          "text": "juillet",
+          "en": "July",
+          "example": "En contexte, on peut dire « juillet ».",
+          "register": "neutral"
+        },
+        {
+          "text": "août",
+          "en": "August",
+          "example": "En contexte, on peut dire « août ».",
+          "register": "neutral"
+        },
+        {
+          "text": "septembre",
+          "en": "September",
+          "example": "En contexte, on peut dire « septembre ».",
+          "register": "neutral"
+        },
+        {
+          "text": "octobre",
+          "en": "October",
+          "example": "En contexte, on peut dire « octobre ».",
+          "register": "neutral"
+        },
+        {
+          "text": "novembre",
+          "en": "November",
+          "example": "En contexte, on peut dire « novembre ».",
+          "register": "neutral"
+        },
+        {
+          "text": "décembre",
+          "en": "December",
+          "example": "En contexte, on peut dire « décembre ».",
+          "register": "neutral"
+        },
+        {
+          "text": "le matin",
+          "en": "morning",
+          "example": "J’aime le matin.",
+          "register": "neutral"
+        },
+        {
+          "text": "l’après-midi",
+          "en": "afternoon",
+          "example": "J’aime l’après-midi.",
+          "register": "neutral"
+        },
+        {
+          "text": "le soir",
+          "en": "evening",
+          "example": "J’aime le soir.",
+          "register": "neutral"
+        },
+        {
+          "text": "hier",
+          "en": "yesterday",
+          "example": "En contexte, on peut dire « hier ».",
+          "register": "neutral"
+        },
+        {
+          "text": "la semaine prochaine",
+          "en": "next week",
+          "example": "En contexte, on peut dire « la semaine prochaine ».",
+          "register": "neutral"
+        },
+        {
+          "text": "la semaine dernière",
+          "en": "last week",
+          "example": "En contexte, on peut dire « la semaine dernière ».",
+          "register": "neutral"
+        },
+        {
+          "text": "le week-end",
+          "en": "weekend",
+          "example": "J’aime le week-end.",
+          "register": "neutral"
+        },
+        {
+          "text": "tôt",
+          "en": "early",
+          "example": "Je le fais tôt.",
+          "register": "neutral"
+        },
+        {
+          "text": "tard",
+          "en": "late",
+          "example": "Je le fais tard.",
+          "register": "neutral"
+        }
+      ]
+    },
+    {
+      "id": "everyday_13_fr",
+      "title": "Questions & polite words",
+      "words": [
+        {
+          "text": "qui",
+          "en": "who",
+          "example": "En contexte, on peut dire « qui ».",
+          "register": "neutral"
+        },
+        {
+          "text": "quoi / que",
+          "en": "what",
+          "example": "En contexte, on peut dire « quoi / que ».",
+          "register": "neutral"
+        },
+        {
+          "text": "où",
+          "en": "where",
+          "example": "En contexte, on peut dire « où ».",
+          "register": "neutral"
+        },
+        {
+          "text": "quand",
+          "en": "when",
+          "example": "En contexte, on peut dire « quand ».",
+          "register": "neutral"
+        },
+        {
+          "text": "pourquoi",
+          "en": "why",
+          "example": "En contexte, on peut dire « pourquoi ».",
+          "register": "neutral"
+        },
+        {
+          "text": "comment",
+          "en": "how",
+          "example": "En contexte, on peut dire « comment ».",
+          "register": "neutral"
+        },
+        {
+          "text": "quel / quelle",
+          "en": "which",
+          "example": "En contexte, on peut dire « quel / quelle ».",
+          "register": "neutral"
+        },
+        {
+          "text": "combien",
+          "en": "how much",
+          "example": "En contexte, on peut dire « combien ».",
+          "register": "neutral"
+        },
+        {
+          "text": "encore",
+          "en": "again",
+          "example": "Je le fais encore.",
+          "register": "neutral"
+        },
+        {
+          "text": "désolé / désolée",
+          "en": "sorry",
+          "example": "En contexte, on peut dire « désolé / désolée ».",
+          "register": "neutral"
+        },
+        {
+          "text": "oui",
+          "en": "yes",
+          "example": "En contexte, on peut dire « oui ».",
+          "register": "neutral"
+        },
+        {
+          "text": "non",
+          "en": "no",
+          "example": "En contexte, on peut dire « non ».",
+          "register": "neutral"
+        }
+      ]
     }
   ],
   "phrases": [

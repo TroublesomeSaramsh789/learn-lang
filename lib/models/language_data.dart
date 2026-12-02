@@ -17,9 +17,12 @@ String _requiredText(JsonMap json, String label) {
   throw FormatException('$label is missing a valid "text" value.');
 }
 
-List<T> _requiredList<T>(JsonMap json, String key, String label, T Function(Object?) parse) {
+List<T> _requiredList<T>(
+    JsonMap json, String key, String label, T Function(Object?) parse) {
   final value = json[key];
-  if (value is! List) throw FormatException('$label must contain a "$key" list.');
+  if (value is! List) {
+    throw FormatException('$label must contain a "$key" list.');
+  }
   return value.map(parse).toList(growable: false);
 }
 
@@ -75,7 +78,8 @@ class AlphabetEntry {
 }
 
 class PronunciationTip {
-  const PronunciationTip({required this.text, required this.english, required this.example});
+  const PronunciationTip(
+      {required this.text, required this.english, required this.example});
 
   final String text;
   final String english;
@@ -95,12 +99,14 @@ class WordEntry {
   const WordEntry({
     required this.text,
     required this.english,
+    this.pronunciation = '',
     required this.example,
     required this.register,
   });
 
   final String text;
   final String english;
+  final String pronunciation;
   final String example;
   final String register;
 
@@ -109,6 +115,9 @@ class WordEntry {
     return WordEntry(
       text: _requiredText(json, 'Word entry'),
       english: _requiredString(json, 'en', 'Word entry'),
+      pronunciation: json['pronunciation'] is String
+          ? json['pronunciation'] as String
+          : '',
       example: _requiredString(json, 'example', 'Word entry'),
       register: _requiredString(json, 'register', 'Word entry'),
     );
@@ -116,7 +125,8 @@ class WordEntry {
 }
 
 class WordCategory {
-  const WordCategory({required this.id, required this.title, required this.words});
+  const WordCategory(
+      {required this.id, required this.title, required this.words});
 
   final String id;
   final String title;
@@ -137,6 +147,7 @@ class PhraseEntry {
     required this.situation,
     required this.text,
     required this.english,
+    this.pronunciation = '',
     required this.note,
     required this.register,
   });
@@ -144,6 +155,7 @@ class PhraseEntry {
   final String situation;
   final String text;
   final String english;
+  final String pronunciation;
   final String note;
   final String register;
 
@@ -153,6 +165,9 @@ class PhraseEntry {
       situation: _requiredString(json, 'situation', 'Phrase entry'),
       text: _requiredText(json, 'Phrase entry'),
       english: _requiredString(json, 'en', 'Phrase entry'),
+      pronunciation: json['pronunciation'] is String
+          ? json['pronunciation'] as String
+          : '',
       note: _requiredString(json, 'note', 'Phrase entry'),
       register: _requiredString(json, 'register', 'Phrase entry'),
     );
@@ -190,15 +205,18 @@ class LanguageData {
       nativeName: _requiredString(json, 'nativeName', 'Language data'),
       base: _requiredString(json, 'base', 'Language data'),
       ttsLocale: _requiredString(json, 'ttsLocale', 'Language data'),
-      alphabet: _requiredList(json, 'alphabet', 'Language data', AlphabetEntry.fromJson),
+      alphabet: _requiredList(
+          json, 'alphabet', 'Language data', AlphabetEntry.fromJson),
       pronunciationTips: _requiredList(
         json,
         'pronunciationTips',
         'Language data',
         PronunciationTip.fromJson,
       ),
-      categories: _requiredList(json, 'categories', 'Language data', WordCategory.fromJson),
-      phrases: _requiredList(json, 'phrases', 'Language data', PhraseEntry.fromJson),
+      categories: _requiredList(
+          json, 'categories', 'Language data', WordCategory.fromJson),
+      phrases:
+          _requiredList(json, 'phrases', 'Language data', PhraseEntry.fromJson),
     );
   }
 }

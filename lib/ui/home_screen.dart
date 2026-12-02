@@ -12,11 +12,13 @@ class HomeScreen extends StatefulWidget {
   const HomeScreen({
     required this.repository,
     required this.onOpenLanguage,
+    this.showBackButton = false,
     super.key,
   });
 
   final LanguageRepository repository;
   final OpenLanguageCallback onOpenLanguage;
+  final bool showBackButton;
 
   @override
   State<HomeScreen> createState() => _HomeScreenState();
@@ -29,12 +31,15 @@ class _HomeScreenState extends State<HomeScreen> {
   @override
   Widget build(BuildContext context) {
     return Scaffold(
+      appBar: widget.showBackButton
+          ? AppBar(title: const Text('Change language'))
+          : null,
       body: SafeArea(
         child: FutureBuilder<List<LanguageSummary>>(
           future: _languages,
           builder: (context, snapshot) {
             if (snapshot.hasError) {
-              return _LoadMessage(
+              return const _LoadMessage(
                 title: 'Could not load languages',
                 message: 'Check that the bundled language files are included.',
                 icon: Icons.cloud_off_rounded,
