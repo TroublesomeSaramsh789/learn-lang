@@ -1,0 +1,583 @@
+{
+  "id": "fr",
+  "name": "French",
+  "nativeName": "Français",
+  "base": "en",
+  "ttsLocale": "fr-FR",
+  "alphabet": [
+    {
+      "char": "A",
+      "name": "ah",
+      "hint": "Open a, similar to the a in father.",
+      "example": "ami"
+    },
+    {
+      "char": "B",
+      "name": "bay",
+      "hint": "Like English b.",
+      "example": "bonjour"
+    },
+    {
+      "char": "C",
+      "name": "say",
+      "hint": "Before e or i, c sounds like s; otherwise like k.",
+      "example": "café"
+    },
+    {
+      "char": "D",
+      "name": "day",
+      "hint": "Like English d.",
+      "example": "demain"
+    },
+    {
+      "char": "E",
+      "name": "euh",
+      "hint": "Often a soft, relaxed vowel.",
+      "example": "je"
+    },
+    {
+      "char": "F",
+      "name": "eff",
+      "hint": "Like English f.",
+      "example": "famille"
+    },
+    {
+      "char": "G",
+      "name": "zhay",
+      "hint": "Before e or i, g sounds like the s in measure.",
+      "example": "girafe"
+    },
+    {
+      "char": "H",
+      "name": "ahsh",
+      "hint": "Usually silent in French words.",
+      "example": "hôtel"
+    },
+    {
+      "char": "I",
+      "name": "ee",
+      "hint": "Like ee in see.",
+      "example": "ici"
+    },
+    {
+      "char": "J",
+      "name": "zhee",
+      "hint": "Like the s in measure.",
+      "example": "jour"
+    },
+    {
+      "char": "K",
+      "name": "kah",
+      "hint": "Mostly appears in borrowed words.",
+      "example": "kilo"
+    },
+    {
+      "char": "L",
+      "name": "ell",
+      "hint": "Like English l.",
+      "example": "livre"
+    },
+    {
+      "char": "M",
+      "name": "emm",
+      "hint": "Like English m.",
+      "example": "mère"
+    },
+    {
+      "char": "N",
+      "name": "enn",
+      "hint": "Like English n.",
+      "example": "non"
+    },
+    {
+      "char": "O",
+      "name": "oh",
+      "hint": "A rounded, steady o sound.",
+      "example": "orange"
+    },
+    {
+      "char": "P",
+      "name": "pay",
+      "hint": "Like English p, with little aspiration.",
+      "example": "pomme"
+    },
+    {
+      "char": "Q",
+      "name": "koo",
+      "hint": "Usually followed by u; together they sound like k.",
+      "example": "question"
+    },
+    {
+      "char": "R",
+      "name": "air",
+      "hint": "A voiced sound made toward the back of the mouth.",
+      "example": "rue"
+    },
+    {
+      "char": "S",
+      "name": "ess",
+      "hint": "Often like s; between vowels it can sound like z.",
+      "example": "soleil"
+    },
+    {
+      "char": "T",
+      "name": "tay",
+      "hint": "Like English t, with little aspiration.",
+      "example": "table"
+    },
+    {
+      "char": "U",
+      "name": "ü",
+      "hint": "Round the lips while saying ee.",
+      "example": "rue"
+    },
+    {
+      "char": "V",
+      "name": "vay",
+      "hint": "Like English v.",
+      "example": "ville"
+    },
+    {
+      "char": "W",
+      "name": "doo-bluh-vay",
+      "hint": "Mostly appears in borrowed words.",
+      "example": "wagon"
+    },
+    {
+      "char": "X",
+      "name": "eeks",
+      "hint": "Often ks, but pronunciation depends on the word.",
+      "example": "taxi"
+    },
+    {
+      "char": "Y",
+      "name": "ee-grek",
+      "hint": "Mostly appears in borrowed words and names.",
+      "example": "yaourt"
+    },
+    {
+      "char": "Z",
+      "name": "zed",
+      "hint": "Like English z.",
+      "example": "zéro"
+    },
+    {
+      "char": "É",
+      "name": "ay",
+      "hint": "A clear closed e sound.",
+      "example": "été"
+    },
+    {
+      "char": "È",
+      "name": "eh",
+      "hint": "An open e sound, like e in bed.",
+      "example": "père"
+    },
+    {
+      "char": "Ç",
+      "name": "seh-diy",
+      "hint": "The cedilla makes c sound like s before a, o, or u.",
+      "example": "garçon"
+    }
+  ],
+  "pronunciationTips": [
+    {
+      "text": "ou",
+      "en": "sounds like oo in food",
+      "example": "bonjour"
+    },
+    {
+      "text": "oi",
+      "en": "sounds roughly like wah",
+      "example": "moi"
+    },
+    {
+      "text": "ch",
+      "en": "sounds like sh",
+      "example": "chat"
+    },
+    {
+      "text": "gn",
+      "en": "sounds like ny in canyon",
+      "example": "montagne"
+    },
+    {
+      "text": "on / an",
+      "en": "vowel sounds are nasal; do not pronounce a final n strongly",
+      "example": "bon / enfant"
+    }
+  ],
+  "categories": [
+    {
+      "id": "greetings",
+      "title": "Greetings & introductions",
+      "words": [
+        {
+          "text": "bonjour",
+          "en": "hello / good morning",
+          "example": "Bonjour, madame.",
+          "register": "neutral"
+        },
+        {
+          "text": "salut",
+          "en": "hi / bye",
+          "example": "Salut, tu vas bien?",
+          "register": "casual"
+        },
+        {
+          "text": "bonsoir",
+          "en": "good evening",
+          "example": "Bonsoir, bienvenue.",
+          "register": "neutral"
+        },
+        {
+          "text": "au revoir",
+          "en": "goodbye",
+          "example": "Au revoir et à demain.",
+          "register": "neutral"
+        },
+        {
+          "text": "merci",
+          "en": "thank you",
+          "example": "Merci pour votre aide.",
+          "register": "neutral"
+        },
+        {
+          "text": "s’il vous plaît",
+          "en": "please",
+          "example": "Un café, s’il vous plaît.",
+          "register": "polite"
+        },
+        {
+          "text": "excusez-moi",
+          "en": "excuse me",
+          "example": "Excusez-moi, où est la gare?",
+          "register": "polite"
+        },
+        {
+          "text": "comment allez-vous?",
+          "en": "how are you?",
+          "example": "Bonjour, comment allez-vous?",
+          "register": "polite"
+        },
+        {
+          "text": "je m’appelle",
+          "en": "my name is",
+          "example": "Je m’appelle Amira.",
+          "register": "neutral"
+        },
+        {
+          "text": "enchanté / enchantée",
+          "en": "nice to meet you",
+          "example": "Enchantée, je suis ravie de vous rencontrer.",
+          "register": "polite"
+        }
+      ]
+    },
+    {
+      "id": "food",
+      "title": "Food & cafés",
+      "words": [
+        {
+          "text": "le café",
+          "en": "coffee / café",
+          "example": "Je prends un café sans sucre.",
+          "register": "neutral"
+        },
+        {
+          "text": "le thé",
+          "en": "tea",
+          "example": "Vous avez du thé vert?",
+          "register": "neutral"
+        },
+        {
+          "text": "l’eau (f.)",
+          "en": "water",
+          "example": "Une bouteille d’eau, s’il vous plaît.",
+          "register": "polite"
+        },
+        {
+          "text": "le pain",
+          "en": "bread",
+          "example": "Le pain est encore chaud.",
+          "register": "neutral"
+        },
+        {
+          "text": "le fromage",
+          "en": "cheese",
+          "example": "Ce fromage vient de Normandie.",
+          "register": "neutral"
+        },
+        {
+          "text": "le menu",
+          "en": "menu",
+          "example": "Est-ce que je peux voir le menu?",
+          "register": "polite"
+        },
+        {
+          "text": "l’addition (f.)",
+          "en": "bill / check",
+          "example": "L’addition, s’il vous plaît.",
+          "register": "polite"
+        },
+        {
+          "text": "délicieux / délicieuse",
+          "en": "delicious",
+          "example": "Cette soupe est délicieuse.",
+          "register": "neutral"
+        },
+        {
+          "text": "commander",
+          "en": "to order",
+          "example": "Nous voudrions commander maintenant.",
+          "register": "neutral"
+        },
+        {
+          "text": "sans",
+          "en": "without",
+          "example": "Un sandwich sans oignons, merci.",
+          "register": "neutral"
+        }
+      ]
+    },
+    {
+      "id": "travel",
+      "title": "Travel & directions",
+      "words": [
+        {
+          "text": "la gare",
+          "en": "train station",
+          "example": "La gare est près du centre.",
+          "register": "neutral"
+        },
+        {
+          "text": "le billet",
+          "en": "ticket",
+          "example": "J’achète un billet pour Lyon.",
+          "register": "neutral"
+        },
+        {
+          "text": "le train",
+          "en": "train",
+          "example": "Le train part à neuf heures.",
+          "register": "neutral"
+        },
+        {
+          "text": "l’arrêt (m.)",
+          "en": "stop",
+          "example": "L’arrêt de bus est devant la banque.",
+          "register": "neutral"
+        },
+        {
+          "text": "à gauche",
+          "en": "to the left",
+          "example": "Tournez à gauche après le pont.",
+          "register": "neutral"
+        },
+        {
+          "text": "à droite",
+          "en": "to the right",
+          "example": "La pharmacie est à droite.",
+          "register": "neutral"
+        },
+        {
+          "text": "tout droit",
+          "en": "straight ahead",
+          "example": "Continuez tout droit pendant cinq minutes.",
+          "register": "neutral"
+        },
+        {
+          "text": "près de",
+          "en": "near",
+          "example": "L’hôtel est près de la gare.",
+          "register": "neutral"
+        },
+        {
+          "text": "loin de",
+          "en": "far from",
+          "example": "Le musée n’est pas loin d’ici.",
+          "register": "neutral"
+        },
+        {
+          "text": "où se trouve…?",
+          "en": "where is…?",
+          "example": "Excusez-moi, où se trouve la poste?",
+          "register": "polite"
+        }
+      ]
+    },
+    {
+      "id": "daily",
+      "title": "Everyday words & verbs",
+      "words": [
+        {
+          "text": "aujourd’hui",
+          "en": "today",
+          "example": "Aujourd’hui, je travaille à la maison.",
+          "register": "neutral"
+        },
+        {
+          "text": "demain",
+          "en": "tomorrow",
+          "example": "On se voit demain matin.",
+          "register": "neutral"
+        },
+        {
+          "text": "maintenant",
+          "en": "now",
+          "example": "Je suis disponible maintenant.",
+          "register": "neutral"
+        },
+        {
+          "text": "toujours",
+          "en": "always / still",
+          "example": "Elle prend toujours le même bus.",
+          "register": "neutral"
+        },
+        {
+          "text": "parler",
+          "en": "to speak",
+          "example": "Nous parlons français en classe.",
+          "register": "neutral"
+        },
+        {
+          "text": "comprendre",
+          "en": "to understand",
+          "example": "Je comprends la question.",
+          "register": "neutral"
+        },
+        {
+          "text": "avoir besoin de",
+          "en": "to need",
+          "example": "J’ai besoin d’un peu de temps.",
+          "register": "neutral"
+        },
+        {
+          "text": "chercher",
+          "en": "to look for",
+          "example": "Je cherche une pharmacie.",
+          "register": "neutral"
+        },
+        {
+          "text": "ensemble",
+          "en": "together",
+          "example": "Nous étudions ensemble.",
+          "register": "neutral"
+        },
+        {
+          "text": "peut-être",
+          "en": "maybe",
+          "example": "Peut-être qu’il viendra ce soir.",
+          "register": "neutral"
+        }
+      ]
+    }
+  ],
+  "phrases": [
+    {
+      "situation": "Meeting someone",
+      "text": "Je viens de Montréal.",
+      "en": "I’m from Montreal.",
+      "note": "Use venir de + place to say where you are from.",
+      "register": "neutral"
+    },
+    {
+      "situation": "Meeting someone",
+      "text": "Qu’est-ce que vous faites dans la vie?",
+      "en": "What do you do for a living?",
+      "note": "A polite way to ask about someone’s work.",
+      "register": "polite"
+    },
+    {
+      "situation": "Meeting someone",
+      "text": "Je suis ici pour apprendre le français.",
+      "en": "I’m here to learn French.",
+      "note": "Pour + infinitive explains purpose.",
+      "register": "neutral"
+    },
+    {
+      "situation": "At a café",
+      "text": "Je voudrais un thé et un croissant.",
+      "en": "I would like a tea and a croissant.",
+      "note": "Je voudrais is a polite way to order.",
+      "register": "polite"
+    },
+    {
+      "situation": "At a café",
+      "text": "Est-ce que vous avez une table pour deux?",
+      "en": "Do you have a table for two?",
+      "note": "Est-ce que introduces a yes-or-no question.",
+      "register": "polite"
+    },
+    {
+      "situation": "At a café",
+      "text": "Tout était très bon, merci.",
+      "en": "Everything was very good, thank you.",
+      "note": "A friendly comment after a meal.",
+      "register": "neutral"
+    },
+    {
+      "situation": "Getting around",
+      "text": "Combien de temps faut-il pour y aller?",
+      "en": "How long does it take to get there?",
+      "note": "Combien de temps asks about duration.",
+      "register": "neutral"
+    },
+    {
+      "situation": "Getting around",
+      "text": "Je voudrais acheter un billet aller-retour.",
+      "en": "I would like to buy a return ticket.",
+      "note": "Aller-retour means round trip.",
+      "register": "polite"
+    },
+    {
+      "situation": "Getting around",
+      "text": "À quelle heure arrive le prochain bus?",
+      "en": "What time does the next bus arrive?",
+      "note": "À quelle heure asks at what time.",
+      "register": "neutral"
+    },
+    {
+      "situation": "Shopping",
+      "text": "Combien ça coûte?",
+      "en": "How much does it cost?",
+      "note": "A common question about price.",
+      "register": "neutral"
+    },
+    {
+      "situation": "Shopping",
+      "text": "Je peux payer par carte?",
+      "en": "Can I pay by card?",
+      "note": "Par carte means by card.",
+      "register": "neutral"
+    },
+    {
+      "situation": "Shopping",
+      "text": "Je regarde seulement, merci.",
+      "en": "I’m just looking, thank you.",
+      "note": "A polite response to a shop assistant.",
+      "register": "neutral"
+    },
+    {
+      "situation": "When you need help",
+      "text": "Pouvez-vous parler plus lentement?",
+      "en": "Can you speak more slowly?",
+      "note": "Formal request; use peux-tu with a friend.",
+      "register": "polite"
+    },
+    {
+      "situation": "When you need help",
+      "text": "Je n’ai pas compris.",
+      "en": "I didn’t understand.",
+      "note": "A simple way to ask for repetition.",
+      "register": "neutral"
+    },
+    {
+      "situation": "When you need help",
+      "text": "Comment dit-on … en français?",
+      "en": "How do you say … in French?",
+      "note": "Replace the dots with the word you want to learn.",
+      "register": "neutral"
+    }
+  ]
+}

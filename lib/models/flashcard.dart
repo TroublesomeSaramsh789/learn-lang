@@ -18,7 +18,7 @@ class Flashcard {
         for (final category in language.categories)
           for (final word in category.words)
             Flashcard(
-              id: '${language.id}/${category.id}/${word.german}',
+              id: '${language.id}/${category.id}/${word.text}',
               category: category.title,
               word: word,
             ),

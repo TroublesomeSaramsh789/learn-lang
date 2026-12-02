@@ -1,0 +1,553 @@
+{
+  "id": "zh",
+  "name": "Chinese (Mandarin)",
+  "nativeName": "中文",
+  "base": "en",
+  "ttsLocale": "zh-CN",
+  "alphabet": [
+    {
+      "char": "ā",
+      "name": "first tone",
+      "hint": "High and level; keep the pitch steady.",
+      "example": "妈 mā"
+    },
+    {
+      "char": "á",
+      "name": "second tone",
+      "hint": "Rise in pitch, like asking “what?”",
+      "example": "麻 má"
+    },
+    {
+      "char": "ǎ",
+      "name": "third tone",
+      "hint": "Fall then rise; often shortened before another third tone.",
+      "example": "马 mǎ"
+    },
+    {
+      "char": "à",
+      "name": "fourth tone",
+      "hint": "A short, strong falling tone.",
+      "example": "骂 mà"
+    },
+    {
+      "char": "a",
+      "name": "neutral tone",
+      "hint": "Light and unstressed; pitch depends on context.",
+      "example": "吗 ma"
+    },
+    {
+      "char": "b",
+      "name": "initial b",
+      "hint": "Unaspirated, between English b and p.",
+      "example": "八 bā"
+    },
+    {
+      "char": "p",
+      "name": "initial p",
+      "hint": "A strong puff of air follows the sound.",
+      "example": "怕 pà"
+    },
+    {
+      "char": "m",
+      "name": "initial m",
+      "hint": "Like English m.",
+      "example": "妈 mā"
+    },
+    {
+      "char": "f",
+      "name": "initial f",
+      "hint": "Like English f.",
+      "example": "饭 fàn"
+    },
+    {
+      "char": "d",
+      "name": "initial d",
+      "hint": "Unaspirated, between English d and t.",
+      "example": "大 dà"
+    },
+    {
+      "char": "t",
+      "name": "initial t",
+      "hint": "A strong puff of air follows the sound.",
+      "example": "他 tā"
+    },
+    {
+      "char": "n",
+      "name": "initial n",
+      "hint": "Like English n.",
+      "example": "你 nǐ"
+    },
+    {
+      "char": "l",
+      "name": "initial l",
+      "hint": "Like English l.",
+      "example": "来 lái"
+    },
+    {
+      "char": "zh",
+      "name": "retroflex initial",
+      "hint": "Curl the tongue tip slightly back.",
+      "example": "中 zhōng"
+    },
+    {
+      "char": "ch",
+      "name": "retroflex initial",
+      "hint": "Aspirated retroflex sound.",
+      "example": "吃 chī"
+    },
+    {
+      "char": "sh",
+      "name": "retroflex initial",
+      "hint": "Curl the tongue tip back while making sh.",
+      "example": "是 shì"
+    },
+    {
+      "char": "j",
+      "name": "fronted initial",
+      "hint": "Keep the tongue forward; only before i or ü sounds.",
+      "example": "家 jiā"
+    },
+    {
+      "char": "q",
+      "name": "fronted aspirated initial",
+      "hint": "Aspirated sound before i or ü sounds.",
+      "example": "去 qù"
+    },
+    {
+      "char": "x",
+      "name": "fronted initial",
+      "hint": "Soft hiss before i or ü sounds.",
+      "example": "小 xiǎo"
+    },
+    {
+      "char": "an",
+      "name": "final",
+      "hint": "A simple final ending with n.",
+      "example": "三 sān"
+    },
+    {
+      "char": "ang",
+      "name": "final",
+      "hint": "Open vowel ending with ng.",
+      "example": "上 shàng"
+    },
+    {
+      "char": "iao",
+      "name": "final",
+      "hint": "A glide that sounds roughly like “ee-ow”.",
+      "example": "小 xiǎo"
+    },
+    {
+      "char": "ü",
+      "name": "rounded vowel",
+      "hint": "Say ee while rounding your lips.",
+      "example": "女 nǚ"
+    },
+    {
+      "char": "er",
+      "name": "r-colored final",
+      "hint": "A final with a curled or colored r sound.",
+      "example": "二 èr"
+    }
+  ],
+  "pronunciationTips": [
+    {
+      "text": "四声",
+      "en": "Mandarin uses four main tones plus a neutral tone; tone changes meaning.",
+      "example": "mā / má / mǎ / mà"
+    },
+    {
+      "text": "不 bù",
+      "en": "Usually changes to bú before a fourth-tone syllable.",
+      "example": "bú shì (不是)"
+    },
+    {
+      "text": "一 yī",
+      "en": "Its tone changes in speech before other tones.",
+      "example": "yí ge (一个)"
+    },
+    {
+      "text": "Third-tone pairs",
+      "en": "When two third tones meet, the first is usually pronounced like second tone.",
+      "example": "你好 nǐ hǎo → ní hǎo"
+    },
+    {
+      "text": "Pinyin",
+      "en": "Pinyin is a pronunciation guide; learn the tone marks along with each syllable.",
+      "example": "谢谢 xièxie"
+    }
+  ],
+  "categories": [
+    {
+      "id": "greetings",
+      "title": "Greetings & introductions",
+      "words": [
+        {
+          "text": "你好",
+          "en": "hello",
+          "example": "你好！我叫安娜。",
+          "register": "neutral"
+        },
+        {
+          "text": "您好",
+          "en": "hello (polite)",
+          "example": "您好，请问您贵姓？",
+          "register": "polite"
+        },
+        {
+          "text": "早上好",
+          "en": "good morning",
+          "example": "早上好，我们出发吧。",
+          "register": "neutral"
+        },
+        {
+          "text": "晚上好",
+          "en": "good evening",
+          "example": "晚上好，欢迎你们。",
+          "register": "neutral"
+        },
+        {
+          "text": "再见",
+          "en": "goodbye",
+          "example": "明天见，再见。",
+          "register": "neutral"
+        },
+        {
+          "text": "谢谢",
+          "en": "thank you",
+          "example": "谢谢你的帮助。",
+          "register": "neutral"
+        },
+        {
+          "text": "不客气",
+          "en": "you’re welcome",
+          "example": "不客气，很高兴帮忙。",
+          "register": "neutral"
+        },
+        {
+          "text": "对不起",
+          "en": "sorry",
+          "example": "对不起，我来晚了。",
+          "register": "neutral"
+        },
+        {
+          "text": "请问",
+          "en": "may I ask…?",
+          "example": "请问，地铁站在哪里？",
+          "register": "polite"
+        },
+        {
+          "text": "我叫…",
+          "en": "my name is…",
+          "example": "你好，我叫李明。",
+          "register": "neutral"
+        }
+      ]
+    },
+    {
+      "id": "food",
+      "title": "Food & cafés",
+      "words": [
+        {
+          "text": "咖啡",
+          "en": "coffee",
+          "example": "我要一杯咖啡。",
+          "register": "neutral"
+        },
+        {
+          "text": "茶",
+          "en": "tea",
+          "example": "请给我一杯茶。",
+          "register": "polite"
+        },
+        {
+          "text": "水",
+          "en": "water",
+          "example": "可以给我一瓶水吗？",
+          "register": "neutral"
+        },
+        {
+          "text": "米饭",
+          "en": "cooked rice",
+          "example": "我们晚饭吃米饭。",
+          "register": "neutral"
+        },
+        {
+          "text": "面条",
+          "en": "noodles",
+          "example": "这家店的面条很好吃。",
+          "register": "neutral"
+        },
+        {
+          "text": "菜单",
+          "en": "menu",
+          "example": "请给我看一下菜单。",
+          "register": "polite"
+        },
+        {
+          "text": "买单",
+          "en": "pay the bill",
+          "example": "服务员，我们要买单。",
+          "register": "polite"
+        },
+        {
+          "text": "好吃",
+          "en": "tasty",
+          "example": "这个饺子真好吃。",
+          "register": "neutral"
+        },
+        {
+          "text": "点菜",
+          "en": "to order food",
+          "example": "我们现在可以点菜吗？",
+          "register": "neutral"
+        },
+        {
+          "text": "不要辣",
+          "en": "not spicy, please",
+          "example": "我要这个，不要辣。",
+          "register": "neutral"
+        }
+      ]
+    },
+    {
+      "id": "travel",
+      "title": "Travel & directions",
+      "words": [
+        {
+          "text": "火车站",
+          "en": "train station",
+          "example": "火车站离这里很近。",
+          "register": "neutral"
+        },
+        {
+          "text": "地铁",
+          "en": "subway",
+          "example": "我们坐地铁去市中心。",
+          "register": "neutral"
+        },
+        {
+          "text": "公交车",
+          "en": "bus",
+          "example": "公交车五分钟后到。",
+          "register": "neutral"
+        },
+        {
+          "text": "机场",
+          "en": "airport",
+          "example": "机场离市区很远。",
+          "register": "neutral"
+        },
+        {
+          "text": "车票",
+          "en": "ticket",
+          "example": "我想买一张去上海的车票。",
+          "register": "neutral"
+        },
+        {
+          "text": "左边",
+          "en": "left side",
+          "example": "银行在左边。",
+          "register": "neutral"
+        },
+        {
+          "text": "右边",
+          "en": "right side",
+          "example": "饭店在右边。",
+          "register": "neutral"
+        },
+        {
+          "text": "一直走",
+          "en": "go straight",
+          "example": "一直走，然后在路口左转。",
+          "register": "neutral"
+        },
+        {
+          "text": "附近",
+          "en": "nearby",
+          "example": "附近有药店吗？",
+          "register": "neutral"
+        },
+        {
+          "text": "在哪里？",
+          "en": "where is it?",
+          "example": "请问，洗手间在哪里？",
+          "register": "polite"
+        }
+      ]
+    },
+    {
+      "id": "daily",
+      "title": "Everyday words & verbs",
+      "words": [
+        {
+          "text": "今天",
+          "en": "today",
+          "example": "今天我在家学习。",
+          "register": "neutral"
+        },
+        {
+          "text": "明天",
+          "en": "tomorrow",
+          "example": "我们明天上午见。",
+          "register": "neutral"
+        },
+        {
+          "text": "现在",
+          "en": "now",
+          "example": "你现在有时间吗？",
+          "register": "neutral"
+        },
+        {
+          "text": "常常",
+          "en": "often",
+          "example": "她常常坐地铁上班。",
+          "register": "neutral"
+        },
+        {
+          "text": "学习",
+          "en": "to study / learn",
+          "example": "我每天学习中文。",
+          "register": "neutral"
+        },
+        {
+          "text": "说",
+          "en": "to speak / say",
+          "example": "他会说三种语言。",
+          "register": "neutral"
+        },
+        {
+          "text": "需要",
+          "en": "to need",
+          "example": "我需要一点儿时间。",
+          "register": "neutral"
+        },
+        {
+          "text": "觉得",
+          "en": "to feel / think",
+          "example": "我觉得这个办法很好。",
+          "register": "neutral"
+        },
+        {
+          "text": "一起",
+          "en": "together",
+          "example": "我们一起练习吧。",
+          "register": "neutral"
+        },
+        {
+          "text": "可能",
+          "en": "possibly / maybe",
+          "example": "他可能今天晚上来。",
+          "register": "neutral"
+        }
+      ]
+    }
+  ],
+  "phrases": [
+    {
+      "situation": "Meeting someone",
+      "text": "你是哪里人？",
+      "en": "Where are you from?",
+      "note": "Literally asks which place you are from; use a friendly tone.",
+      "register": "casual"
+    },
+    {
+      "situation": "Meeting someone",
+      "text": "我来自伦敦。",
+      "en": "I’m from London.",
+      "note": "来自 means to come from.",
+      "register": "neutral"
+    },
+    {
+      "situation": "Meeting someone",
+      "text": "你做什么工作？",
+      "en": "What do you do for work?",
+      "note": "A common question about someone’s job.",
+      "register": "casual"
+    },
+    {
+      "situation": "At a café",
+      "text": "请给我一杯茶和一个面包。",
+      "en": "Please give me a tea and a bread roll.",
+      "note": "请 makes the request more polite.",
+      "register": "polite"
+    },
+    {
+      "situation": "At a café",
+      "text": "可以看一下菜单吗？",
+      "en": "May I have a look at the menu?",
+      "note": "可以吗 is a useful pattern for asking permission.",
+      "register": "neutral"
+    },
+    {
+      "situation": "At a café",
+      "text": "这个很好吃，谢谢。",
+      "en": "This is very tasty, thank you.",
+      "note": "Use 这个 for this item or dish.",
+      "register": "neutral"
+    },
+    {
+      "situation": "Getting around",
+      "text": "去机场要多长时间？",
+      "en": "How long does it take to get to the airport?",
+      "note": "多长时间 asks about duration.",
+      "register": "neutral"
+    },
+    {
+      "situation": "Getting around",
+      "text": "请问，去火车站怎么走？",
+      "en": "Excuse me, how do I get to the train station?",
+      "note": "怎么走 asks how to get somewhere.",
+      "register": "polite"
+    },
+    {
+      "situation": "Getting around",
+      "text": "下一班地铁几点到？",
+      "en": "What time does the next subway arrive?",
+      "note": "几点 asks what time.",
+      "register": "neutral"
+    },
+    {
+      "situation": "Shopping",
+      "text": "这个多少钱？",
+      "en": "How much is this?",
+      "note": "A standard way to ask the price.",
+      "register": "neutral"
+    },
+    {
+      "situation": "Shopping",
+      "text": "可以刷卡吗？",
+      "en": "Can I pay by card?",
+      "note": "刷卡 means to pay by card.",
+      "register": "neutral"
+    },
+    {
+      "situation": "Shopping",
+      "text": "我只是看看，谢谢。",
+      "en": "I’m just looking, thank you.",
+      "note": "A polite way to browse without help.",
+      "register": "neutral"
+    },
+    {
+      "situation": "When you need help",
+      "text": "请说慢一点儿。",
+      "en": "Please speak a little more slowly.",
+      "note": "慢一点儿 means a little slower.",
+      "register": "polite"
+    },
+    {
+      "situation": "When you need help",
+      "text": "我没听懂。",
+      "en": "I didn’t understand what I heard.",
+      "note": "没听懂 means did not hear and understand.",
+      "register": "neutral"
+    },
+    {
+      "situation": "When you need help",
+      "text": "这个用中文怎么说？",
+      "en": "How do you say this in Chinese?",
+      "note": "Replace 这个 with the thing you want to name.",
+      "register": "neutral"
+    }
+  ]
+}

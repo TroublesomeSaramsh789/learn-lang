@@ -22,7 +22,7 @@ class LanguageRepository {
   }
 
   Future<LanguageData> loadLanguage(String id) async {
-    if (!RegExp(r'^[a-z]{2,3}$').hasMatch(id)) {
+    if (!RegExp(r'^[a-z]{2,5}$').hasMatch(id)) {
       throw const FormatException('The language identifier is invalid.');
     }
     try {

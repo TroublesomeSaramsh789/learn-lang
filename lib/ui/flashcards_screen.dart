@@ -198,7 +198,7 @@ class _FlashcardsScreenState extends State<FlashcardsScreen> {
             ),
             const SizedBox(height: 8),
             Text(
-              'Recall the German word, reveal the answer, then choose how well you knew it. Your ratings schedule the next review.',
+              'Recall the ${widget.language.name} word, reveal the answer, then choose how well you knew it. Your ratings schedule the next review.',
               style: theme.textTheme.bodyLarge?.copyWith(
                 color: theme.colorScheme.onSurfaceVariant,
                 height: 1.45,
@@ -286,12 +286,15 @@ class _FlashcardsScreenState extends State<FlashcardsScreen> {
                   child: ConstrainedBox(
                     constraints:
                         const BoxConstraints(maxWidth: 560, maxHeight: 520),
-                    child: _FlashcardFace(
-                      card: card,
-                      isAnswerVisible: _isAnswerVisible,
-                      onFlip: () =>
-                          setState(() => _isAnswerVisible = !_isAnswerVisible),
-                      onSpeak: () => _speak(card.word.german),
+                    child: SizedBox.expand(
+                      child: _FlashcardFace(
+                        card: card,
+                        isAnswerVisible: _isAnswerVisible,
+                        onFlip: () => setState(
+                          () => _isAnswerVisible = !_isAnswerVisible,
+                        ),
+                        onSpeak: () => _speak(card.word.text),
+                      ),
                     ),
                   ),
                 ),
@@ -561,7 +564,7 @@ class _FlashcardFace extends StatelessWidget {
         ),
         const SizedBox(height: 28),
         Text(
-          card.word.german,
+          card.word.text,
           textAlign: TextAlign.center,
           style: theme.textTheme.displaySmall?.copyWith(
             fontWeight: FontWeight.w900,
@@ -570,7 +573,7 @@ class _FlashcardFace extends StatelessWidget {
           ),
         ),
         const SizedBox(height: 12),
-        SpeakButton(onPressed: onSpeak, label: 'Hear ${card.word.german}'),
+        SpeakButton(onPressed: onSpeak, label: 'Hear ${card.word.text}'),
         const SizedBox(height: 18),
         Text(
           'Try to recall the meaning, then tap to reveal.',

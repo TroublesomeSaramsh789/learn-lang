@@ -15,13 +15,13 @@ class AlphabetContent extends StatelessWidget {
     return ListView(
       padding: const EdgeInsets.fromLTRB(18, 20, 18, 32),
       children: [
-        Text('Meet the sounds',
+        Text('Writing system & sounds',
             style: Theme.of(context).textTheme.headlineSmall?.copyWith(
                   fontWeight: FontWeight.w800,
                 )),
         const SizedBox(height: 6),
         Text(
-            'Tap a letter to hear its name. Each card includes a quick sound clue.',
+            'Explore the writing system and tap an entry to hear it. Each card includes a pronunciation clue.',
             style: Theme.of(context).textTheme.bodyMedium?.copyWith(
                   color: Theme.of(context).colorScheme.onSurfaceVariant,
                 )),
@@ -93,7 +93,7 @@ class AlphabetContent extends StatelessWidget {
         ),
         if (language.pronunciationTips.isNotEmpty) ...[
           const SizedBox(height: 28),
-          const SectionLabel('Sound shortcuts'),
+          const SectionLabel('Pronunciation shortcuts'),
           for (final tip in language.pronunciationTips)
             Card(
               margin: const EdgeInsets.only(bottom: 9),
@@ -109,7 +109,7 @@ class AlphabetContent extends StatelessWidget {
                         color: const Color(0xFFE9ECFF),
                         borderRadius: BorderRadius.circular(10),
                       ),
-                      child: Text(tip.german,
+                      child: Text(tip.text,
                           style:
                               Theme.of(context).textTheme.titleSmall?.copyWith(
                                     color: const Color(0xFF3C4EB1),
@@ -185,7 +185,7 @@ class WordCategoryContent extends StatelessWidget {
                           spacing: 9,
                           runSpacing: 5,
                           children: [
-                            Text(word.german,
+                            Text(word.text,
                                 style: Theme.of(context)
                                     .textTheme
                                     .titleMedium
@@ -216,8 +216,8 @@ class WordCategoryContent extends StatelessWidget {
                     ),
                   ),
                   SpeakButton(
-                    label: 'Hear ${word.german}',
-                    onPressed: () => onSpeak(word.german),
+                    label: 'Hear ${word.text}',
+                    onPressed: () => onSpeak(word.text),
                   ),
                 ],
               ),
@@ -267,7 +267,7 @@ class PhraseListContent extends StatelessWidget {
                     child: Column(
                       crossAxisAlignment: CrossAxisAlignment.start,
                       children: [
-                        Text(phrase.german,
+                        Text(phrase.text,
                             style: Theme.of(context)
                                 .textTheme
                                 .titleMedium
@@ -298,8 +298,8 @@ class PhraseListContent extends StatelessWidget {
                     ),
                   ),
                   SpeakButton(
-                    label: 'Hear phrase: ${phrase.german}',
-                    onPressed: () => onSpeak(phrase.german),
+                    label: 'Hear phrase: ${phrase.text}',
+                    onPressed: () => onSpeak(phrase.text),
                   ),
                 ],
               ),

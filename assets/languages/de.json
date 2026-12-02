@@ -593,6 +593,42 @@
         { "de": "die App", "en": "app", "example": "Die App ist kostenlos.", "register": "neutral" },
         { "de": "der Link", "en": "link", "example": "Ich schicke dir den Link.", "register": "neutral" }
       ]
+    },
+    {
+      "id": "work",
+      "title": "Work & appointments",
+      "words": [
+        { "de": "die Arbeit", "en": "work", "example": "Ich gehe um acht Uhr zur Arbeit.", "register": "neutral" },
+        { "de": "der Beruf", "en": "profession / occupation", "example": "Was bist du von Beruf?", "register": "neutral" },
+        { "de": "das Büro", "en": "office", "example": "Heute arbeite ich im Büro.", "register": "neutral" },
+        { "de": "der Kollege", "en": "male colleague", "example": "Mein Kollege hilft mir bei der Aufgabe.", "register": "neutral" },
+        { "de": "die Kollegin", "en": "female colleague", "example": "Meine Kollegin kommt aus Bonn.", "register": "neutral" },
+        { "de": "der Termin", "en": "appointment", "example": "Ich habe morgen einen Termin beim Zahnarzt.", "register": "neutral" },
+        { "de": "die Besprechung", "en": "meeting", "example": "Die Besprechung beginnt um zehn.", "register": "neutral" },
+        { "de": "die Aufgabe", "en": "task / assignment", "example": "Diese Aufgabe ist nicht schwierig.", "register": "neutral" },
+        { "de": "die Pause", "en": "break", "example": "Wir machen jetzt eine kurze Pause.", "register": "neutral" },
+        { "de": "der Urlaub", "en": "holiday / vacation", "example": "Im August habe ich zwei Wochen Urlaub.", "register": "neutral" },
+        { "de": "verdienen", "en": "to earn", "example": "Sie verdient ihr eigenes Geld.", "register": "neutral" },
+        { "de": "unterschreiben", "en": "to sign", "example": "Bitte unterschreiben Sie hier.", "register": "polite" }
+      ]
+    },
+    {
+      "id": "connectors",
+      "title": "Sentence connectors",
+      "words": [
+        { "de": "und", "en": "and", "example": "Mia und Tom lernen Deutsch.", "register": "neutral" },
+        { "de": "aber", "en": "but", "example": "Ich bin müde, aber ich helfe dir.", "register": "neutral" },
+        { "de": "oder", "en": "or", "example": "Möchtest du Tee oder Kaffee?", "register": "neutral" },
+        { "de": "denn", "en": "because / for", "example": "Ich bleibe zu Hause, denn ich bin krank.", "register": "neutral" },
+        { "de": "deshalb", "en": "therefore / that's why", "example": "Der Bus ist spät, deshalb nehmen wir ein Taxi.", "register": "neutral" },
+        { "de": "trotzdem", "en": "nevertheless / still", "example": "Es regnet, trotzdem gehen wir spazieren.", "register": "neutral" },
+        { "de": "zuerst", "en": "first", "example": "Zuerst frühstücke ich, dann gehe ich zur Arbeit.", "register": "neutral" },
+        { "de": "danach", "en": "after that", "example": "Wir essen zu Mittag und danach lernen wir.", "register": "neutral" },
+        { "de": "weil", "en": "because", "example": "Ich lerne Deutsch, weil ich in Berlin wohne.", "register": "neutral" },
+        { "de": "dass", "en": "that (introduces a clause)", "example": "Ich glaube, dass der Zug gleich kommt.", "register": "neutral" },
+        { "de": "wenn", "en": "if / when", "example": "Wenn ich Zeit habe, rufe ich dich an.", "register": "neutral" },
+        { "de": "deswegen", "en": "for that reason", "example": "Ich habe viel zu tun, deswegen bleibe ich heute hier.", "register": "neutral" }
+      ]
     }
   ],
   "phrases": [
@@ -695,6 +731,48 @@
     { "situation": "At a café", "de": "Kann ich bitte die Getränkekarte sehen?", "en": "Could I see the drinks menu, please?", "note": "A polite request to a server.", "register": "polite" },
     { "situation": "At a café", "de": "Für mich einen Tee, bitte.", "en": "A tea for me, please.", "note": "A short way to order a drink.", "register": "polite" },
     { "situation": "At a café", "de": "Könnten wir bitte zahlen?", "en": "Could we pay, please?", "note": "Polite way to ask for the bill.", "register": "polite" },
-    { "situation": "At a café", "de": "War alles in Ordnung?", "en": "Was everything okay?", "note": "A question you may hear from a server.", "register": "polite" }
+    { "situation": "At a café", "de": "War alles in Ordnung?", "en": "Was everything okay?", "note": "A question you may hear from a server.", "register": "polite" },
+    { "situation": "At work", "de": "Können wir einen Termin vereinbaren?", "en": "Can we arrange an appointment?", "note": "Vereinbaren means to arrange or agree on a time; use Sie for a formal conversation.", "register": "polite" },
+    { "situation": "At work", "de": "Ich schicke Ihnen die Datei heute Nachmittag.", "en": "I'll send you the file this afternoon.", "note": "Ihnen is the formal you; schicken means to send.", "register": "polite" },
+    { "situation": "At work", "de": "Könnten Sie das bitte wiederholen?", "en": "Could you repeat that, please?", "note": "A polite request when you did not hear something clearly.", "register": "polite" },
+    { "situation": "At work", "de": "Ich bin mit der Aufgabe fast fertig.", "en": "I'm almost finished with the task.", "note": "Fast fertig means almost finished.", "register": "neutral" },
+    { "situation": "At work", "de": "Wann passt es Ihnen am besten?", "en": "When works best for you?", "note": "A formal way to ask someone to choose a convenient time.", "register": "polite" },
+    { "situation": "At work", "de": "Ich arbeite heute von zu Hause.", "en": "I'm working from home today.", "note": "Von zu Hause means from home; arbeiten is the verb to work.", "register": "neutral" },
+    { "situation": "Making an appointment", "de": "Haben Sie am Dienstag noch einen Termin frei?", "en": "Do you still have an appointment available on Tuesday?", "note": "Use this to ask a clinic or office about availability.", "register": "polite" },
+    { "situation": "Making an appointment", "de": "Ich muss meinen Termin leider absagen.", "en": "Unfortunately, I have to cancel my appointment.", "note": "Absagen means to cancel; meinen Termin is my appointment.", "register": "polite" },
+    { "situation": "Making an appointment", "de": "Können wir den Termin auf nächste Woche verschieben?", "en": "Can we move the appointment to next week?", "note": "Auf nächste Woche means to next week.", "register": "neutral" },
+    { "situation": "Making an appointment", "de": "Um wie viel Uhr soll ich da sein?", "en": "What time should I be there?", "note": "Soll ich asks what you should do; da sein means to be there.", "register": "polite" },
+    { "situation": "At a hotel", "de": "Ich habe ein Zimmer auf den Namen Patel reserviert.", "en": "I reserved a room under the name Patel.", "note": "Auf den Namen is the usual phrase for a reservation under a name.", "register": "polite" },
+    { "situation": "At a hotel", "de": "Wann gibt es Frühstück?", "en": "When is breakfast served?", "note": "A concise question about breakfast hours.", "register": "neutral" },
+    { "situation": "At a hotel", "de": "Könnte ich ein zusätzliches Handtuch bekommen?", "en": "Could I get an extra towel?", "note": "Zusätzlich means extra; könnte is a polite request form.", "register": "polite" },
+    { "situation": "At a hotel", "de": "Das Zimmer ist leider sehr laut.", "en": "Unfortunately, the room is very noisy.", "note": "Laut means noisy or loud; use this to explain a problem at reception.", "register": "polite" },
+    { "situation": "At the supermarket", "de": "Wo finde ich das Brot?", "en": "Where can I find the bread?", "note": "Finden means to find; replace das Brot with another item.", "register": "neutral" },
+    { "situation": "At the supermarket", "de": "Ist dieses Produkt im Angebot?", "en": "Is this product on special offer?", "note": "Im Angebot means on sale or specially priced.", "register": "neutral" },
+    { "situation": "At the supermarket", "de": "Ich brauche noch eine Tüte, bitte.", "en": "I still need a bag, please.", "note": "Noch means still or another; Tüte is a shopping bag.", "register": "polite" },
+    { "situation": "At the supermarket", "de": "Kann ich kontaktlos bezahlen?", "en": "Can I pay contactless?", "note": "Kontaktlos is used for contactless card or phone payment.", "register": "neutral" },
+    { "situation": "At a restaurant", "de": "Haben Sie auch vegetarische Gerichte?", "en": "Do you also have vegetarian dishes?", "note": "Gericht means a prepared dish; vegetarisch means vegetarian.", "register": "polite" },
+    { "situation": "At a restaurant", "de": "Für mich bitte das Tagesgericht.", "en": "The daily special for me, please.", "note": "Tagesgericht means the dish of the day.", "register": "polite" },
+    { "situation": "At a restaurant", "de": "Könnten Sie das ohne Zwiebeln machen?", "en": "Could you make that without onions?", "note": "Ohne means without; replace Zwiebeln with an ingredient.", "register": "polite" },
+    { "situation": "At a restaurant", "de": "Das Essen war ausgezeichnet.", "en": "The food was excellent.", "note": "A warm compliment to the staff; ausgezeichnet means excellent.", "register": "polite" },
+    { "situation": "Asking for directions", "de": "Ist es weit von hier?", "en": "Is it far from here?", "note": "Use this after someone gives you a place or direction.", "register": "neutral" },
+    { "situation": "Asking for directions", "de": "Gehen Sie an der Ampel nach links.", "en": "Go left at the traffic light.", "note": "Formal instruction; Ampel means traffic light and nach links means left.", "register": "polite" },
+    { "situation": "Asking for directions", "de": "Die Post ist direkt gegenüber dem Bahnhof.", "en": "The post office is directly across from the station.", "note": "Direkt gegenüber means directly opposite.", "register": "neutral" },
+    { "situation": "Asking for directions", "de": "Können Sie mir das auf der Karte zeigen?", "en": "Could you show me that on the map?", "note": "A polite request when spoken directions are difficult to follow.", "register": "polite" },
+    { "situation": "At school", "de": "Welche Seite sollen wir lesen?", "en": "Which page should we read?", "note": "Welche Seite asks which page; sollen wir means should we.", "register": "neutral" },
+    { "situation": "At school", "de": "Ich habe meine Hausaufgaben zu Hause vergessen.", "en": "I forgot my homework at home.", "note": "Vergessen means to forget; Hausaufgaben is plural.", "register": "neutral" },
+    { "situation": "At school", "de": "Können Sie mir ein Beispiel geben?", "en": "Could you give me an example?", "note": "A useful polite request to a teacher.", "register": "polite" },
+    { "situation": "At school", "de": "Wann schreiben wir den nächsten Test?", "en": "When are we taking the next test?", "note": "In German, einen Test schreiben means to take a test.", "register": "neutral" },
+    { "situation": "Talking about plans", "de": "Ich habe vor, am Wochenende meine Freunde zu besuchen.", "en": "I plan to visit my friends at the weekend.", "note": "Vorhaben means to plan or intend; am Wochenende means at the weekend.", "register": "neutral" },
+    { "situation": "Talking about plans", "de": "Falls es regnet, bleiben wir zu Hause.", "en": "If it rains, we'll stay at home.", "note": "Falls introduces a possible condition and means if.", "register": "neutral" },
+    { "situation": "Talking about plans", "de": "Ich freue mich auf das Konzert.", "en": "I'm looking forward to the concert.", "note": "Sich auf etwas freuen means to look forward to something.", "register": "neutral" },
+    { "situation": "Talking about plans", "de": "Lass uns zuerst etwas essen.", "en": "Let's eat something first.", "note": "Lass uns is a casual suggestion meaning let's.", "register": "casual" },
+    { "situation": "Talking on the phone", "de": "Kannst du mich später zurückrufen?", "en": "Can you call me back later?", "note": "Zurückrufen is a separable verb meaning to call back.", "register": "casual" },
+    { "situation": "Talking on the phone", "de": "Einen Moment bitte, ich verbinde Sie.", "en": "One moment, please; I'll put you through.", "note": "A formal phrase used when transferring a phone call.", "register": "polite" },
+    { "situation": "Talking on the phone", "de": "Die Verbindung ist gerade schlecht.", "en": "The connection is bad right now.", "note": "Verbindung can mean a phone or internet connection.", "register": "neutral" },
+    { "situation": "Talking on the phone", "de": "Ich habe Ihre Nachricht erhalten.", "en": "I received your message.", "note": "Ihre is the formal possessive your; erhalten means to receive.", "register": "polite" },
+    { "situation": "At the train station", "de": "Von welchem Gleis fährt der Zug ab?", "en": "Which platform does the train leave from?", "note": "Gleis means platform or track; abfahren means to depart.", "register": "neutral" },
+    { "situation": "At the train station", "de": "Ist der Zug nach Hamburg pünktlich?", "en": "Is the train to Hamburg on time?", "note": "Pünktlich means on time.", "register": "neutral" },
+    { "situation": "At the train station", "de": "Wo kann ich mein Ticket entwerten?", "en": "Where can I validate my ticket?", "note": "Entwerten means to validate or stamp a ticket where required.", "register": "neutral" },
+    { "situation": "At the train station", "de": "Ich muss in Köln umsteigen.", "en": "I have to change trains in Cologne.", "note": "Umsteigen means to transfer; the city name follows in.", "register": "neutral" }
   ]
 }

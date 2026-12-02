@@ -134,8 +134,8 @@ class LanguageScreen extends StatelessWidget {
                 onTap: () => _openFlashcards(context),
               ),
               NavigationListCard(
-                title: 'Alphabet & sounds',
-                subtitle: 'Letters, umlauts, ß, and tricky sound pairs',
+                title: 'Writing system & sounds',
+                subtitle: 'Explore letters, characters, pronunciation, and sound patterns',
                 detail: '${language.alphabet.length} entries',
                 icon: Icons.abc_rounded,
                 onTap: () => _openAlphabet(context),

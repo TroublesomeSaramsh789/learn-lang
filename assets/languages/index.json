@@ -5,5 +5,33 @@
     "nativeName": "Deutsch",
     "base": "en",
     "ttsLocale": "de-DE"
+  },
+  {
+    "id": "fr",
+    "name": "French",
+    "nativeName": "Français",
+    "base": "en",
+    "ttsLocale": "fr-FR"
+  },
+  {
+    "id": "es",
+    "name": "Spanish",
+    "nativeName": "Español",
+    "base": "en",
+    "ttsLocale": "es-ES"
+  },
+  {
+    "id": "zh",
+    "name": "Chinese (Mandarin)",
+    "nativeName": "中文",
+    "base": "en",
+    "ttsLocale": "zh-CN"
+  },
+  {
+    "id": "ielts",
+    "name": "IELTS English",
+    "nativeName": "English for IELTS",
+    "base": "en",
+    "ttsLocale": "en-GB"
   }
 ]

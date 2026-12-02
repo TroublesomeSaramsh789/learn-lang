@@ -2,52 +2,61 @@ import 'package:flutter_tts/flutter_tts.dart';
 
 class SpeechService {
   final FlutterTts _tts = FlutterTts();
-  bool _hasGermanVoice = false;
+  bool _hasRequestedVoice = false;
   bool _disposed = false;
+  String? _initializedLocale;
   Future<bool>? _initialization;
 
-  bool get hasGermanVoice => _hasGermanVoice;
+  bool get hasRequestedVoice => _hasRequestedVoice;
 
-  Future<bool> initialize(String locale) =>
-      _initialization ??= _detectGermanVoice(locale);
+  Future<bool> initialize(String locale) {
+    final normalizedLocale = locale.toLowerCase().replaceAll('_', '-');
+    if (_initializedLocale != normalizedLocale) {
+      _initializedLocale = normalizedLocale;
+      _hasRequestedVoice = false;
+      _initialization = _detectVoice(normalizedLocale);
+    }
+    return _initialization!;
+  }
 
-  Future<bool> _detectGermanVoice(String locale) async {
+  Future<bool> _detectVoice(String locale) async {
     final normalizedLocale = locale.toLowerCase().replaceAll('_', '-');
     try {
       final voices = await _tts.getVoices;
       if (voices is List) {
-        _hasGermanVoice = voices.any((voice) {
+        _hasRequestedVoice = voices.any((voice) {
           if (voice is! Map) return false;
           final voiceLocale = voice['locale']
                   ?.toString()
                   .toLowerCase()
                   .replaceAll('_', '-') ??
               '';
-          return _isGermanLocale(voiceLocale, normalizedLocale);
+          return _matchesLocale(voiceLocale, normalizedLocale);
         });
       }
     } catch (_) {
       // Voice enumeration is unavailable on some platform implementations.
     }
-    if (!_hasGermanVoice) {
+    if (!_hasRequestedVoice) {
       try {
         final languages = await _tts.getLanguages;
         if (languages is List) {
-          _hasGermanVoice = languages.any((language) {
+          _hasRequestedVoice = languages.any((language) {
             final languageCode =
                 language.toString().toLowerCase().replaceAll('_', '-');
-            return _isGermanLocale(languageCode, normalizedLocale);
+            return _matchesLocale(languageCode, normalizedLocale);
           });
         }
       } catch (_) {
         // Speech is still attempted on tap, and the screen keeps text visible.
       }
     }
-    return _hasGermanVoice;
+    return _hasRequestedVoice;
   }
 
-  bool _isGermanLocale(String candidate, String requestedLocale) =>
-      candidate == requestedLocale || candidate == 'de' || candidate.startsWith('de-');
+  bool _matchesLocale(String candidate, String requestedLocale) =>
+      candidate == requestedLocale.split('-').first ||
+      candidate.startsWith('${requestedLocale.split('-').first}-');
 
   Future<bool> speak(String text, String locale) async {
     if (_disposed) return false;

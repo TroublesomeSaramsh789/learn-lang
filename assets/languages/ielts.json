@@ -1,0 +1,600 @@
+{
+  "id": "ielts",
+  "name": "IELTS English",
+  "nativeName": "English for IELTS",
+  "base": "en",
+  "ttsLocale": "en-GB",
+  "alphabet": [
+    {
+      "char": "A",
+      "name": "a",
+      "hint": "The letter A; focus on clear spelling when taking notes.",
+      "example": "academic"
+    },
+    {
+      "char": "B",
+      "name": "b",
+      "hint": "The letter B; focus on clear spelling when taking notes.",
+      "example": "evidence"
+    },
+    {
+      "char": "C",
+      "name": "c",
+      "hint": "The letter C; focus on clear spelling when taking notes.",
+      "example": "coherent"
+    },
+    {
+      "char": "D",
+      "name": "d",
+      "hint": "The letter D; focus on clear spelling when taking notes.",
+      "example": "analysis"
+    },
+    {
+      "char": "E",
+      "name": "e",
+      "hint": "The letter E; focus on clear spelling when taking notes.",
+      "example": "research"
+    },
+    {
+      "char": "F",
+      "name": "f",
+      "hint": "The letter F; focus on clear spelling when taking notes.",
+      "example": "impact"
+    },
+    {
+      "char": "G",
+      "name": "g",
+      "hint": "The letter G; focus on clear spelling when taking notes.",
+      "example": "factor"
+    },
+    {
+      "char": "H",
+      "name": "h",
+      "hint": "The letter H; focus on clear spelling when taking notes.",
+      "example": "data"
+    },
+    {
+      "char": "I",
+      "name": "i",
+      "hint": "The letter I; focus on clear spelling when taking notes.",
+      "example": "method"
+    },
+    {
+      "char": "J",
+      "name": "j",
+      "hint": "The letter J; focus on clear spelling when taking notes.",
+      "example": "trend"
+    },
+    {
+      "char": "K",
+      "name": "k",
+      "hint": "The letter K; focus on clear spelling when taking notes.",
+      "example": "result"
+    },
+    {
+      "char": "L",
+      "name": "l",
+      "hint": "The letter L; focus on clear spelling when taking notes.",
+      "example": "policy"
+    },
+    {
+      "char": "M",
+      "name": "m",
+      "hint": "The letter M; focus on clear spelling when taking notes.",
+      "example": "society"
+    },
+    {
+      "char": "N",
+      "name": "n",
+      "hint": "The letter N; focus on clear spelling when taking notes.",
+      "example": "benefit"
+    },
+    {
+      "char": "O",
+      "name": "o",
+      "hint": "The letter O; focus on clear spelling when taking notes.",
+      "example": "contrast"
+    },
+    {
+      "char": "P",
+      "name": "p",
+      "hint": "The letter P; focus on clear spelling when taking notes.",
+      "example": "however"
+    },
+    {
+      "char": "Q",
+      "name": "q",
+      "hint": "The letter Q; focus on clear spelling when taking notes.",
+      "example": "therefore"
+    },
+    {
+      "char": "R",
+      "name": "r",
+      "hint": "The letter R; focus on clear spelling when taking notes.",
+      "example": "significant"
+    },
+    {
+      "char": "S",
+      "name": "s",
+      "hint": "The letter S; focus on clear spelling when taking notes.",
+      "example": "approach"
+    },
+    {
+      "char": "T",
+      "name": "t",
+      "hint": "The letter T; focus on clear spelling when taking notes.",
+      "example": "conclusion"
+    },
+    {
+      "char": "U",
+      "name": "u",
+      "hint": "The letter U; focus on clear spelling when taking notes.",
+      "example": "environment"
+    },
+    {
+      "char": "V",
+      "name": "v",
+      "hint": "The letter V; focus on clear spelling when taking notes.",
+      "example": "development"
+    },
+    {
+      "char": "W",
+      "name": "w",
+      "hint": "The letter W; focus on clear spelling when taking notes.",
+      "example": "consequence"
+    },
+    {
+      "char": "X",
+      "name": "x",
+      "hint": "The letter X; focus on clear spelling when taking notes.",
+      "example": "evaluate"
+    },
+    {
+      "char": "Y",
+      "name": "y",
+      "hint": "The letter Y; focus on clear spelling when taking notes.",
+      "example": "moreover"
+    },
+    {
+      "char": "Z",
+      "name": "z",
+      "hint": "The letter Z; focus on clear spelling when taking notes.",
+      "example": "perspective"
+    }
+  ],
+  "pronunciationTips": [
+    {
+      "text": "Word families",
+      "en": "Learn the noun, verb, adjective, and adverb forms together.",
+      "example": "analyse → analysis → analytical"
+    },
+    {
+      "text": "Collocations",
+      "en": "Record natural word partnerships instead of memorizing isolated synonyms.",
+      "example": "pose a challenge; address an issue"
+    },
+    {
+      "text": "Register",
+      "en": "Choose precise formal wording for academic tasks and avoid memorized clichés.",
+      "example": "a substantial increase (not “a huge jump”)"
+    },
+    {
+      "text": "Paraphrasing",
+      "en": "Change both vocabulary and sentence structure while preserving the original meaning.",
+      "example": "rose steadily → experienced a gradual rise"
+    },
+    {
+      "text": "Task response",
+      "en": "Support each main claim with a clear explanation or relevant example.",
+      "example": "claim → reason → example"
+    }
+  ],
+  "categories": [
+    {
+      "id": "academic_verbs",
+      "title": "Academic verbs",
+      "words": [
+        {
+          "text": "analyse",
+          "en": "examine something methodically",
+          "example": "The report analyses changes in household spending.",
+          "register": "neutral"
+        },
+        {
+          "text": "assess",
+          "en": "judge the quality, importance, or value of something",
+          "example": "The essay assesses the long-term effects of tourism.",
+          "register": "neutral"
+        },
+        {
+          "text": "demonstrate",
+          "en": "show clearly through evidence or reasoning",
+          "example": "The results demonstrate a strong association between sleep and memory.",
+          "register": "neutral"
+        },
+        {
+          "text": "indicate",
+          "en": "suggest or show that something is likely",
+          "example": "The figures indicate a gradual decline in demand.",
+          "register": "neutral"
+        },
+        {
+          "text": "maintain",
+          "en": "argue or state that something remains true",
+          "example": "Some researchers maintain that early intervention is essential.",
+          "register": "neutral"
+        },
+        {
+          "text": "undermine",
+          "en": "weaken the strength or credibility of something",
+          "example": "Poor data can undermine the validity of a conclusion.",
+          "register": "neutral"
+        },
+        {
+          "text": "facilitate",
+          "en": "make an action or process easier",
+          "example": "Public transport can facilitate access to employment.",
+          "register": "neutral"
+        },
+        {
+          "text": "allocate",
+          "en": "distribute resources for a particular purpose",
+          "example": "The council allocated additional funding to schools.",
+          "register": "neutral"
+        },
+        {
+          "text": "implement",
+          "en": "put a plan or decision into effect",
+          "example": "The city implemented measures to reduce congestion.",
+          "register": "neutral"
+        },
+        {
+          "text": "mitigate",
+          "en": "make a harmful effect less severe",
+          "example": "Tree planting may mitigate the effects of urban heat.",
+          "register": "neutral"
+        }
+      ]
+    },
+    {
+      "id": "argument",
+      "title": "Arguments & evaluation",
+      "words": [
+        {
+          "text": "compelling",
+          "en": "convincing and powerful",
+          "example": "The author presents a compelling case for reform.",
+          "register": "neutral"
+        },
+        {
+          "text": "plausible",
+          "en": "seeming reasonable or likely to be true",
+          "example": "This is a plausible explanation for the difference.",
+          "register": "neutral"
+        },
+        {
+          "text": "substantial",
+          "en": "large or important enough to matter",
+          "example": "The policy requires substantial investment.",
+          "register": "neutral"
+        },
+        {
+          "text": "negligible",
+          "en": "so small that it has little effect",
+          "example": "The difference between the groups was negligible.",
+          "register": "neutral"
+        },
+        {
+          "text": "controversial",
+          "en": "causing disagreement or public debate",
+          "example": "The proposal remains controversial among residents.",
+          "register": "neutral"
+        },
+        {
+          "text": "feasible",
+          "en": "possible and practical to achieve",
+          "example": "A nationwide scheme may not be financially feasible.",
+          "register": "neutral"
+        },
+        {
+          "text": "ambiguous",
+          "en": "open to more than one interpretation",
+          "example": "The instructions are ambiguous and need clarification.",
+          "register": "neutral"
+        },
+        {
+          "text": "robust",
+          "en": "strong, reliable, and well supported",
+          "example": "The conclusion requires more robust evidence.",
+          "register": "neutral"
+        },
+        {
+          "text": "drawback",
+          "en": "a disadvantage or negative feature",
+          "example": "One drawback of remote work is reduced informal contact.",
+          "register": "neutral"
+        },
+        {
+          "text": "implication",
+          "en": "a likely effect or consequence",
+          "example": "The findings have important implications for public health.",
+          "register": "neutral"
+        }
+      ]
+    },
+    {
+      "id": "society",
+      "title": "Society & education",
+      "words": [
+        {
+          "text": "inequality",
+          "en": "an unfair difference in status, opportunity, or resources",
+          "example": "Access to quality education can reduce inequality.",
+          "register": "neutral"
+        },
+        {
+          "text": "attainment",
+          "en": "the level of achievement reached",
+          "example": "Parental support is associated with higher educational attainment.",
+          "register": "neutral"
+        },
+        {
+          "text": "well-being",
+          "en": "health, happiness, and general quality of life",
+          "example": "Green spaces can improve residents’ well-being.",
+          "register": "neutral"
+        },
+        {
+          "text": "demographic",
+          "en": "relating to the structure of a population",
+          "example": "The city is responding to demographic change.",
+          "register": "neutral"
+        },
+        {
+          "text": "incentive",
+          "en": "something that encourages a particular action",
+          "example": "Tax incentives may encourage businesses to innovate.",
+          "register": "neutral"
+        },
+        {
+          "text": "provision",
+          "en": "the act of supplying a service or resource",
+          "example": "The provision of affordable housing is a priority.",
+          "register": "neutral"
+        },
+        {
+          "text": "contribute",
+          "en": "help to cause or bring about an outcome",
+          "example": "Several factors contribute to the rise in living costs.",
+          "register": "neutral"
+        },
+        {
+          "text": "accessibility",
+          "en": "how easy something is to reach, use, or understand",
+          "example": "Digital services should improve accessibility for all users.",
+          "register": "neutral"
+        },
+        {
+          "text": "underrepresented",
+          "en": "included in numbers lower than expected",
+          "example": "Rural communities are underrepresented in the survey.",
+          "register": "neutral"
+        },
+        {
+          "text": "intervention",
+          "en": "an action taken to improve or change a situation",
+          "example": "Early intervention can prevent small problems from escalating.",
+          "register": "neutral"
+        }
+      ]
+    },
+    {
+      "id": "environment_data",
+      "title": "Environment & reporting",
+      "words": [
+        {
+          "text": "sustainable",
+          "en": "able to continue without exhausting resources or causing lasting damage",
+          "example": "Cities need sustainable ways to manage water.",
+          "register": "neutral"
+        },
+        {
+          "text": "depletion",
+          "en": "the reduction of a resource through use",
+          "example": "Groundwater depletion is a serious regional concern.",
+          "register": "neutral"
+        },
+        {
+          "text": "emissions",
+          "en": "gases released into the atmosphere",
+          "example": "Transport emissions fell after the rail expansion.",
+          "register": "neutral"
+        },
+        {
+          "text": "proportion",
+          "en": "a part or share of a whole",
+          "example": "The proportion of households using solar power increased.",
+          "register": "neutral"
+        },
+        {
+          "text": "fluctuate",
+          "en": "rise and fall irregularly",
+          "example": "Food prices fluctuated throughout the year.",
+          "register": "neutral"
+        },
+        {
+          "text": "peak",
+          "en": "reach the highest point",
+          "example": "Energy use peaked during the winter months.",
+          "register": "neutral"
+        },
+        {
+          "text": "account for",
+          "en": "form a particular amount or explain a result",
+          "example": "Renewable sources account for nearly one third of supply.",
+          "register": "neutral"
+        },
+        {
+          "text": "respectively",
+          "en": "in the same order as items previously mentioned",
+          "example": "The figures were 18% and 24%, respectively.",
+          "register": "neutral"
+        },
+        {
+          "text": "whereas",
+          "en": "while, used to compare contrasting facts",
+          "example": "Urban use increased, whereas rural use remained stable.",
+          "register": "neutral"
+        },
+        {
+          "text": "correlation",
+          "en": "a relationship in which two things change together",
+          "example": "The study found a correlation, but not proof of causation.",
+          "register": "neutral"
+        }
+      ]
+    }
+  ],
+  "phrases": [
+    {
+      "situation": "Academic writing",
+      "text": "The evidence suggests that this approach may be more effective.",
+      "en": "A cautious claim: available evidence points toward greater effectiveness.",
+      "note": "Use suggests and may to avoid claiming more certainty than the evidence supports.",
+      "register": "formal"
+    },
+    {
+      "situation": "Academic writing",
+      "text": "One possible explanation for this pattern is that…",
+      "en": "A possible explanation for this pattern is…",
+      "note": "Introduce a reason, then explain the mechanism.",
+      "register": "formal"
+    },
+    {
+      "situation": "Academic writing",
+      "text": "This argument is persuasive to some extent; however, it overlooks…",
+      "en": "The argument is partly persuasive, but it overlooks…",
+      "note": "A balanced evaluation acknowledges merit before identifying a limitation.",
+      "register": "formal"
+    },
+    {
+      "situation": "Academic writing",
+      "text": "A further factor that should be considered is…",
+      "en": "Another factor that should be considered is…",
+      "note": "Use to add a relevant point without relying on “Moreover” repeatedly.",
+      "register": "formal"
+    },
+    {
+      "situation": "Academic writing",
+      "text": "This distinction is important because…",
+      "en": "This difference matters because…",
+      "note": "Follow the phrase with a specific consequence or explanation.",
+      "register": "formal"
+    },
+    {
+      "situation": "Describing data",
+      "text": "The figure rose steadily from X to Y over the period.",
+      "en": "The value increased gradually from X to Y.",
+      "note": "Replace X and Y with values; use rose for an upward trend.",
+      "register": "formal"
+    },
+    {
+      "situation": "Describing data",
+      "text": "There was a marked increase in the proportion of…",
+      "en": "The share of … increased noticeably.",
+      "note": "A marked increase describes a clear, substantial rise.",
+      "register": "formal"
+    },
+    {
+      "situation": "Describing data",
+      "text": "By contrast, the number of … remained relatively stable.",
+      "en": "In contrast, the number of … changed very little.",
+      "note": "Use by contrast to highlight a different trend.",
+      "register": "formal"
+    },
+    {
+      "situation": "Describing data",
+      "text": "The highest value was recorded in…, followed by…",
+      "en": "The peak value occurred in…, with … next.",
+      "note": "Use past tense for completed time periods.",
+      "register": "formal"
+    },
+    {
+      "situation": "Describing data",
+      "text": "Taken together, these figures indicate a gradual shift towards…",
+      "en": "Overall, the figures suggest a gradual move towards…",
+      "note": "Summarize the main trend without listing every data point.",
+      "register": "formal"
+    },
+    {
+      "situation": "Speaking: giving an opinion",
+      "text": "From my perspective, the main advantage is…",
+      "en": "In my view, the main benefit is…",
+      "note": "State your view, then support it with a reason or example.",
+      "register": "formal"
+    },
+    {
+      "situation": "Speaking: giving an opinion",
+      "text": "I can see why some people prefer this option, although…",
+      "en": "I understand why some people prefer it, but…",
+      "note": "Acknowledge another perspective before explaining your own.",
+      "register": "formal"
+    },
+    {
+      "situation": "Speaking: giving an opinion",
+      "text": "A good example of this can be seen in…",
+      "en": "One example of this is…",
+      "note": "Use a specific example rather than a broad unsupported claim.",
+      "register": "formal"
+    },
+    {
+      "situation": "Speaking: giving an opinion",
+      "text": "The situation has changed considerably compared with…",
+      "en": "The situation is quite different now from…",
+      "note": "Useful for comparing past and present; follow with a concrete change.",
+      "register": "formal"
+    },
+    {
+      "situation": "Speaking: giving an opinion",
+      "text": "If I had to choose, I would probably… because…",
+      "en": "If I had to choose, I would likely… because…",
+      "note": "A natural way to make a qualified choice and explain why.",
+      "register": "formal"
+    },
+    {
+      "situation": "Linking ideas",
+      "text": "Although this measure could be costly, it may produce long-term benefits.",
+      "en": "Despite the possible cost, the measure may have lasting benefits.",
+      "note": "Although introduces a contrast; keep the main clause after the comma.",
+      "register": "formal"
+    },
+    {
+      "situation": "Linking ideas",
+      "text": "This is not to say that…, but rather that…",
+      "en": "This does not mean …; instead, it means …",
+      "note": "Use to clarify a nuanced claim; avoid overusing this frame.",
+      "register": "formal"
+    },
+    {
+      "situation": "Linking ideas",
+      "text": "The issue is multifaceted and cannot be attributed to a single cause.",
+      "en": "The issue has several aspects and is not caused by just one factor.",
+      "note": "A concise way to reject an overly simple explanation.",
+      "register": "formal"
+    },
+    {
+      "situation": "Linking ideas",
+      "text": "In the short term…, whereas over time…",
+      "en": "Initially…, while in the longer term…",
+      "note": "Use to compare immediate and lasting effects.",
+      "register": "formal"
+    },
+    {
+      "situation": "Linking ideas",
+      "text": "Ultimately, the benefits are likely to outweigh the costs if…",
+      "en": "Overall, the benefits will probably be greater than the costs if…",
+      "note": "State the condition that supports your conclusion.",
+      "register": "formal"
+    }
+  ]
+}

@@ -166,7 +166,7 @@ class _LanguageCard extends StatelessWidget {
                   color: const Color(0xFFFFE9A8),
                   borderRadius: BorderRadius.circular(16),
                 ),
-                child: Text('DE',
+                child: Text(language.id.toUpperCase(),
                     style: Theme.of(context).textTheme.titleMedium?.copyWith(
                           fontWeight: FontWeight.w900,
                           color: const Color(0xFF654D00),

@@ -1,0 +1,589 @@
+{
+  "id": "es",
+  "name": "Spanish",
+  "nativeName": "Español",
+  "base": "en",
+  "ttsLocale": "es-ES",
+  "alphabet": [
+    {
+      "char": "A",
+      "name": "a",
+      "hint": "Open a, like a in father.",
+      "example": "amigo"
+    },
+    {
+      "char": "B",
+      "name": "be",
+      "hint": "Usually similar to v between vowels.",
+      "example": "bueno"
+    },
+    {
+      "char": "C",
+      "name": "ce",
+      "hint": "Like k before a, o, u; like s before e, i in Latin America.",
+      "example": "cena"
+    },
+    {
+      "char": "D",
+      "name": "de",
+      "hint": "Softer between vowels.",
+      "example": "día"
+    },
+    {
+      "char": "E",
+      "name": "e",
+      "hint": "Like e in they, kept short and pure.",
+      "example": "mesa"
+    },
+    {
+      "char": "F",
+      "name": "efe",
+      "hint": "Like English f.",
+      "example": "familia"
+    },
+    {
+      "char": "G",
+      "name": "ge",
+      "hint": "Like g in go before a, o, u; a breathy sound before e, i.",
+      "example": "gente"
+    },
+    {
+      "char": "H",
+      "name": "hache",
+      "hint": "Silent in standard Spanish words.",
+      "example": "hola"
+    },
+    {
+      "char": "I",
+      "name": "i",
+      "hint": "Like ee in see.",
+      "example": "isla"
+    },
+    {
+      "char": "J",
+      "name": "jota",
+      "hint": "A breathy sound like Scottish loch.",
+      "example": "joven"
+    },
+    {
+      "char": "K",
+      "name": "ka",
+      "hint": "Mostly appears in borrowed words.",
+      "example": "kilo"
+    },
+    {
+      "char": "L",
+      "name": "ele",
+      "hint": "Like English l.",
+      "example": "libro"
+    },
+    {
+      "char": "M",
+      "name": "eme",
+      "hint": "Like English m.",
+      "example": "madre"
+    },
+    {
+      "char": "N",
+      "name": "ene",
+      "hint": "Like English n.",
+      "example": "noche"
+    },
+    {
+      "char": "Ñ",
+      "name": "eñe",
+      "hint": "Like ny in canyon.",
+      "example": "niño"
+    },
+    {
+      "char": "O",
+      "name": "o",
+      "hint": "A clear rounded o sound.",
+      "example": "hola"
+    },
+    {
+      "char": "P",
+      "name": "pe",
+      "hint": "Like English p, with little aspiration.",
+      "example": "perro"
+    },
+    {
+      "char": "Q",
+      "name": "cu",
+      "hint": "Usually qu; the u is silent before e or i.",
+      "example": "queso"
+    },
+    {
+      "char": "R",
+      "name": "erre",
+      "hint": "A light tap between vowels.",
+      "example": "cara"
+    },
+    {
+      "char": "RR",
+      "name": "erre doble",
+      "hint": "A stronger rolled r.",
+      "example": "perro"
+    },
+    {
+      "char": "S",
+      "name": "ese",
+      "hint": "Like English s.",
+      "example": "sí"
+    },
+    {
+      "char": "T",
+      "name": "te",
+      "hint": "Like English t, with little aspiration.",
+      "example": "tarde"
+    },
+    {
+      "char": "U",
+      "name": "u",
+      "hint": "Like oo in food.",
+      "example": "uno"
+    },
+    {
+      "char": "V",
+      "name": "uve",
+      "hint": "Usually pronounced like b in many regions.",
+      "example": "vivir"
+    },
+    {
+      "char": "W",
+      "name": "uve doble",
+      "hint": "Mostly appears in borrowed words.",
+      "example": "wifi"
+    },
+    {
+      "char": "X",
+      "name": "equis",
+      "hint": "Often ks; pronunciation varies by word.",
+      "example": "taxi"
+    },
+    {
+      "char": "Y",
+      "name": "ye",
+      "hint": "Like y in yes; may also mean and.",
+      "example": "yo"
+    },
+    {
+      "char": "Z",
+      "name": "zeta",
+      "hint": "Like s in Latin America; th in much of Spain.",
+      "example": "zapato"
+    },
+    {
+      "char": "Á",
+      "name": "a con tilde",
+      "hint": "The written accent marks the stressed syllable.",
+      "example": "teléfono"
+    },
+    {
+      "char": "¿?",
+      "name": "signos de interrogación",
+      "hint": "Spanish questions use an opening ¿ and a closing ?.",
+      "example": "¿Cómo estás?"
+    }
+  ],
+  "pronunciationTips": [
+    {
+      "text": "h",
+      "en": "silent",
+      "example": "hola"
+    },
+    {
+      "text": "ll / y",
+      "en": "often like English y; regional pronunciation varies",
+      "example": "llave / yo"
+    },
+    {
+      "text": "j",
+      "en": "a breathy sound made at the back of the mouth",
+      "example": "jamón"
+    },
+    {
+      "text": "ñ",
+      "en": "sounds like ny in canyon",
+      "example": "mañana"
+    },
+    {
+      "text": "r / rr",
+      "en": "single r is tapped; rr is strongly rolled",
+      "example": "pero / perro"
+    }
+  ],
+  "categories": [
+    {
+      "id": "greetings",
+      "title": "Greetings & introductions",
+      "words": [
+        {
+          "text": "hola",
+          "en": "hello",
+          "example": "Hola, ¿cómo estás?",
+          "register": "neutral"
+        },
+        {
+          "text": "buenos días",
+          "en": "good morning",
+          "example": "Buenos días, señora López.",
+          "register": "neutral"
+        },
+        {
+          "text": "buenas tardes",
+          "en": "good afternoon / evening",
+          "example": "Buenas tardes, ¿en qué puedo ayudarle?",
+          "register": "polite"
+        },
+        {
+          "text": "hasta luego",
+          "en": "see you later",
+          "example": "Gracias, hasta luego.",
+          "register": "neutral"
+        },
+        {
+          "text": "por favor",
+          "en": "please",
+          "example": "Un café, por favor.",
+          "register": "neutral"
+        },
+        {
+          "text": "muchas gracias",
+          "en": "thank you very much",
+          "example": "Muchas gracias por venir.",
+          "register": "neutral"
+        },
+        {
+          "text": "perdón",
+          "en": "excuse me / sorry",
+          "example": "Perdón, ¿dónde está la estación?",
+          "register": "neutral"
+        },
+        {
+          "text": "¿cómo te llamas?",
+          "en": "what is your name?",
+          "example": "Hola, ¿cómo te llamas?",
+          "register": "casual"
+        },
+        {
+          "text": "me llamo",
+          "en": "my name is",
+          "example": "Me llamo Elena.",
+          "register": "neutral"
+        },
+        {
+          "text": "encantado / encantada",
+          "en": "nice to meet you",
+          "example": "Encantada de conocerte.",
+          "register": "polite"
+        }
+      ]
+    },
+    {
+      "id": "food",
+      "title": "Food & cafés",
+      "words": [
+        {
+          "text": "el café",
+          "en": "coffee / café",
+          "example": "Quiero un café con leche.",
+          "register": "neutral"
+        },
+        {
+          "text": "el té",
+          "en": "tea",
+          "example": "¿Tienen té de menta?",
+          "register": "neutral"
+        },
+        {
+          "text": "el agua",
+          "en": "water",
+          "example": "Una botella de agua, por favor.",
+          "register": "polite"
+        },
+        {
+          "text": "el pan",
+          "en": "bread",
+          "example": "El pan de esta panadería está buenísimo.",
+          "register": "neutral"
+        },
+        {
+          "text": "el queso",
+          "en": "cheese",
+          "example": "¿Este queso es local?",
+          "register": "neutral"
+        },
+        {
+          "text": "la carta",
+          "en": "menu",
+          "example": "¿Me trae la carta, por favor?",
+          "register": "polite"
+        },
+        {
+          "text": "la cuenta",
+          "en": "bill / check",
+          "example": "Cuando pueda, ¿nos trae la cuenta?",
+          "register": "polite"
+        },
+        {
+          "text": "delicioso / deliciosa",
+          "en": "delicious",
+          "example": "La comida estaba deliciosa.",
+          "register": "neutral"
+        },
+        {
+          "text": "pedir",
+          "en": "to order / ask for",
+          "example": "Vamos a pedir algo para compartir.",
+          "register": "neutral"
+        },
+        {
+          "text": "sin",
+          "en": "without",
+          "example": "Un bocadillo sin tomate, por favor.",
+          "register": "neutral"
+        }
+      ]
+    },
+    {
+      "id": "travel",
+      "title": "Travel & directions",
+      "words": [
+        {
+          "text": "la estación",
+          "en": "station",
+          "example": "La estación está junto al parque.",
+          "register": "neutral"
+        },
+        {
+          "text": "el billete / boleto",
+          "en": "ticket",
+          "example": "Necesito un billete para Sevilla.",
+          "register": "neutral"
+        },
+        {
+          "text": "el tren",
+          "en": "train",
+          "example": "El tren sale a las diez.",
+          "register": "neutral"
+        },
+        {
+          "text": "la parada",
+          "en": "stop",
+          "example": "La parada de autobús está enfrente.",
+          "register": "neutral"
+        },
+        {
+          "text": "a la izquierda",
+          "en": "to the left",
+          "example": "Gire a la izquierda en la esquina.",
+          "register": "neutral"
+        },
+        {
+          "text": "a la derecha",
+          "en": "to the right",
+          "example": "El banco está a la derecha.",
+          "register": "neutral"
+        },
+        {
+          "text": "todo recto",
+          "en": "straight ahead",
+          "example": "Siga todo recto hasta la plaza.",
+          "register": "neutral"
+        },
+        {
+          "text": "cerca de",
+          "en": "near",
+          "example": "El hotel está cerca del centro.",
+          "register": "neutral"
+        },
+        {
+          "text": "lejos de",
+          "en": "far from",
+          "example": "La playa no está lejos de aquí.",
+          "register": "neutral"
+        },
+        {
+          "text": "¿dónde está…?",
+          "en": "where is…?",
+          "example": "Disculpe, ¿dónde está la farmacia?",
+          "register": "polite"
+        }
+      ]
+    },
+    {
+      "id": "daily",
+      "title": "Everyday words & verbs",
+      "words": [
+        {
+          "text": "hoy",
+          "en": "today",
+          "example": "Hoy trabajo desde casa.",
+          "register": "neutral"
+        },
+        {
+          "text": "mañana",
+          "en": "tomorrow",
+          "example": "Nos vemos mañana por la tarde.",
+          "register": "neutral"
+        },
+        {
+          "text": "ahora",
+          "en": "now",
+          "example": "¿Puedes hablar ahora?",
+          "register": "neutral"
+        },
+        {
+          "text": "siempre",
+          "en": "always",
+          "example": "Siempre desayuno antes de salir.",
+          "register": "neutral"
+        },
+        {
+          "text": "hablar",
+          "en": "to speak",
+          "example": "Hablamos español en clase.",
+          "register": "neutral"
+        },
+        {
+          "text": "entender",
+          "en": "to understand",
+          "example": "Entiendo la pregunta.",
+          "register": "neutral"
+        },
+        {
+          "text": "necesitar",
+          "en": "to need",
+          "example": "Necesito un poco más de tiempo.",
+          "register": "neutral"
+        },
+        {
+          "text": "buscar",
+          "en": "to look for",
+          "example": "Estoy buscando una librería.",
+          "register": "neutral"
+        },
+        {
+          "text": "juntos / juntas",
+          "en": "together",
+          "example": "Estudiamos juntos los sábados.",
+          "register": "neutral"
+        },
+        {
+          "text": "quizás",
+          "en": "maybe",
+          "example": "Quizás vayamos al cine esta noche.",
+          "register": "neutral"
+        }
+      ]
+    }
+  ],
+  "phrases": [
+    {
+      "situation": "Meeting someone",
+      "text": "Soy de Bogotá.",
+      "en": "I’m from Bogotá.",
+      "note": "Use ser de + place to say where you are from.",
+      "register": "neutral"
+    },
+    {
+      "situation": "Meeting someone",
+      "text": "¿A qué te dedicas?",
+      "en": "What do you do for a living?",
+      "note": "A natural question about someone’s work.",
+      "register": "casual"
+    },
+    {
+      "situation": "Meeting someone",
+      "text": "Estoy aquí para aprender español.",
+      "en": "I’m here to learn Spanish.",
+      "note": "Para + infinitive explains purpose.",
+      "register": "neutral"
+    },
+    {
+      "situation": "At a café",
+      "text": "Quisiera un té y una tostada, por favor.",
+      "en": "I would like a tea and some toast, please.",
+      "note": "Quisiera is a polite way to order.",
+      "register": "polite"
+    },
+    {
+      "situation": "At a café",
+      "text": "¿Tienen una mesa para dos?",
+      "en": "Do you have a table for two?",
+      "note": "Use tienen to ask a business what it has.",
+      "register": "neutral"
+    },
+    {
+      "situation": "At a café",
+      "text": "Todo estaba muy rico, gracias.",
+      "en": "Everything was very tasty, thank you.",
+      "note": "A friendly comment after a meal.",
+      "register": "neutral"
+    },
+    {
+      "situation": "Getting around",
+      "text": "¿Cuánto se tarda en llegar?",
+      "en": "How long does it take to get there?",
+      "note": "Tardar asks how much time something takes.",
+      "register": "neutral"
+    },
+    {
+      "situation": "Getting around",
+      "text": "Quisiera un billete de ida y vuelta.",
+      "en": "I would like a round-trip ticket.",
+      "note": "Ida y vuelta means there and back.",
+      "register": "polite"
+    },
+    {
+      "situation": "Getting around",
+      "text": "¿A qué hora llega el próximo autobús?",
+      "en": "What time does the next bus arrive?",
+      "note": "A qué hora asks at what time.",
+      "register": "neutral"
+    },
+    {
+      "situation": "Shopping",
+      "text": "¿Cuánto cuesta esto?",
+      "en": "How much does this cost?",
+      "note": "A common question about price.",
+      "register": "neutral"
+    },
+    {
+      "situation": "Shopping",
+      "text": "¿Puedo pagar con tarjeta?",
+      "en": "Can I pay by card?",
+      "note": "Con tarjeta means by card.",
+      "register": "neutral"
+    },
+    {
+      "situation": "Shopping",
+      "text": "Solo estoy mirando, gracias.",
+      "en": "I’m just looking, thank you.",
+      "note": "A polite response to a shop assistant.",
+      "register": "neutral"
+    },
+    {
+      "situation": "When you need help",
+      "text": "¿Puede hablar más despacio?",
+      "en": "Can you speak more slowly?",
+      "note": "Formal request; use puedes with a friend.",
+      "register": "polite"
+    },
+    {
+      "situation": "When you need help",
+      "text": "No lo he entendido.",
+      "en": "I didn’t understand it.",
+      "note": "A natural way to ask for repetition.",
+      "register": "neutral"
+    },
+    {
+      "situation": "When you need help",
+      "text": "¿Cómo se dice … en español?",
+      "en": "How do you say … in Spanish?",
+      "note": "Replace the dots with the word you want to learn.",
+      "register": "neutral"
+    }
+  ]
+}

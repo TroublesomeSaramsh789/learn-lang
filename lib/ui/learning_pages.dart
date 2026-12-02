@@ -73,11 +73,10 @@ class _LearningPageFrameState extends State<LearningPageFrame> {
                   child: InlineNotice(
                     icon: Icons.record_voice_over_outlined,
                     message: _speechFailed
-                        ? 'This device could not play audio. The German text and alphabet '
+                        ? 'This device could not play audio. The ${widget.language.name} text and pronunciation hints '
                             'sound hints are still available.'
                         : _hasVoice == false
-                            ? 'No German voice was found. Read the German text and check the '
-                                'alphabet sound hints.'
+                            ? 'No ${widget.language.name} voice was found. Read the text and pronunciation hints.'
                             : 'On iPhone, sound can be muted by silent mode.',
                   ),
                 ),

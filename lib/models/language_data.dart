@@ -11,6 +11,12 @@ String _requiredString(JsonMap json, String key, String label) {
   throw FormatException('$label is missing a valid "$key" value.');
 }
 
+String _requiredText(JsonMap json, String label) {
+  final value = json['text'] ?? json['de'];
+  if (value is String && value.trim().isNotEmpty) return value;
+  throw FormatException('$label is missing a valid "text" value.');
+}
+
 List<T> _requiredList<T>(JsonMap json, String key, String label, T Function(Object?) parse) {
   final value = json[key];
   if (value is! List) throw FormatException('$label must contain a "$key" list.');
@@ -69,16 +75,16 @@ class AlphabetEntry {
 }
 
 class PronunciationTip {
-  const PronunciationTip({required this.german, required this.english, required this.example});
+  const PronunciationTip({required this.text, required this.english, required this.example});
 
-  final String german;
+  final String text;
   final String english;
   final String example;
 
   factory PronunciationTip.fromJson(Object? value) {
     final json = _asMap(value, 'Pronunciation tip');
     return PronunciationTip(
-      german: _requiredString(json, 'de', 'Pronunciation tip'),
+      text: _requiredText(json, 'Pronunciation tip'),
       english: _requiredString(json, 'en', 'Pronunciation tip'),
       example: _requiredString(json, 'example', 'Pronunciation tip'),
     );
@@ -87,13 +93,13 @@ class PronunciationTip {
 
 class WordEntry {
   const WordEntry({
-    required this.german,
+    required this.text,
     required this.english,
     required this.example,
     required this.register,
   });
 
-  final String german;
+  final String text;
   final String english;
   final String example;
   final String register;
@@ -101,7 +107,7 @@ class WordEntry {
   factory WordEntry.fromJson(Object? value) {
     final json = _asMap(value, 'Word entry');
     return WordEntry(
-      german: _requiredString(json, 'de', 'Word entry'),
+      text: _requiredText(json, 'Word entry'),
       english: _requiredString(json, 'en', 'Word entry'),
       example: _requiredString(json, 'example', 'Word entry'),
       register: _requiredString(json, 'register', 'Word entry'),
@@ -129,14 +135,14 @@ class WordCategory {
 class PhraseEntry {
   const PhraseEntry({
     required this.situation,
-    required this.german,
+    required this.text,
     required this.english,
     required this.note,
     required this.register,
   });
 
   final String situation;
-  final String german;
+  final String text;
   final String english;
   final String note;
   final String register;
@@ -145,7 +151,7 @@ class PhraseEntry {
     final json = _asMap(value, 'Phrase entry');
     return PhraseEntry(
       situation: _requiredString(json, 'situation', 'Phrase entry'),
-      german: _requiredString(json, 'de', 'Phrase entry'),
+      text: _requiredText(json, 'Phrase entry'),
       english: _requiredString(json, 'en', 'Phrase entry'),
       note: _requiredString(json, 'note', 'Phrase entry'),
       register: _requiredString(json, 'register', 'Phrase entry'),

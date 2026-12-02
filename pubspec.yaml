@@ -41,3 +41,7 @@ flutter:
     - assets/icon/app-icon.png
     - assets/languages/index.json
     - assets/languages/de.json
+    - assets/languages/fr.json
+    - assets/languages/es.json
+    - assets/languages/zh.json
+    - assets/languages/ielts.json
