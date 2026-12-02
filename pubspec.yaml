@@ -1,5 +1,5 @@
 name: language_basics
-description: A quick, offline-friendly reference for German basics.
+description: Offline German vocabulary, phrase practice, and spaced-repetition flashcards.
 publish_to: "none"
 version: 1.0.0+1
 
@@ -10,14 +10,34 @@ dependencies:
   flutter:
     sdk: flutter
   flutter_tts: ^4.2.5
+  shared_preferences: ^2.5.6
 
 dev_dependencies:
   flutter_test:
     sdk: flutter
   flutter_lints: ^5.0.0
+  flutter_launcher_icons: ^0.14.4
+
+flutter_launcher_icons:
+  android: true
+  ios: true
+  image_path: assets/icon/app-icon.png
+  web:
+    generate: true
+    image_path: assets/icon/app-icon.png
+    background_color: '#FFFFFF'
+    theme_color: '#3C5BDE'
+  windows:
+    generate: true
+    image_path: assets/icon/app-icon.png
+    icon_size: 48
+  macos:
+    generate: true
+    image_path: assets/icon/app-icon.png
 
 flutter:
   uses-material-design: true
   assets:
+    - assets/icon/app-icon.png
     - assets/languages/index.json
     - assets/languages/de.json

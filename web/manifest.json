@@ -1,11 +1,11 @@
 {
-    "name": "language_basics",
-    "short_name": "language_basics",
+    "name": "Lang Learn",
+    "short_name": "Lang Learn",
     "start_url": ".",
     "display": "standalone",
-    "background_color": "#0175C2",
-    "theme_color": "#0175C2",
-    "description": "A new Flutter project.",
+    "background_color": "#FFFFFF",
+    "theme_color": "#3C5BDE",
+    "description": "Learn German with vocabulary, phrases, and flashcards.",
     "orientation": "portrait-primary",
     "prefer_related_applications": false,
     "icons": [

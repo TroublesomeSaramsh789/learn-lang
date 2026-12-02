@@ -23,7 +23,8 @@ class HomeScreen extends StatefulWidget {
 }
 
 class _HomeScreenState extends State<HomeScreen> {
-  late final Future<List<LanguageSummary>> _languages = widget.repository.loadLanguages();
+  late final Future<List<LanguageSummary>> _languages =
+      widget.repository.loadLanguages();
 
   @override
   Widget build(BuildContext context) {
@@ -53,26 +54,29 @@ class _HomeScreenState extends State<HomeScreen> {
                     const SizedBox(height: 38),
                     Text(
                       'A little language\ngoes a long way.',
-                      style: Theme.of(context).textTheme.headlineLarge?.copyWith(
-                            fontWeight: FontWeight.w800,
-                            height: 1.05,
-                            letterSpacing: -1.4,
-                          ),
+                      style:
+                          Theme.of(context).textTheme.headlineLarge?.copyWith(
+                                fontWeight: FontWeight.w800,
+                                height: 1.05,
+                                letterSpacing: -1.4,
+                              ),
                     ),
                     const SizedBox(height: 12),
                     Text(
                       'Quick words, useful phrases, and how to say them.',
                       style: Theme.of(context).textTheme.bodyLarge?.copyWith(
-                            color: Theme.of(context).colorScheme.onSurfaceVariant,
+                            color:
+                                Theme.of(context).colorScheme.onSurfaceVariant,
                           ),
                     ),
                     const SizedBox(height: 34),
                     Text('PICK A LANGUAGE',
-                        style: Theme.of(context).textTheme.labelMedium?.copyWith(
-                              color: Theme.of(context).colorScheme.primary,
-                              fontWeight: FontWeight.w800,
-                              letterSpacing: 1.2,
-                            )),
+                        style:
+                            Theme.of(context).textTheme.labelMedium?.copyWith(
+                                  color: Theme.of(context).colorScheme.primary,
+                                  fontWeight: FontWeight.w800,
+                                  letterSpacing: 1.2,
+                                )),
                     const SizedBox(height: 12),
                     for (final language in languages)
                       Padding(
@@ -85,14 +89,16 @@ class _HomeScreenState extends State<HomeScreen> {
                     if (languages.isEmpty)
                       const _LoadMessage(
                         title: 'No languages yet',
-                        message: 'Add a language to assets/languages/index.json.',
+                        message:
+                            'Add a language to assets/languages/index.json.',
                         icon: Icons.menu_book_rounded,
                       ),
                     const SizedBox(height: 16),
                     Text(
                       'Works offline · Audio uses your device’s voice',
                       style: Theme.of(context).textTheme.bodySmall?.copyWith(
-                            color: Theme.of(context).colorScheme.onSurfaceVariant,
+                            color:
+                                Theme.of(context).colorScheme.onSurfaceVariant,
                           ),
                     ),
                   ],
@@ -120,10 +126,13 @@ class _BrandMark extends StatelessWidget {
             color: Theme.of(context).colorScheme.primary,
             borderRadius: BorderRadius.circular(15),
           ),
-          child: const Icon(Icons.translate_rounded, color: Colors.white),
+          child: ClipRRect(
+            borderRadius: BorderRadius.circular(15),
+            child: Image.asset('assets/icon/app-icon.png', fit: BoxFit.cover),
+          ),
         ),
         const SizedBox(width: 12),
-        Text('WORD AROUND',
+        Text('LANG LEARN',
             style: Theme.of(context).textTheme.labelLarge?.copyWith(
                   fontWeight: FontWeight.w800,
                   letterSpacing: 1.1,
@@ -170,11 +179,13 @@ class _LanguageCard extends StatelessWidget {
                   children: [
                     Text(language.name,
                         style: Theme.of(context).textTheme.titleLarge?.copyWith(
-                          fontWeight: FontWeight.w700,
+                              fontWeight: FontWeight.w700,
                             )),
                     Text(language.nativeName,
                         style: Theme.of(context).textTheme.bodyMedium?.copyWith(
-                              color: Theme.of(context).colorScheme.onSurfaceVariant,
+                              color: Theme.of(context)
+                                  .colorScheme
+                                  .onSurfaceVariant,
                             )),
                   ],
                 ),
@@ -190,7 +201,8 @@ class _LanguageCard extends StatelessWidget {
 }
 
 class _LoadMessage extends StatelessWidget {
-  const _LoadMessage({required this.title, required this.message, required this.icon});
+  const _LoadMessage(
+      {required this.title, required this.message, required this.icon});
 
   final String title;
   final String message;

@@ -32,7 +32,7 @@ class _LanguageBasicsAppState extends State<LanguageBasicsApp> {
   Widget build(BuildContext context) {
     const seed = Color(0xFF3C5BDE);
     return MaterialApp(
-      title: 'Language Basics',
+      title: 'Lang Learn',
       debugShowCheckedModeBanner: false,
       theme: ThemeData(
         useMaterial3: true,

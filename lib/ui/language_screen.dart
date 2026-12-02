@@ -3,6 +3,7 @@ import 'package:flutter/material.dart';
 import '../models/language_data.dart';
 import '../services/speech_service.dart';
 import 'language_content.dart';
+import 'flashcards_screen.dart';
 import 'learning_pages.dart';
 import 'ui_components.dart';
 
@@ -18,6 +19,14 @@ class LanguageScreen extends StatelessWidget {
 
   int get _situationCount =>
       language.phrases.map((phrase) => phrase.situation).toSet().length;
+
+  void _openFlashcards(BuildContext context) {
+    Navigator.of(context).push<void>(
+      MaterialPageRoute<void>(
+        builder: (_) => FlashcardsScreen(language: language, speech: speech),
+      ),
+    );
+  }
 
   void _openAlphabet(BuildContext context) {
     Navigator.of(context).push<void>(
@@ -116,6 +125,14 @@ class LanguageScreen extends StatelessWidget {
               ),
               const SizedBox(height: 28),
               const SectionLabel('Choose a list'),
+              NavigationListCard(
+                title: 'Flashcards',
+                subtitle:
+                    'Recall words, flip for the answer, and schedule reviews',
+                detail: 'Spaced repetition · $_wordCount cards',
+                icon: Icons.style_rounded,
+                onTap: () => _openFlashcards(context),
+              ),
               NavigationListCard(
                 title: 'Alphabet & sounds',
                 subtitle: 'Letters, umlauts, ß, and tricky sound pairs',
